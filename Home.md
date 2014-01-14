@@ -4,4 +4,4 @@
 Our vision is to create a tool kit for a diverse group of people interested in learning about eye tracking and conducting their eye tracking projects.
 
 ## Headset
-![](/media/headset/Pupil_rev20_sm.png)
+[[/media/headset/Pupil_rev20_sm.png]]
