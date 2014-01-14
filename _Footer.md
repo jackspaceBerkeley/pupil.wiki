@@ -1,1 +1,3 @@
-[[Home]] | [[media/logo/Pupil_Labs_Logo-020px.png]] | Pupil Labs 2014&copy; 
+[[Home]] | Pupil Labs 2014&copy; [[media/logo/Pupil_Labs_Logo-015px.png]][website] 
+
+[website]: http://pupil-labs.com
