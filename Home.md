@@ -1,7 +1,16 @@
 # Pupil
-**Pupil** is an eye tracking hardware and software platform that started as a thesis project at MIT. Pupil is a project in active, community driven development. For non-commercial use, the hardware is accessible, hackable, and affordable. The software is open source and written in Python and C where speed is an issue.
+Welcome to **Pupil** - the open source head mounted mobile eye tracking platform.
 
-Our vision is to create a tool kit for a diverse group of people interested in learning about eye tracking and conducting their eye tracking projects.
+If this is the first time hearing about the **Pupil** project we recommend you visit the [Pupil Labs website][website]. This wiki is the main source of documentation for the Pupil users getting started with their Pupil headset and developers contributing to code.
 
-## Headset
+## Getting a Pupil Headset
 [[/media/headset/Pupil_rev20_sm.png]]
+
+## Community
+
+## Setup Guide
+
+## User Guide
+
+
+[website]: http://pupil-labs.com
