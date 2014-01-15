@@ -21,9 +21,9 @@ If this is the first time hearing about the **Pupil** project we recommend you v
 <tr>
 	<td>How and where to get your mobile eye tracking headset</td>
 	<td>How to contribute & get in touch with users and devs</td>
-	<td>Installing Capture Software</td>
+	<td>Links to download bundles and instructions to build from source</td>
 	<td>How to calibrate, make recordings, and visualize data</td>
-	<td>Developers go here!</td>		
+	<td>Resources for Pupil developers</td>		
 </tr>
 </table>
 
