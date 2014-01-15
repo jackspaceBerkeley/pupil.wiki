@@ -7,7 +7,7 @@ If this is the first time hearing about the **Pupil** project we recommend you v
 
 |[[Getting Pupil Hardware]]|[[Community]]|[[Setup]]|[[User Guide]]|[[Developing with Pupil]]|
 |------------------|------------------|------------------|------------------|------------------|
-|[[media/logo/Pupil_Labs_Logo-059px.png]]|[[media/logo/Pupil_Labs_Logo-059px.png]]|[[media/logo/Pupil_Labs_Logo-059px.png]]|[[media/logo/Pupil_Labs_Logo-059px.png]]|[[media/logo/Pupil_Labs_Logo-059px.png]]|
+|[[media/icons/Pupil_Logo_wiki-01.png]]|[[media/icons/Pupil_Logo_wiki-02.png]]|[[media/icons/Pupil_Logo_wiki-03.png]]|[[media/icons/Pupil_Logo_wiki-04.png]]|[[media/logo/Pupil_Labs_Logo-059px.png]]|
 | How and where to get your mobile eye tracking headset | How to contribute & get in touch with users and devs | Installing Capture Software | How to calibrate, make recordings, and visualize data |  Developers go here! |
 
 ## Questions?
