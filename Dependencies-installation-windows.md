@@ -8,7 +8,7 @@ Version 2.7.3 (either 64 or 32 bit based on your system architecture)
 32-bit: [python-2.7.3.msi](http://www.python.org/ftp/python/2.7.3/python-2.7.3.msi)
 You should also install [7-zip](http://www.7-zip.org/download.html) for extraction purposes.
 
-### SciPy PyOpenGL...
+### SciPy PyOpenGL ...
 Download and install the following packages 
 (thanks to Christoph Gohlke for creating and sharing these packages)
 
