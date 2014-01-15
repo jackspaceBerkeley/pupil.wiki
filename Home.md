@@ -11,4 +11,4 @@ If this is the first time hearing about the **Pupil** project we recommend you v
 ## Questions?
 Check out our [[Community]] page for different ways of getting in touch.
 
-[website]: http://pupil-labs.com
+[website]: http://pupil-labs.com/projects
