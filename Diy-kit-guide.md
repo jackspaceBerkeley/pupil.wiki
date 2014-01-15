@@ -28,6 +28,7 @@ This is the trickiest part. You will need some soldering experience, or work wit
 2. Desolder or break off the push button (Note: Some cameras don't have this button.)
 3. Desolder the blue LED's and solder on the IR-LED's. Please take note of LED polarity!
 
+
 ![Solder Instructions](/media/headset/hd-6000_pcb_text.jpg) [solder video](http://youtu.be/O-FAXldfq94)
 
 ### Replace ir-blocking filter on eye camera
