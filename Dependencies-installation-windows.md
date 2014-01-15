@@ -33,7 +33,7 @@ Note: This is an optional dependency.
 
 
 ### Install FFMPEG
-* Download the [http://ffmpeg.zeranoe.com/builds/win64/static/ffmpeg-20130401-git-599866f-win64-static.7z 64-bit version] or [http://ffmpeg.zeranoe.com/builds/win32/static/ffmpeg-20130401-git-599866f-win32-static.7z 32-bit version].
+* Download the [64-bit version](http://ffmpeg.zeranoe.com/builds/win64/static/ffmpeg-20130401-git-599866f-win64-static.7z) or  [32-bit version](http://ffmpeg.zeranoe.com/builds/win32/static/ffmpeg-20130401-git-599866f-win32-static.7z).
 * Unzip the file.
 * Move the unzipped folder to `C:\Program Files\` and rename the folder to `ffmpeg`
 * Open a text editor and copy-paste the following text:
@@ -42,13 +42,13 @@ Note: This is an optional dependency.
     "C:\Program Files\ffmpeg\bin\ffmpeg.exe" %*
 
 * Save the text file as `ffmpeg.bat`, within the ffmpeg folder `C:\Program Files\ffmpeg\`. _The .bat (batch) file extension is critical._ 
-* Then go to Control Panel -> System and Security -> System
+* Then go to 'Control Panel -> System and Security -> System'
 * Select Advanced system settings. 
 * In the advanced tab go to `Environmental Variables...`
 * In the `System variables` section select the `path` variable
 * At the end of the `variable value` text box, add the following 
     
-    `; C:\Program Files\ffmpeg`  
+    ; C:\Program Files\ffmpeg
           
  
 
