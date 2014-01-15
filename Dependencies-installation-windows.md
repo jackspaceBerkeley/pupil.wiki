@@ -52,7 +52,7 @@ Note: This is an optional dependency.
           
  
 
-### AntTweakBar
+### Install AntTweakBar
 Download and unzip https://sourceforge.net/projects/anttweakbar/files/latest/download?source=dlp AntTweakBar. 
   * Go to the `lib` subfolder...
  
@@ -103,13 +103,13 @@ Download and unzip https://sourceforge.net/projects/anttweakbar/files/latest/dow
     _Disregard any error messages._   
 
 
-### GCC
+### Install GCC
 Download and install a gcc toolchain for windows http://sourceforge.net/projects/tdm-gcc/files/TDM-GCC%20Installer/tdm-gcc-webdl.exe/download. Use all the default settings.
   * Open `C:\MinGW\bin\` and copy/rename `mingw32-make` to `make`
   * If you have the folder do the same in `C:\MinGW64\bin\`
 
 
-### Git
+### Tnstall Git & clone Pupil Source Code
 Download and install [Git](http://git-scm.com/download/win). This enables you to download and update the Pupil source code. 
   * Open the Git GUI application, and select `Clone Existing Repository`. 
   * Specify the source location as: 'http://github.com/pupil-labs/pupil'
