@@ -32,4 +32,16 @@ Since this is not a App there is no Icon to click, instead:
     cd the_folder_you_cloned_PUPIL_into/pupil_src/capture
     python main.py
 
- 
+## Update Pupil Software
+depending on how you run Pupil, updating happens like so:
+
+### Pupil App
+Download and install the latest App bundle from the [release page](http://github.com/pupil-labs/pupil/releases)
+
+### Pupil from Source
+You can update to the latest version of Pupil simply by running these git commands in terminal:
+
+    cd your_pupil_folder
+    git stash (delete changes you may have made to the code. Your data folders are save!)
+    git clean -f -d 
+    git pull
