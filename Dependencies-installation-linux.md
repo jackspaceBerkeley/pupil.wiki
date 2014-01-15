@@ -48,7 +48,7 @@ install glfw3 manually:
 Done!
 
 ## USB Bandwidth on Linux
-The Linux UVC driver is very picky with bandwidth allocation. Combined with the fact that most UVC-webcams are greedy and like to ask for 100% bandwidth, that makes it almost impossible to run 2 webcams on the same USB controller. Below is a fix that allows it to work regardless. It you have a computer with one USB controller for each Camera (most have two), there is no need for the fix, just plug in one camera per controller.
+The Linux UVC driver is very picky with bandwidth allocation. Combined with the fact that most webcams are greedy and like to ask for 100% bandwidth, that makes it almost impossible to run 2 webcams on the same USB controller. Below is a fix that allows it to work regardless. It you have a computer with one USB controller for each Camera (most have two), there is no need for the fix, just plug in one camera per controller.
 
 Apply a bandwidth limitation quirk. In terminal, then reboot:
 
