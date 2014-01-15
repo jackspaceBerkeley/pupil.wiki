@@ -52,7 +52,8 @@ Note: This is an optional dependency.
           
  
 
-### Download and unzip [https://sourceforge.net/projects/anttweakbar/files/latest/download?source=dlp AntTweakBar]. 
+### AntTweakBar
+Download and unzip https://sourceforge.net/projects/anttweakbar/files/latest/download?source=dlp AntTweakBar. 
   * Go to the `lib` subfolder...
  
   * 64-bit:      
@@ -102,7 +103,8 @@ Note: This is an optional dependency.
     _Disregard any error messages._   
 
 
-### Download and install a gcc toolchain for windows [http://sourceforge.net/projects/tdm-gcc/files/TDM-GCC%20Installer/tdm-gcc-webdl.exe/download]. Use all the default settings.
+### GCC
+Download and install a gcc toolchain for windows http://sourceforge.net/projects/tdm-gcc/files/TDM-GCC%20Installer/tdm-gcc-webdl.exe/download. Use all the default settings.
   * Open `C:\MinGW\bin\` and copy/rename `mingw32-make` to `make`
   * If you have the folder do the same in `C:\MinGW64\bin\`
 
@@ -110,7 +112,7 @@ Note: This is an optional dependency.
 ### Git
 Download and install [Git](http://git-scm.com/download/win). This enables you to download and update the Pupil source code. 
   * Open the Git GUI application, and select `Clone Existing Repository`. 
-  * Specify the source location as: https://code.google.com/p/pupil/
+  * Specify the source location as: 'http://github.com/pupil-labs/pupil'
   * Select a destination and add `/pupil/` to the end of the directory (e.g. `C:/Users/hdp/Downloads/pupil/`)
   * Click on `Clone`.
 
