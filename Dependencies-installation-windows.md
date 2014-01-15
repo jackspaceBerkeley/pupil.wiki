@@ -30,3 +30,97 @@ Note: This is an optional dependency.
 * 64-bit: opencv-python-2.4.4.win-amd64-py2.7.‌exe
 * 32-bit: opencv-python-2.4.4.win32-py2.7.‌exe
 
+
+
+### Install FFMPEG
+* Download the [http://ffmpeg.zeranoe.com/builds/win64/static/ffmpeg-20130401-git-599866f-win64-static.7z 64-bit version] or [http://ffmpeg.zeranoe.com/builds/win32/static/ffmpeg-20130401-git-599866f-win32-static.7z 32-bit version].
+* Unzip the file.
+* Move the unzipped folder to `C:\Program Files\` and rename the folder to `ffmpeg`
+* Open a text editor and copy-paste the following text:
+  
+    @ECHO OFF
+    "C:\Program Files\ffmpeg\bin\ffmpeg.exe" %*
+
+* Save the text file as `ffmpeg.bat`, within the ffmpeg folder `C:\Program Files\ffmpeg\`. _The .bat (batch) file extension is critical._ 
+* Then go to Control Panel -> System and Security -> System
+* Select Advanced system settings. 
+* In the advanced tab go to `Environmental Variables...`
+* In the `System variables` section select the `path` variable
+* At the end of the `variable value` text box, add the following 
+    
+    `; C:\Program Files\ffmpeg`  
+          
+ 
+
+### Download and unzip [https://sourceforge.net/projects/anttweakbar/files/latest/download?source=dlp AntTweakBar]. 
+  * Go to the `lib` subfolder...
+ 
+  * 64-bit:      
+      * Copy `AntTweakBar64.dll` and `AntTweakBar64.lib` to `C:\Windows\System32\`
+      * Within the System32 folder, right click on the `cmd` application and Run as Administrator
+      * Type the following into the command prompt:
+
+    cd  C:\Windows\System32
+    regsvr32 AntTweakBar64.dll
+ 
+  _Disregard any error messages._  
+ 
+    * 32-bit:      
+     * Copy `AntTweakBar.dll` and `AntTweakBar.lib` to `C:\Windows\System32\`
+     * Within the System32 folder, right click on the `cmd` application and Run as Administrator
+     * Type the following into the command prompt:
+  
+    cd  C:\Windows\System32
+    regsvr32 AntTweakBar.dll
+
+    _Disregard any error messages._  
+
+### Install GLFW. 
+
+  * 64-bit:      
+    * Download this [http://sourceforge.net/projects/glfw/files/glfw/3.0.3/glfw-3.0.3.bin.WIN64.zip/download].
+    * Unzip and go to the `llib-mingw` folder. 
+    * Copy all files to `C:\Windows\System32\`
+    * Within the System32 folder, right click on the `cmd` application and Run as Administrator
+    * Type the following into the command prompt:
+
+    cd  C:\Windows\System32
+    regsvr32 GLFW.dll
+    
+    _Disregard any error messages._  
+ 
+  * 32-bit:      
+    * Download this [http://sourceforge.net/projects/glfw/files/glfw/3.0.3/glfw-3.0.3.bin.WIN32.zip/download].
+    * Unzip and go to the `llib-mingw` folder. 
+    * Copy all files to `C:\Windows\System32\`
+    * Within the System32 folder, right click on the `cmd` application and Run as Administrator
+    * Type the following into the command prompt:
+
+    cd  C:\Windows\System32
+    regsvr32 GLFW.dll
+    
+    _Disregard any error messages._   
+
+
+### Download and install a gcc toolchain for windows [http://sourceforge.net/projects/tdm-gcc/files/TDM-GCC%20Installer/tdm-gcc-webdl.exe/download]. Use all the default settings.
+  * Open `C:\MinGW\bin\` and copy/rename `mingw32-make` to `make`
+  * If you have the folder do the same in `C:\MinGW64\bin\`
+
+
+### Download and install [http://git-scm.com/download/win Git]. This enables you to download and update the Pupil source code. 
+  * Open the Git GUI application, and select `Clone Existing Repository`. 
+  * Specify the source location as: https://code.google.com/p/pupil/
+  * Select a destination and add `/pupil/` to the end of the directory (e.g. `C:/Users/hdp/Downloads/pupil/`)
+  * Click on `Clone`.
+
+
+### _This step is required for 64-bit._
+  * Open pupil/pupil_src/shared_modules/atb/raw.py
+  * Change line 27 to `name = ctypes.util.find_library( "AntTweakBar64")`
+
+
+### Run Pupil!
+in the command prompt (CMD):
+
+    cd path_to_pupil_folder/Capture
+    main.py
