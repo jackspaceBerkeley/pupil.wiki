@@ -13,7 +13,8 @@ Please note that we currently do not bundle a windows version of Pupil. You can,
 Pupil is a prototype and will continue to be in active development. If you plan to make changes to Pupil, want to see how it works, you can checkout our source, install all dependencies and run pupil source directly using Python.
 
 #### Installing Dependencies
-* [Dependencies Installation Linux] quick step-by-step instructions for recent Ubuntu distros
+
+* [Dependencies Installation Linux]() quick step-by-step instructions for recent Ubuntu distros
 * [Dependencies Installation MacOS] quick step-by-step instructions for MacOS 10.8
 * [Dependencies Installation Windows] quick step-by-step instructions for Windows
 
