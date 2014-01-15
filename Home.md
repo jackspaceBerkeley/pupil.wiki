@@ -6,18 +6,18 @@ If this is the first time hearing about the **Pupil** project we recommend you v
 ## Navigation
 <table>
 <tr>
-	<th><a href="Getting-Pupil-Hardware.md">Getting Pupil Hardware</a></th>
-	<th><a href="Community.md">Community</a></th>
-	<th><a href="Setup.md">Setup</a></th>
-	<th><a href="User-Guide.md">User Guide</a></th>
-	<th><a href="/Developing-with-Pupil.md">Developing with Pupil</a></th>
+	<th><a href="/Getting-Pupil-Hardware">Getting Pupil Hardware</a></th>
+	<th><a href="/Community">Community</a></th>
+	<th><a href="/Setup">Setup</a></th>
+	<th><a href="/User-Guide">User Guide</a></th>
+	<th><a href="/Developing-with-Pupil">Developing with Pupil</a></th>
 </tr>
 <tr>
-	<td><img align="center" width="150" src="/media/icons/Pupil_Logo_wiki-01.png"></td>
-	<td><img align="center" width="150" src="/media/icons/Pupil_Logo_wiki-02.png"></td>
-	<td><img align="center" width="150" src="/media/icons/Pupil_Logo_wiki-03.png"></td>
-	<td><img align="center" width="150" src="/media/icons/Pupil_Logo_wiki-04.png"></td>
-	<td><img align="center" width="150" src="/media/logo/Pupil_Labs_Logo-059px.png"></td>
+	<td><img align="center" width="150" src="media/icons/Pupil_Logo_wiki-01.png"></td>
+	<td><img align="center" width="150" src="media/icons/Pupil_Logo_wiki-02.png"></td>
+	<td><img align="center" width="150" src="media/icons/Pupil_Logo_wiki-03.png"></td>
+	<td><img align="center" width="150" src="media/icons/Pupil_Logo_wiki-04.png"></td>
+	<td><img align="center" width="150" src="media/logo/Pupil_Labs_Logo-059px.png"></td>
 </tr>
 <tr>
 	<td>How and where to get your mobile eye tracking headset</td>
