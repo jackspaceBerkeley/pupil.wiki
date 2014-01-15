@@ -8,7 +8,7 @@ Connect with the community, share ideas, solve problems and help make Pupil awes
 ## Google Group
 [Pupil Google Group][google-group]
 
-A great place to discuss ideas for projects, to raise questions, search through old questions, and meet people in the community.
+A great place to discuss ideas for projects, to raise questions, search through old questions, and meet people in the community. Join the group for frequent updates and version release notifiactions.
 
 ## Github
 * Find a bug?  [Raise an issue][issue] in the GitHub project (`pupil-labs/pupil`).  
