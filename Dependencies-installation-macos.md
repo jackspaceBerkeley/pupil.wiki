@@ -15,7 +15,7 @@ Add Homebrew installed executables and Python scripts to your path: Add the foll
 
 Scipy Superpack:
 
-   curl -o install_superpack.sh https://raw.github.com/fonnesbeck/ScipySuperpack/master/install_superpack.sh
+    curl -o install_superpack.sh https://raw.github.com/fonnesbeck/ScipySuperpack/master/install_superpack.sh
 
 ffmpeg, OpenCV, anttweakbar, glfw:
 
