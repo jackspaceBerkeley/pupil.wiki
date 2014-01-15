@@ -37,9 +37,10 @@ Note: This is an optional dependency.
 * Unzip the file.
 * Move the unzipped folder to `C:\Program Files\` and rename the folder to `ffmpeg`
 * Open a text editor and copy-paste the following text:
-  
+    ```shell
     @ECHO OFF
     "C:\Program Files\ffmpeg\bin\ffmpeg.exe" %*
+    ```
 
 * Save the text file as `ffmpeg.bat`, within the ffmpeg folder `C:\Program Files\ffmpeg\`. _The .bat (batch) file extension is critical._ 
 * Then go to 'Control Panel -> System and Security -> System'
@@ -70,10 +71,10 @@ Go to the `lib` subfolder...
   * Within the System32 folder, right click on the `cmd` application and Run as Administrator
   * Type the following into the command prompt:
   
-
+    ```shell
     cd  C:\Windows\System32
     regsvr32 AntTweakBar.dll
-
+    ```
     _Disregard any error messages._  
 
 ### Install GLFW. 
@@ -84,10 +85,10 @@ Go to the `lib` subfolder...
  * Copy all files to `C:\Windows\System32\`
  * Within the System32 folder, right click on the `cmd` application and Run as Administrator
  * Type the following into the command prompt:
-
+    ```shell
     cd  C:\Windows\System32
     regsvr32 GLFW.dll
-    
+    ````
     _Disregard any error messages._  
  
 * 32-bit:      
@@ -96,10 +97,10 @@ Go to the `lib` subfolder...
  * Copy all files to `C:\Windows\System32\`
  * Within the System32 folder, right click on the `cmd` application and Run as Administrator
  * Type the following into the command prompt:
-
+    ```shell
     cd  C:\Windows\System32
     regsvr32 GLFW.dll
-    
+    ```
     _Disregard any error messages._   
 
 
