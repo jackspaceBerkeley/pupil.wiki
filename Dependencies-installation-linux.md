@@ -29,6 +29,7 @@ install anttweakbar manually:
     rm -rf AntTweakBar
 
 install glfw3 manually:
+
     sudo apt-get install -y xorg-dev
     cd ~/
     git clone http://github.com/glfw/glfw
