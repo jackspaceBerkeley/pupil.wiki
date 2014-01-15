@@ -13,11 +13,11 @@ If this is the first time hearing about the **Pupil** project we recommend you v
 	<td><a href="/Developing-with-Pupil">Developing with Pupil</a></td>
 </tr>
 <tr>
-	<td><img align="left" height="150" src="media/icons/Pupil_Logo_wiki-01.png" /></td>
-	<td><img align="left" height="150" src="media/icons/Pupil_Logo_wiki-02.png" /></td>
-	<td><img align="left" height="150" src="media/icons/Pupil_Logo_wiki-03.png" /></td>
-	<td><img align="left" height="150" src="media/icons/Pupil_Logo_wiki-04.png" /></td>
-	<td><img align="left" height="150" src="media/logo/Pupil_Labs_Logo-059px.png" /></td>
+	<td><img  height="150" src="media/icons/Pupil_Logo_wiki-01.png" /></td>
+	<td><img  height="150" src="media/icons/Pupil_Logo_wiki-02.png" /></td>
+	<td><img  height="150" src="media/icons/Pupil_Logo_wiki-03.png" /></td>
+	<td><img  height="150" src="media/icons/Pupil_Logo_wiki-04.png" /></td>
+	<td><img  height="150" src="media/logo/Pupil_Labs_Logo-059px.png" /></td>
 </tr>
 <tr>
 	<td>How and where to get your mobile eye tracking headset</td>
