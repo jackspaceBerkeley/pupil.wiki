@@ -19,14 +19,18 @@ The first step is to modify the cameras so we can use them for eye-tracking.
 ### Decase cameras
 Take both webcams out of their casings. Follow the video guides.
 
-<iframe src="//player.vimeo.com/video/59844059?title=0&amp;byline=0&amp;portrait=0&amp;color=ffffff" width="800" height="450" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
+1. [decase Logitech C525/C512](http://vimeo.com/59844059)
+2. [decase Microsoft HD-6000](http://vimeo.com/53005603)
 
 ### Solder work on eye camera PCB
-This is the trickiest part. You will need some soldering experience, or work with someone that can help you for this step. In this video and photo the lensholder is removed, but you will do it with the lensholder attached.
+This is the trickiest part. You will need some soldering experience, or work with someone that can help you for this step. In this video and photo the lens holder is removed, but you will do it with the lensholder attached.
 
 1. Cut off the microphone
 2. Desolder or break off the push button (Note: Some cameras don't have this button.)
-3. Desolder the blue LED's and solder on the IR-LED's. Please take note of LED polarity!
+3. Desolder the blue LED's
+4. solder on the IR-LED's. Please take note of LED polarity! [video](http://youtu.be/O-FAXldfq94)
+
+![Solder Instructions](https://raw.github.com/wiki/pupil-labs/pupil/media/headset/hd-6000_pcb_text.jpg)
 
 ### Replace ir-blocking filter on eye camera
 1. Unscrew the lens from the mount.
@@ -48,10 +52,12 @@ If you are reading this, chances are that you received one or more Pupil headset
 2. clean out the eye-camera arm
 3. try it on
 
+[Pupil Headset 3D Print Unboxing Video](http://www.youtube.com/watch?v=wF_ryq6uDdo)
+
 ### Camera assembly
 1. attach the world camera onto the mount using 4 small screws, leftover from disassembly.
 2. clip the world camera clip onto the headset
-3. slide the eye-cam into the mount
+3. slide the eye-cam into the mount [video guide](http://www.youtube.com/watch?v=wkV9Ye7psP4)
 4. slide the arm onto the headset
 5. route the cables
 6. attach USB extension cable(s)
