@@ -88,7 +88,7 @@ Go to the `lib` subfolder...
     ```shell
     cd  C:\Windows\System32
     regsvr32 GLFW.dll
-    ````
+    ```
     _Disregard any error messages._  
  
 * 32-bit:      
