@@ -10,7 +10,8 @@ Go to the [Pupil store][website] for prices, versions, and specs.
 
 When you order Pupil hardware from Pupil Labs, you will receive tested and ready-to-go eye tracking headsets. All you will need to do is set up the software and you’re ready to go! 
 
-
+<br>
+<br>
 
 ## DIY
 
