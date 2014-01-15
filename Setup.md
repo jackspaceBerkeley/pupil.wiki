@@ -14,9 +14,9 @@ Pupil is a prototype and will continue to be in active development. If you plan 
 
 #### Installing Dependencies
 
-* [Linux][Dependencies Installation Linux] quick step-by-step instructions for recent Ubuntu distros
-* [MacOS][Dependencies Installation MacOS] quick step-by-step instructions for MacOS 10.8
-* [Windows][Dependencies Installation Windows] quick step-by-step instructions for Windows
+* [Linux][Dependencies-Installation-Linux] quick step-by-step instructions for recent Ubuntu distros
+* [MacOS][Dependencies-Installation-MacOS] quick step-by-step instructions for MacOS 10.8
+* [Windows][Dependencies-Installation-Windows] quick step-by-step instructions for Windows
 
 #### Download and Run Pupil Source Code
 Once you have all dependencies your 99% done. Now, all you have to do check out out the Pupil code repository by using GIT:
