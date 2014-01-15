@@ -18,7 +18,7 @@ The first step is to modify the cameras so we can use them for eye-tracking.
 
 ### Decase cameras
 Take both webcams out of their casings. Follow the video guides.
-
+VM(path = "http://vimeo.com/59844059", width = 640, height = 360, copy2clip = interactive(), print = FALSE)
 ### Solder work on eye camera PCB
 This is the trickiest part. You will need some soldering experience, or work with someone that can help you for this step. In this video and photo the lensholder is removed, but you will do it with the lensholder attached.
 
