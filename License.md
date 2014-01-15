@@ -13,8 +13,11 @@ The camera mounts of the Pupil headset are open source for noncommercial use wit
 The actual frame of the Pupil headset is not open-source and distributed via shapeways and direct sales. We do this for a few reasons:
 
 The printed geometry is not the actual CAD file. It is the result of a Finite Element Analysis (FEA) simulation that is exported as a triangle mesh. The CAD file itself is useless because the headset does not fit well without the FEA step. The FEA is useless because it is hard to properly manipulate in a CAD environment.
+
 The entire design is based on the material properties of laser sintered nylon (what shapeways calls "strong and flexible"). This is what allows the headset to be so light, flexible, and strong. Unless you own an EOS SLS machine Shapeways will always outperform the field in terms of price. In other words: The headset does not make any sense in another material and the material/manufacturing is expensive when you buy it from somewhere other than Shapeways.
+
 We take a markup fee for every headset to finance the Pupil project. This way when you buy a headset you will get the software for free.
+
 If you have ideas and suggestions for improvements on the actual frame of the headset we are happy to collaborate closely on improvements!
 
 ## Documentation
