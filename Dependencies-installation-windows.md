@@ -70,7 +70,6 @@ Go to the `lib` subfolder...
   * Copy `AntTweakBar.dll` and `AntTweakBar.lib` to `C:\Windows\System32\`
   * Within the System32 folder, right click on the `cmd` application and Run as Administrator
   * Type the following into the command prompt:
-  
     ```shell
     cd  C:\Windows\System32
     regsvr32 AntTweakBar.dll
@@ -85,6 +84,7 @@ Go to the `lib` subfolder...
  * Copy all files to `C:\Windows\System32\`
  * Within the System32 folder, right click on the `cmd` application and Run as Administrator
  * Type the following into the command prompt:
+
     ```shell
     cd  C:\Windows\System32
     regsvr32 GLFW.dll
