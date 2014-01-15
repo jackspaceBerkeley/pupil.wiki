@@ -46,9 +46,7 @@ Note: This is an optional dependency.
 * Select Advanced system settings. 
 * In the advanced tab go to `Environmental Variables...`
 * In the `System variables` section select the `path` variable
-* At the end of the `variable value` text box, add the following 
-    
-    ; C:\Program Files\ffmpeg
+* At the end of the `variable value` text box, add the following: '; C:\Program Files\ffmpeg'
           
  
 
