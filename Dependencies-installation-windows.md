@@ -54,22 +54,22 @@ Note: This is an optional dependency.
 
 ### Install AntTweakBar
 Download and unzip https://sourceforge.net/projects/anttweakbar/files/latest/download?source=dlp AntTweakBar. 
-  * Go to the `lib` subfolder...
+Go to the `lib` subfolder...
  
-  * 64-bit:      
-      * Copy `AntTweakBar64.dll` and `AntTweakBar64.lib` to `C:\Windows\System32\`
-      * Within the System32 folder, right click on the `cmd` application and Run as Administrator
-      * Type the following into the command prompt:
+* 64-bit:      
+  * Copy `AntTweakBar64.dll` and `AntTweakBar64.lib` to `C:\Windows\System32\`
+  * Within the System32 folder, right click on the `cmd` application and Run as Administrator
+  * Type the following into the command prompt:
 
     cd  C:\Windows\System32
     regsvr32 AntTweakBar64.dll
  
   _Disregard any error messages._  
  
-    * 32-bit:      
-     * Copy `AntTweakBar.dll` and `AntTweakBar.lib` to `C:\Windows\System32\`
-     * Within the System32 folder, right click on the `cmd` application and Run as Administrator
-     * Type the following into the command prompt:
+* 32-bit:      
+  * Copy `AntTweakBar.dll` and `AntTweakBar.lib` to `C:\Windows\System32\`
+  * Within the System32 folder, right click on the `cmd` application and Run as Administrator
+  * Type the following into the command prompt:
   
     cd  C:\Windows\System32
     regsvr32 AntTweakBar.dll
@@ -78,24 +78,24 @@ Download and unzip https://sourceforge.net/projects/anttweakbar/files/latest/dow
 
 ### Install GLFW. 
 
-  * 64-bit:      
-    * Download http://sourceforge.net/projects/glfw/files/glfw/3.0.3/glfw-3.0.3.bin.WIN64.zip/download.
-    * Unzip and go to the `llib-mingw` folder. 
-    * Copy all files to `C:\Windows\System32\`
-    * Within the System32 folder, right click on the `cmd` application and Run as Administrator
-    * Type the following into the command prompt:
+* 64-bit:      
+ * Download http://sourceforge.net/projects/glfw/files/glfw/3.0.3/glfw-3.0.3.bin.WIN64.zip/download.
+ * Unzip and go to the `llib-mingw` folder. 
+ * Copy all files to `C:\Windows\System32\`
+ * Within the System32 folder, right click on the `cmd` application and Run as Administrator
+ * Type the following into the command prompt:
 
     cd  C:\Windows\System32
     regsvr32 GLFW.dll
     
     _Disregard any error messages._  
  
-  * 32-bit:      
-    * Download http://sourceforge.net/projects/glfw/files/glfw/3.0.3/glfw-3.0.3.bin.WIN32.zip/download.
-    * Unzip and go to the `llib-mingw` folder. 
-    * Copy all files to `C:\Windows\System32\`
-    * Within the System32 folder, right click on the `cmd` application and Run as Administrator
-    * Type the following into the command prompt:
+* 32-bit:      
+ * Download http://sourceforge.net/projects/glfw/files/glfw/3.0.3/glfw-3.0.3.bin.WIN32.zip/download.
+ * Unzip and go to the `llib-mingw` folder. 
+ * Copy all files to `C:\Windows\System32\`
+ * Within the System32 folder, right click on the `cmd` application and Run as Administrator
+ * Type the following into the command prompt:
 
     cd  C:\Windows\System32
     regsvr32 GLFW.dll
