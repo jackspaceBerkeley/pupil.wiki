@@ -2,7 +2,8 @@ There are two ways you can get Pupil mobile eye tracking headsets. Much thought 
 
 ## Buy from Pupil Labs
 <img align="left" height="250" src="media/headset/Pupil_rev20_sm_padded.png" /> 
-<p></p>
+<br>
+<br>
 Pupil Labs is based in Berlin and ships Pupil eye tracking headsets to individuals, universities, and corporate enterprises worldwide! 
 
 Go to the [Pupil store][website] for prices, versions, and specs. 
