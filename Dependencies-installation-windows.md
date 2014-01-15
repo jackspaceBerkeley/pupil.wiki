@@ -78,7 +78,7 @@ Note: This is an optional dependency.
 ### Install GLFW. 
 
   * 64-bit:      
-    * Download this [http://sourceforge.net/projects/glfw/files/glfw/3.0.3/glfw-3.0.3.bin.WIN64.zip/download].
+    * Download http://sourceforge.net/projects/glfw/files/glfw/3.0.3/glfw-3.0.3.bin.WIN64.zip/download.
     * Unzip and go to the `llib-mingw` folder. 
     * Copy all files to `C:\Windows\System32\`
     * Within the System32 folder, right click on the `cmd` application and Run as Administrator
@@ -90,7 +90,7 @@ Note: This is an optional dependency.
     _Disregard any error messages._  
  
   * 32-bit:      
-    * Download this [http://sourceforge.net/projects/glfw/files/glfw/3.0.3/glfw-3.0.3.bin.WIN32.zip/download].
+    * Download http://sourceforge.net/projects/glfw/files/glfw/3.0.3/glfw-3.0.3.bin.WIN32.zip/download.
     * Unzip and go to the `llib-mingw` folder. 
     * Copy all files to `C:\Windows\System32\`
     * Within the System32 folder, right click on the `cmd` application and Run as Administrator
@@ -107,7 +107,8 @@ Note: This is an optional dependency.
   * If you have the folder do the same in `C:\MinGW64\bin\`
 
 
-### Download and install [http://git-scm.com/download/win Git]. This enables you to download and update the Pupil source code. 
+### Git
+Download and install [Git](http://git-scm.com/download/win). This enables you to download and update the Pupil source code. 
   * Open the Git GUI application, and select `Clone Existing Repository`. 
   * Specify the source location as: https://code.google.com/p/pupil/
   * Select a destination and add `/pupil/` to the end of the directory (e.g. `C:/Users/hdp/Downloads/pupil/`)
