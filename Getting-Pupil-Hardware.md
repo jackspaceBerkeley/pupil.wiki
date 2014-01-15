@@ -15,7 +15,7 @@ When you order Pupil hardware from Pupil Labs, you will receive tested and ready
 ## DIY
 
 
-If you are an individual planning on using **Pupil** [exclusively for noncommercial purposes](License), and are not afraid of SMD soldering and hacking: you can buy the parts, modify the cameras, and assemble a Pupil DIY headset. We have made a guide to help you and a shopping list. Note this option is not for commercial use or commercial clients.
+If you are an individual planning on using **Pupil** [exclusively for noncommercial purposes](License), and are not afraid of SMD soldering and hacking -- then, buy the parts, modify the cameras, and assemble a Pupil DIY headset. We have made a guide to help you and a shopping list. *Note* this option is not for commercial use or commercial clients.
   
 <p align="center">
 <img width="600" src="media/headset/diy_explosion.png" />
