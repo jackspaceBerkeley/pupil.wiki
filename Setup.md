@@ -12,13 +12,13 @@ Please note that we currently do not bundle a windows version of Pupil. You can,
 ### Running Pupil from Source:
 Pupil is a prototype and will continue to be in active development. If you plan to make changes to Pupil, want to see how it works, you can checkout our source, install all dependencies and run pupil source directly using Python.
 
-#### Installing Dependencies
+1. Installing Dependencies
 
 * [Linux](Dependencies-Installation-Linux) step-by-step instructions for recent Ubuntu distros
 * [MacOS](Dependencies-Installation-MacOS) step-by-step instructions for MacOS 10.8
 * [Windows](Dependencies-Installation-Windows) step-by-step instructions for Windows
 
-#### Download and Run Pupil Source Code
+2. Download and Run Pupil Source Code
 Once you have all dependencies your 99% done. Now, all you have to do check out out the Pupil code repository by using GIT:
 
     check out the source code:
@@ -26,7 +26,7 @@ Once you have all dependencies your 99% done. Now, all you have to do check out 
     git clone https://code.google.com/p/pupil/ 
 
 To run Pupil Capture:
-
+Since this is not a App there is no Icon to click, instead: 
     cd the_folder_you_cloned_PUPIL_into/pupil_src/capture
     python main.py
 
