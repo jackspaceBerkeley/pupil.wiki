@@ -6,14 +6,14 @@ Connect with the community, share ideas, solve problems and help make Pupil awes
 Fork the Pupil repository and start coding!  Send us a pull request when you're ready.  
 
 ## Google Group
-[Pupil Google Group][google group]
+[Pupil Google Group][google-group]
 
 A great place to discuss ideas for projects, to raise questions, search through old questions, and meet people in the community.
 
 ## Github
-* Find a bug?  Raise an issue in the GitHub project (pupil-labs/pupil).  
+* Find a bug?  Raise an issue in the GitHub project (`pupil-labs/pupil`).  
 * Made a new feature, improvement, edit, something cool? Send us a pull request.
-* Want to talk about ideas for a new feature, project, or general questions?  Head over to the [Pupil Labs Google Group][google group].
+* Want to talk about ideas for a new feature, project, or general questions?  Head over to the [Pupil Labs Google Group][google-group].
 
 ## Email
 If you want to talk directly to someone at Pupil Labs, email is the easiest way.
@@ -21,4 +21,4 @@ If you want to talk directly to someone at Pupil Labs, email is the easiest way.
 * For sales contact: <sales@pupil-labs.com>
 
 
-[google group]: http://groups.google.com/group/pupil-discuss
+[google-group]: http://groups.google.com/group/pupil-discuss
