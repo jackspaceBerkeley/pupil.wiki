@@ -16,6 +16,7 @@ install OpenCV 2.4.6.1 and dependencies via script:
     curl https://raw.github.com/jayrambhia/Install-OpenCV/master/Ubuntu/2.4/opencv2_4_6_1.sh | sh
 
 install anttweakbar manually:
+
     cd ~/
     wget -O AntTweakBar_116.zip http://sourceforge.net/projects/anttweakbar/files/latest/download?source=dlp
     unzip AntTweakBar_116.zip
