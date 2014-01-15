@@ -9,6 +9,8 @@ When you order Pupil hardware from Pupil Labs, you will receive tested and ready
 
 
 
+***
+
 
 ## DIY
 <img width="500" align="right" src="media/headset/diy_explosion.png" />
