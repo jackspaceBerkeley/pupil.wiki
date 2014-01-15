@@ -1,4 +1,4 @@
-These instructions are proven to work on 64bit Ubuntu 12.10 running on a vm_install of Linux and a native Linux install on a Core2Duo? Dell Workstation and Macbook Air.
+These instructions are proven to work on 64bit Ubuntu 12.10 running on a vm_install of Linux and a native Linux install on a Core2Duo Dell Workstation, Lenovo Thinkpad X201, and Macbook Air.
 
 ## Install Dependecies
 
