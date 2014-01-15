@@ -13,7 +13,7 @@ If this is the first time hearing about the **Pupil** project we recommend you v
 	<td><a href="https://github.com/pupil-labs/pupil/wiki/Developing-with-Pupil">Developing with Pupil</a></td>
 </tr>
 <tr>
-	<td><img  align="center" width="100" src="https://raw.github.com/wiki/pupil-labs/pupil/media/icons/Pupil_Logo_wiki-01.png" /></td>
+	<td align="center"><img width="100" src="https://raw.github.com/wiki/pupil-labs/pupil/media/icons/Pupil_Logo_wiki-01.png" /></td>
 	<td><img  align="center" width="100" src="https://raw.github.com/wiki/pupil-labs/pupil/media/icons/Pupil_Logo_wiki-02.png" /></td>
 	<td><img  align="center" width="100" src="https://raw.github.com/wiki/pupil-labs/pupil/media/icons/Pupil_Logo_wiki-03.png" /></td>
 	<td><img  align="center" width="100" src="https://raw.github.com/wiki/pupil-labs/pupil/media/icons/Pupil_Logo_wiki-04.png" /></td>
