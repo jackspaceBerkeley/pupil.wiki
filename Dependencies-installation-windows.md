@@ -1,3 +1,4 @@
+## Install Dependecies
 Many thanks to Hector Palada for his work on getting Pupil up and running on Windows 8 (64 bit). Here are his notes on the installation process. For discussion or questions on Windows installation head over to the [pupil-discuss google group](http://groups.google.com/group/pupil-discuss).
 
 ### Install Python 
@@ -123,7 +124,7 @@ Download and install [Git](http://git-scm.com/download/win). This enables you to
   * Change line 27 to `name = ctypes.util.find_library( "AntTweakBar64")`
 
 
-### Run Pupil!
+## Run Pupil!
 in the command prompt (CMD):
 
     cd path_to_pupil_folder/Capture
