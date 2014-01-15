@@ -6,18 +6,18 @@ If this is the first time hearing about the **Pupil** project we recommend you v
 ## Navigation
 <table>
 <tr>
-	<td><a href="/Getting-Pupil-Hardware">Getting Pupil Hardware</a></td>
-	<td><a href="/Community">Community</a></td>
-	<td><a href="/Setup">Setup</a></td>
-	<td><a href="/User-Guide">User Guide</a></td>
-	<td><a href="/Developing-with-Pupil">Developing with Pupil</a></td>
+	<td><a href="https://github.com/pupil-labs/pupil/wiki/Getting-Pupil-Hardware">Getting Pupil Hardware</a></td>
+	<td><a href="https://github.com/pupil-labs/pupil/wiki/Community">Community</a></td>
+	<td><a href="https://github.com/pupil-labs/pupil/wiki/Setup">Setup</a></td>
+	<td><a href="https://github.com/pupil-labs/pupil/wiki/User-Guide">User Guide</a></td>
+	<td><a href="https://github.com/pupil-labs/pupil/wiki/Developing-with-Pupil">Developing with Pupil</a></td>
 </tr>
 <tr>
-	<td><img  height="150" src="media/icons/Pupil_Logo_wiki-01.png" /></td>
-	<td><img  height="150" src="media/icons/Pupil_Logo_wiki-02.png" /></td>
-	<td><img  height="150" src="media/icons/Pupil_Logo_wiki-03.png" /></td>
-	<td><img  height="150" src="media/icons/Pupil_Logo_wiki-04.png" /></td>
-	<td><img  height="150" src="media/logo/Pupil_Labs_Logo-059px.png" /></td>
+	<td><img  height="150" src="https://raw.github.com/wiki/pupil-labs/pupil/media/icons/Pupil_Logo_wiki-01.png" /></td>
+	<td><img  height="150" src="https://raw.github.com/wiki/pupil-labs/pupil/media/icons/Pupil_Logo_wiki-02.png" /></td>
+	<td><img  height="150" src="https://raw.github.com/wiki/pupil-labs/pupil/media/icons/Pupil_Logo_wiki-03.png" /></td>
+	<td><img  height="150" src="https://raw.github.com/wiki/pupil-labs/pupil/media/icons/Pupil_Logo_wiki-04.png" /></td>
+	<td><img  height="150" src="https://raw.github.com/wiki/pupil-labs/pupil/media/logo/Pupil_Labs_Logo-059px.png" /></td>
 </tr>
 <tr>
 	<td>How and where to get your mobile eye tracking headset</td>
