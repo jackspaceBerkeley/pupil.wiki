@@ -51,10 +51,12 @@ If you are reading this, chances are that you received one or more Pupil headset
 2. clean out the eye-camera arm
 3. try it on
 
+[Pupil Headset 3D Print Unboxing Video](http://www.youtube.com/watch?v=wF_ryq6uDdo)
+
 ### Camera assembly
 1. attach the world camera onto the mount using 4 small screws, leftover from disassembly.
 2. clip the world camera clip onto the headset
-3. slide the eye-cam into the mount
+3. slide the eye-cam into the mount [video guide](http://www.youtube.com/watch?v=wkV9Ye7psP4)
 4. slide the arm onto the headset
 5. route the cables
 6. attach USB extension cable(s)
