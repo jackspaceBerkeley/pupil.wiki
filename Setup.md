@@ -2,10 +2,12 @@
 If you have a choice we recommend the OS's in this order: Linux, Mac, Windows. Pupil is equally well supported on Mac and Linux but getting Pupil running on Linux is the most convenient. Windows is supported through the user community and not all features are available on Windows yet.
 
 ## Two flavors of getting Pupil Software
-Once you have a Pupil Headset all you need is a Computer/Laptop running Linux/MacOS/Windows and install the Pupil App.
+Once you have a Pupil Headset all you need is a Computer/Laptop running Linux/MacOS/Windows and install the Pupil App. If you are a normal user we recommend Option 1 using the bundled app.
 
 ### Getting the Pupil App
-If you want to just use Pupil Software and don't need to make changes to the source code, you can download and run our latest standalone Pupil app bundles from our [Github release page](http://github.com/pupil-labs/pupil/releases). Follow the instructions there. Its dead simple. No need to read anything below this line.
+If you want to just use Pupil Software and don't need to make changes to the source code, you can download and run our latest standalone Pupil app bundles from our [release page](http://github.com/pupil-labs/pupil/releases). Follow the instructions there. Its dead simple. No need to read anything below this line.
+
+We always work on new stuff so make sure to visit the [release page](http://github.com/pupil-labs/pupil/releases) frequently to get the latest features!
 
 Please note that we currently do not bundle a windows version of Pupil. You can, however run Pupil from source (installing Ubuntu alongside Windows is much faster and simpler though).
 
