@@ -18,15 +18,16 @@ The first step is to modify the cameras so we can use them for eye-tracking.
 
 ### Decase cameras
 Take both webcams out of their casings. Follow the video guides.
-
-<iframe src="//player.vimeo.com/video/59844059?title=0&amp;byline=0&amp;portrait=0&amp;color=ffffff" width="800" height="450" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
+[Logitech C525/C512](http://vimeo.com/59844059) [Microsoft HD-6000](http://vimeo.com/53005603)
 
 ### Solder work on eye camera PCB
-This is the trickiest part. You will need some soldering experience, or work with someone that can help you for this step. In this video and photo the lensholder is removed, but you will do it with the lensholder attached.
+This is the trickiest part. You will need some soldering experience, or work with someone that can help you for this step. In this video and photo the lens holder is removed, but you will do it with the lensholder attached.
 
 1. Cut off the microphone
 2. Desolder or break off the push button (Note: Some cameras don't have this button.)
 3. Desolder the blue LED's and solder on the IR-LED's. Please take note of LED polarity!
+
+![Solder Instructions](/media/headset/hd-6000_pcb_text.jpg) [solder video](http://youtu.be/O-FAXldfq94)
 
 ### Replace ir-blocking filter on eye camera
 1. Unscrew the lens from the mount.
