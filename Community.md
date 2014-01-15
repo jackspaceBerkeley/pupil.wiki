@@ -3,7 +3,7 @@ The Pupil community is made up of amazing individuals around the world.  It is y
 Connect with the community, share ideas, solve problems and help make Pupil awesome! 
 
 ## Contribute!
-Fork the Pupil repository and start coding!  Send us a pull request when you're ready.  
+[Fork the Pupil repository][fork] and start coding!  Send us a pull request when you're ready.  
 
 ## Google Group
 [Pupil Google Group][google-group]
@@ -11,8 +11,8 @@ Fork the Pupil repository and start coding!  Send us a pull request when you're 
 A great place to discuss ideas for projects, to raise questions, search through old questions, and meet people in the community.
 
 ## Github
-* Find a bug?  Raise an issue in the GitHub project (`pupil-labs/pupil`).  
-* Made a new feature, improvement, edit, something cool? Send us a pull request.
+* Find a bug?  [Raise an issue][issue] in the GitHub project (`pupil-labs/pupil`).  
+* Made a new feature, improvement, edit, something cool? Send us a [pull request][pull].
 * Want to talk about ideas for a new feature, project, or general questions?  Head over to the [Pupil Labs Google Group][google-group].
 
 ## Email
@@ -22,3 +22,6 @@ If you want to talk directly to someone at Pupil Labs, email is the easiest way.
 
 
 [google-group]: http://groups.google.com/group/pupil-discuss
+[issue]: https://github.com/pupil-labs/pupil/issues
+[fork]: https://github.com/pupil-labs/pupil/fork
+[pull]: https://github.com/pupil-labs/pupil/pulls
