@@ -18,6 +18,7 @@ The first step is to modify the cameras so we can use them for eye-tracking.
 
 ### Decase cameras
 Take both webcams out of their casings. Follow the video guides.
+
 [Logitech C525/C512](http://vimeo.com/59844059) [Microsoft HD-6000](http://vimeo.com/53005603)
 
 ### Solder work on eye camera PCB
