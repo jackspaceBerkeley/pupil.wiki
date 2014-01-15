@@ -62,4 +62,3 @@ If you don't want these changes permanent do the following instead:
 Sometimes you may have to decrease the eye-cam resolution. In capture/main.py:
 
     eye_size = (360,240)
-
