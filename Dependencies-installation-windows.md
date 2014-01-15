@@ -59,10 +59,10 @@ Go to the `lib` subfolder...
   * Within the System32 folder, right click on the `cmd` application and Run as Administrator
   * Type the following into the command prompt:
 
-'''ruby
-cd C:\Windows\System32
-regsvr32 AntTweakBar64.dll
-'''
+   ```shell
+   cd C:\Windows\System32
+   regsvr32 AntTweakBar64.dll
+   ```
   _Disregard any error messages._  
  
 * 32-bit:      
