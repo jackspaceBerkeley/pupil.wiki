@@ -11,7 +11,6 @@ When you order Pupil hardware from Pupil Labs, you will receive tested and ready
 
 <img height="6" scr="p.png" </>
 <p float="clear">
-<img width="600" src="media/headset/diy_explosion.png" />
 </p>
 
 ## DIY
