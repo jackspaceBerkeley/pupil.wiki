@@ -25,6 +25,7 @@ Once you have all dependencies your 99% done. Now, all you have to do check out 
     git clone https://code.google.com/p/pupil/ 
 
 To run:
+
     cd the_folder_you_cloned_PUPIL_into/pupil_src/capture
     python main.py
 
