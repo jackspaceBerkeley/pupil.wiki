@@ -5,11 +5,12 @@ Once you have a Pupil Headset all you need to do is install the Pupil bundled ap
 <br>
 <br>
 <br>
-* If you are a normal user, download the [Pupil app bundle][release-page].  
-* If you are a developer, tinkerer, or someone who loves reading source code -- [fork the repository][fork] and run Pupil from the source.
+* Normal users -- [Get the Pupil App](#get-pupil-app).  
+* Developers, tinkerers, über-nerds! -- [run Pupil from the source](#run-from-source).
 
 A quick note on operating systems -- If you have a choice we recommend the OS's in this order: Linux, Mac, Windows. Pupil is equally well supported on Mac and Linux. Getting Pupil running on Linux is the most convenient. Windows is supported through the user community, and currently not all features are available.
 
+<a name="get-pupil-app" />
 ## Get the Pupil App
 If you want to use Pupil Software and don't need to make changes to the source code, you can download and run our latest standalone Pupil app bundles from our [release page][release-page]. Follow the instructions written on the release page. Its dead simple. No need to read anything below this line.
 
@@ -17,6 +18,7 @@ We are always working on new features, fixing bugs, and making improvements so m
 
 Please note that we currently *do not* bundle a Windows version of Pupil. You can, run Pupil from source.  However, we think that installing Ubuntu alongside Windows is much easier and faster. [Get in touch](Contact) if you want to work on bundling Pupil for Windows.  
 
+<a name="run-from-source" />
 ## Running Pupil from Source
 Pupil is a prototype and will continue to be in active development. If you plan to make changes to Pupil, want to see how it works, [make a fork][fork], install all dependencies and run Pupil source directly with Python.
 
