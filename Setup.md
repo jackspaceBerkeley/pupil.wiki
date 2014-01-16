@@ -1,49 +1,55 @@
 <img align="left" height="150" src="media/icons/Pupil_Logo_wiki-03.png"> 
 <br>
 <br>
-If you have a choice we recommend the OS's in this order: Linux, Mac, Windows. Pupil is equally well supported on Mac and Linux but getting Pupil running on Linux is the most convenient. Windows is supported through the user community, and not all features are available on Windows yet.
+Once you have a Pupil Headset all you need to do is install the Pupil bundled app on a computer running Linux, MacOS, or Windows. There are two ways to get up and running with Pupil.
+* If you are a normal user, download the [Pupil app bundle][release-page].  
+* If you are a developer, tinkerer, or someone who loves reading source code -- fork the repository and run Pupil from the source.
 
-## Two Flavors of Pupil Software
-Once you have a Pupil Headset all you need to do is install the Pupil bundled app on a computer running Linux, MacOS, or Windows. If you are a normal user we recommend this option.
+A quiuck note on operating systems -- If you have a choice we recommend the OS's in this order: Linux, Mac, Windows. Pupil is equally well supported on Mac and Linux. Getting Pupil running on Linux is the most convenient. Windows is supported through the user community, and currently not all features are available.
 
-### Getting the Pupil App
-If you want to just use Pupil Software and don't need to make changes to the source code, you can download and run our latest standalone Pupil app bundles from our [release page](http://github.com/pupil-labs/pupil/releases). Follow the instructions there. Its dead simple. No need to read anything below this line.
+## Get the Pupil App
+If you want to use Pupil Software and don't need to make changes to the source code, you can download and run our latest standalone Pupil app bundles from our [release page][release-page]. Follow the instructions written on the release page. Its dead simple. No need to read anything below this line.
 
-We always work on new stuff so make sure to visit the [release page](http://github.com/pupil-labs/pupil/releases) frequently to get the latest features!
+We are always working on new features, fixing bugs, and making improvements so make sure to visit the [release page][release-page] frequently to get the latest!
 
-Please note that we currently do not bundle a windows version of Pupil. You can, however run Pupil from source (installing Ubuntu alongside Windows is much faster and simpler though).
+Please note that we currently *do not* bundle a Windows version of Pupil. You can, run Pupil from source.  However, we think that installing Ubuntu alongside Windows is much easier and faster. [Get in touch](Contact) if you want to work on bundling Pupil for Windows.  
 
-### Running Pupil from Source:
-Pupil is a prototype and will continue to be in active development. If you plan to make changes to Pupil, want to see how it works, you can checkout our source, install all dependencies and run pupil source directly using Python.
+## Running Pupil from Source
+Pupil is a prototype and will continue to be in active development. If you plan to make changes to Pupil, want to see how it works, [make a fork][fork], install all dependencies and run Pupil source directly with Python.
 
-##### Installing Dependencies
-
+### Installing Dependencies
 * [Linux](Dependencies-Installation-Linux) step-by-step instructions for recent Ubuntu distros
-* [MacOS](Dependencies-Installation-MacOS) step-by-step instructions for MacOS 10.8
+* [MacOS](Dependencies-Installation-MacOS) step-by-step instructions for MacOS 10.8+
 * [Windows](Dependencies-Installation-Windows) step-by-step instructions for Windows
 
-##### Download and Run Pupil Source Code
-Once you have all dependencies your 99% done. Now, all you have to do check out out the Pupil code repository by using GIT:
+### Download and Run Pupil Source Code
+Once you have all dependencies installed, you're 99% done. Now, all you have to do [fork][fork] the github repository.  Or, using the terminal you can clone the Pupil repository using `git`:
 
-    check out the source code:
-    cd the_folder_you_want_PUPIL_in
+    cd /the_folder_where_Pupil_will_live/
     git clone https://code.google.com/p/pupil/ 
 
-To run Pupil Capture:
-Since this is not a App there is no Icon to click, instead: 
+### Run Pupil Capture from Source
+You're in development land now.  If you're running from the source, there will be no icon to click. So fire up the terminal, navigate to the cloned Pupil repository, and start Pupil using Python.
+
     cd the_folder_you_cloned_PUPIL_into/pupil_src/capture
     python main.py
 
 ## Update Pupil Software
-depending on how you run Pupil, updating happens like so:
+If you've got the **Pupil app bundle**, you can just go the the [release page][release-page] and download the most recent release.  No harm in having more than one release on your machine!  
 
-### Pupil App
-Download and install the latest App bundle from the [release page](http://github.com/pupil-labs/pupil/releases)
-
-### Pupil from Source
-You can update to the latest version of Pupil simply by running these git commands in terminal:
+If you're **running from the source**, fire up your terminal and use `git` to update to the latest version with these commands.
 
     cd your_pupil_folder
-    git stash (delete changes you may have made to the code. Your data folders are save!)
+    git stash (This command will delete changes you may have made to the code. Don't worry, your data folders will be safe!)
     git clean -f -d 
     git pull
+
+We make changes almost daily and sometimes features will be temporarily broken in some development branches.  However, we try to keep the `master` branch stable and use other branches for feature development. Here's a breakdown of how we use branches
+* `tags` - when we've finished making a new feature, or refactored code, we release a tag following the [semantic versioning][semver] protocol 
+* `master` - this branch tries to be as stable as possible - incremental and tested features will be merged into the master. 
+* branches - branches are named after features that are being developed.  These are experimental and 'bleeding edge.'  This means features in these branches may not be fully functional/broken, or really cool... You're certainly welcome to check them out and improve on the work!   
+
+
+
+[release-page]: http://github.com/pupil-labs/pupil/releases
+[fork]: https://github.com/pupil-labs/pupil/fork
