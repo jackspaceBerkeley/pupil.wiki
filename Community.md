@@ -18,6 +18,7 @@ A great place to discuss ideas for projects, to raise questions, search through 
 * Made a new feature, improvement, edit, something cool? Send us a [pull request][pull].
 * Want to talk about ideas for a new feature, project, or general questions?  Head over to the [Pupil Labs Google Group][google-group].
 
+<a name="email" />
 ## Email
 If you want to talk directly to someone at Pupil Labs, email is the easiest way.
 * For general inquiries contact: <info@pupil-labs.com>
