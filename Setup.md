@@ -1,9 +1,7 @@
 <img align="left" height="150" src="media/icons/Pupil_Logo_wiki-03.png"> 
-<br>
-<br>
 Once you have a Pupil Headset all you need to do is install the Pupil bundled app on a computer running Linux, MacOS, or Windows. There are two ways to get up and running with Pupil.
 * If you are a normal user, download the [Pupil app bundle][release-page].  
-* If you are a developer, tinkerer, or someone who loves reading source code -- fork the repository and run Pupil from the source.
+* If you are a developer, tinkerer, or someone who loves reading source code -- [fork the repository][fork] and run Pupil from the source.
 
 A quiuck note on operating systems -- If you have a choice we recommend the OS's in this order: Linux, Mac, Windows. Pupil is equally well supported on Mac and Linux. Getting Pupil running on Linux is the most convenient. Windows is supported through the user community, and currently not all features are available.
 
@@ -43,12 +41,6 @@ If you're **running from the source**, fire up your terminal and use `git` to up
     git stash (This command will delete changes you may have made to the code. Don't worry, your data folders will be safe!)
     git clean -f -d 
     git pull
-
-We make changes almost daily and sometimes features will be temporarily broken in some development branches.  However, we try to keep the `master` branch stable and use other branches for feature development. Here's a breakdown of how we use branches
-* `tags` - when we've finished making a new feature, or refactored code, we release a tag following the [semantic versioning][semver] protocol 
-* `master` - this branch tries to be as stable as possible - incremental and tested features will be merged into the master. 
-* branches - branches are named after features that are being developed.  These are experimental and 'bleeding edge.'  This means features in these branches may not be fully functional/broken, or really cool... You're certainly welcome to check them out and improve on the work!   
-
 
 
 [release-page]: http://github.com/pupil-labs/pupil/releases
