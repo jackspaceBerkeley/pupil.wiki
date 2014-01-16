@@ -1,10 +1,10 @@
 ##Intro
-Please note that this DIY Kit is for non-commercial use only. If you have questions about this please [contact Pupil Labs](Community#email).
+Please note that this DIY Kit is for [non-commercial use only](License). If you have questions about this please [contact Pupil Labs](Community#email).
 
 ##Getting all the parts
 The 3d-printed headset is the centerpiece of the Pupil mobile eye tracker. You can buy it from the Pupil Labs team through the [Pupil shapeways store](http://www.shapeways.com/shops/pupil_store). The price for the headset is part production cost and part support to the pupil development team.  This enables us to give you support and continue to work on the project. 
 
-All other parts of the Pupil DIY kit have been specifically selected with availability and affordability in mind. See the [Bill of Materials](https://docs.google.com/spreadsheet/pub?key=0Al-zbr5hUFxPdEdJY1Z0dGRXU18yU0JxTVQ3THBOZFE&single=true&gid=0&output=html) to learn what else you will need to get.
+All other parts of the Pupil DIY kit have been specifically selected with availability and affordability in mind. See the [Bill of Materials][bom] to learn what else you will need to get.
 
 ## Tools
 You will need access to these tools:
@@ -68,3 +68,4 @@ Pupil hardware is designed to fit most face geometries. But, if you want to cust
 
 [google-group]: http://groups.google.com/group/pupil-discuss
 [sugru-site]: http://www.sugru.com
+[bom]: https://docs.google.com/spreadsheet/pub?key=0Al-zbr5hUFxPdEdJY1Z0dGRXU18yU0JxTVQ3THBOZFE&single=true&gid=0&output=html
