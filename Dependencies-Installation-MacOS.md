@@ -56,4 +56,4 @@ PyOpenGL, ZMQ, ...
 [apple-clt]: https://developer.apple.com/downloads/
 [xquartz]: http://xquartz.macosforge.org/downloads/SL/XQuartz-2.7.4.dmg
 [brew]: http://brew.sh/
-[brew-git]: https://github.com/Homebrew/homebrew
+[brew-github]: https://github.com/Homebrew/homebrew
