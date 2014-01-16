@@ -2,10 +2,13 @@
 <br>
 <br>
 Once you have a Pupil Headset all you need to do is install the Pupil bundled app on a computer running Linux, MacOS, or Windows. There are two ways to get up and running with Pupil.
+<br>
+<br>
+<br>
 * If you are a normal user, download the [Pupil app bundle][release-page].  
 * If you are a developer, tinkerer, or someone who loves reading source code -- [fork the repository][fork] and run Pupil from the source.
 
-A quiuck note on operating systems -- If you have a choice we recommend the OS's in this order: Linux, Mac, Windows. Pupil is equally well supported on Mac and Linux. Getting Pupil running on Linux is the most convenient. Windows is supported through the user community, and currently not all features are available.
+A quick note on operating systems -- If you have a choice we recommend the OS's in this order: Linux, Mac, Windows. Pupil is equally well supported on Mac and Linux. Getting Pupil running on Linux is the most convenient. Windows is supported through the user community, and currently not all features are available.
 
 ## Get the Pupil App
 If you want to use Pupil Software and don't need to make changes to the source code, you can download and run our latest standalone Pupil app bundles from our [release page][release-page]. Follow the instructions written on the release page. Its dead simple. No need to read anything below this line.
@@ -31,7 +34,7 @@ Once you have all dependencies installed, you're 99% done. Now, all you have to 
 ### Run Pupil Capture from Source
 You're in development land now.  If you're running from the source, there will be no icon to click. So fire up the terminal, navigate to the cloned Pupil repository, and start Pupil using Python.
 
-    cd the_folder_you_cloned_PUPIL_into/pupil_src/capture
+    cd /the_folder_where_Pupil_lives/pupil_src/capture
     python main.py
 
 ## Update Pupil Software
