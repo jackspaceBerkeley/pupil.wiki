@@ -23,7 +23,7 @@ If you have ideas and suggestions for improvements on the actual frame of the he
 ## Documentation
 All content of the documentation written by us is open source, according to CC BY-NC-SA license.
 
-## Using PUPIL in your research and work
+## Using PUPIL in your research and projects
 You can use Pupil in your noncommercial research, academic work, art projects and personal work. We only ask you to credit us appropriately. Pupil is developed and maintained by Moritz Kassner & William Patera. For more about us check out Pupil Labs.
 
 ## Using PUPIL commercially
