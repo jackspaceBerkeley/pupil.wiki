@@ -51,7 +51,7 @@ PyOpenGL, ZMQ, ...
     sudo pip install -U pyobjc-core
     sudo pip install -U pyobjc
 
-That's it -- you're Done!**
+**That's it -- you're Done!**
 
 [apple-clt]: https://developer.apple.com/downloads/
 [xquartz]: http://xquartz.macosforge.org/downloads/SL/XQuartz-2.7.4.dmg
