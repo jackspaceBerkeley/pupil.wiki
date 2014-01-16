@@ -1,12 +1,12 @@
-## Install Dependecies
-Many thanks to Hector Palada for his work on getting Pupil up and running on Windows 8 (64 bit). Here are his notes on the installation process. For discussion or questions on Windows installation head over to the [pupil-discuss google group](http://groups.google.com/group/pupil-discuss).
+## Install Dependencies
+Many thanks to Hector Palada for his work on getting Pupil up and running on Windows 8 (64 bit). Here are his notes on the installation process. For discussion or questions on Windows installation head over to the [Pupil Google Group][google-group].
 
 ### Install Python 
-Version 2.7.3 (either 64 or 32 bit based on your system architecture)
+Version 2.7.3 (either 64 or 32 bit depending on your system architecture)
 
-64-bit: [python-2.7.3.amd64.msi](http://www.python.org/ftp/python/2.7.3/python-2.7.3.amd64.msi)
-32-bit: [python-2.7.3.msi](http://www.python.org/ftp/python/2.7.3/python-2.7.3.msi)
-You should also install [7-zip](http://www.7-zip.org/download.html) for extraction purposes.
+* 64-bit: [python-2.7.3.amd64.msi](http://www.python.org/ftp/python/2.7.3/python-2.7.3.amd64.msi)
+* 32-bit: [python-2.7.3.msi](http://www.python.org/ftp/python/2.7.3/python-2.7.3.msi)
+* You should also install [7-zip](http://www.7-zip.org/download.html) for extraction purposes.
 
 ### SciPy PyOpenGL ...
 Download and install the following packages 
@@ -21,7 +21,7 @@ Download and install the following packages
 * 32-bit: PyOpenGL-3.0.2.win32-py2.7.‌exe
 
 [PyAudio](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyaudio)
-Note: This is an optional dependency.
+*Note* - this dependency is not required (optional).
 * 64-bit: PyAudio?-0.2.7.win-amd64-py2.7.‌exe
 * 32-bit: PyAudio?-0.2.7.win32-py2.7.‌exe
 
@@ -33,10 +33,8 @@ Note: This is an optional dependency.
 * 64-bit: opencv-python-2.4.4.win-amd64-py2.7.‌exe
 * 32-bit: opencv-python-2.4.4.win32-py2.7.‌exe
 
-
-
 ### Install FFMPEG
-* Download the [64-bit version](http://ffmpeg.zeranoe.com/builds/win64/static/ffmpeg-20130401-git-599866f-win64-static.7z) or  [32-bit version](http://ffmpeg.zeranoe.com/builds/win32/static/ffmpeg-20130401-git-599866f-win32-static.7z).
+* Download the [64-bit version](http://ffmpeg.zeranoe.com/builds/win64/static/ffmpeg-20130401-git-599866f-win64-static.7z) or [32-bit version](http://ffmpeg.zeranoe.com/builds/win32/static/ffmpeg-20130401-git-599866f-win32-static.7z).
 * Unzip the file.
 * Move the unzipped folder to `C:\Program Files\` and rename the folder to `ffmpeg`
 * Open a text editor and copy-paste the following text:
@@ -52,8 +50,6 @@ Note: This is an optional dependency.
 * In the `System variables` section select the `path` variable
 * At the end of the `variable value` text box, add the following: '; C:\Program Files\ffmpeg'
           
- 
-
 ### Install AntTweakBar
 Download and unzip https://sourceforge.net/projects/anttweakbar/files/latest/download?source=dlp AntTweakBar. 
 Go to the `lib` subfolder...
@@ -106,7 +102,7 @@ Go to the `lib` subfolder...
 
 
 ### Install GCC
-Download and install a gcc toolchain for windows http://sourceforge.net/projects/tdm-gcc/files/TDM-GCC%20Installer/tdm-gcc-webdl.exe/download. Use all the default settings.
+Download and install a gcc toolchain for windows [http://sourceforge.net/projects/tdm-gcc/files/TDM-GCC%20Installer/tdm-gcc-webdl.exe/download](http://sourceforge.net/projects/tdm-gcc/files/TDM-GCC%20Installer/tdm-gcc-webdl.exe/download). Use all the default settings.
   * Open `C:\MinGW\bin\` and copy/rename `mingw32-make` to `make`
   * If you have the folder do the same in `C:\MinGW64\bin\`
 
@@ -129,3 +125,6 @@ in the command prompt (CMD):
 
     cd path_to_pupil_folder/Capture
     main.py
+
+
+[google-group]: http://groups.google.com/group/pupil-discuss
