@@ -1,6 +1,6 @@
 There are two ways you can get Pupil mobile eye tracking headsets. Much thought has gone into making the headset affordable and flexible without compromise on performance. 
 
-## Buy from Pupil Labs
+## Buy a Pupil Mobile Eye Tracking Headset
 <img align="left" height="250" src="media/headset/Pupil_rev20_sm_padded.png" /> 
 <br>
 <br>
