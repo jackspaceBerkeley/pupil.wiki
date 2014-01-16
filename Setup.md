@@ -1,6 +1,4 @@
 <img align="left" height="150" src="media/icons/Pupil_Logo_wiki-03.png"> 
-<br>
-<br>
 If you have a choice we recommend the OS's in this order: Linux, Mac, Windows. Pupil is equally well supported on Mac and Linux but getting Pupil running on Linux is the most convenient. Windows is supported through the user community, and not all features are available on Windows yet.
 
 ## Two Flavors of Pupil Software

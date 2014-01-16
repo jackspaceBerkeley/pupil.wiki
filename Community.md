@@ -1,6 +1,4 @@
 <img align="left" height="150" src="media/icons/Pupil_Logo_wiki-02.png"> 
-<br>
-<br>
 The Pupil community is made up of amazing individuals around the world.  It is your effort and exchanges that enable us to discover novel applications for eye tracking and help us to improve the open source repository.  The Pupil community is active, growing, and thrives from your contributions.
 
 Connect with the community, share ideas, solve problems and help make Pupil awesome! 
