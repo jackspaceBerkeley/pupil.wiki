@@ -11,7 +11,7 @@ These pages *will not* contain detailed documentation of code.  We're working on
 If you have questions, encounter any problems, or want to share progress -- write a post on the [Pupil Google Group](Community#google-group). We will try our best to help you out, and answer questions quickly. 
 
 ## Table of Contents
-1. [Development Overview](Developing with Pupil) - Language, Code Structure, and General Conventions
+1. ### [Development Overview](Developing with Pupil) - Language, Code Structure, and General Conventions
 	1. [Process Structure][process-structure]
 		1. [Eye Process][eye-process]
 		1. [World Process][world-process]
@@ -23,9 +23,9 @@ If you have questions, encounter any problems, or want to share progress -- writ
 	1. [Git Conventions][git-conventions]
 		1. Branches
 		1. Issues
-2. [Plugin Guide][plugin-guide]
+2. ### [Plugin Guide][plugin-guide]
 	2. [Making Your Own Plugin][diy-plugin]
-3. [Pupil Hardware Development][pupil-hardware-dev]
+3. ### [Pupil Hardware Development][pupil-hardware-dev]
 	3. [Camera Mounts][camera-mounts]
 	3. [Optics][camera-optics]
 
