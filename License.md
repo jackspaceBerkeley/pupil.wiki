@@ -1,4 +1,3 @@
-## Motivation
 We want Pupil to proliferate! We want you to use Pupil to empower and inspire whatever you do. Be it commercial work, academic research, teaching, art or personally motivated projects.
 
 For noncommercial use, the software is open and the hardware accessible and modifiable.  We want you to be a member of the Pupil community and contribute as much as possible. We encourage the modification of software and hardware in accordance to the open source license.
