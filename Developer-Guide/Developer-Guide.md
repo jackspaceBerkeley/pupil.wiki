@@ -13,7 +13,7 @@ If you have questions, encounter any problems, or want to share progress -- writ
 ## Table of Contents
 
 1. [Development Overview](Development Overview) - Overview of Language, Code Structure, and General Conventions.
-  1. [Language][Development-Overview#language]
+  1. [Language](Development-Overview#language)
   1. [Process Structure][process-structure]
     1. [Eye Process][eye-process]
     1. [World Process][world-process]
