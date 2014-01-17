@@ -17,5 +17,4 @@ At the time of writing these functions where implemented using the plug-in struc
 
 <a name="diy-plugin" />
 ### Make Your Own Plugin
-Want to make your own plugin? Check the [[Plugin Writing Guide]].
-
+Want to make your own plugin... Coming soon...
