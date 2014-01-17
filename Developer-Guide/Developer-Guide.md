@@ -12,7 +12,8 @@ If you have questions, encounter any problems, or want to share progress -- writ
 
 ## Table of Contents
 ### [Development Overview](Developing with Pupil)
-Overview of Language, Code Structure, and General Conventions
+Overview of Language, Code Structure, and General Conventions.
+
 1. [Process Structure][process-structure]
 	1. [Eye Process][eye-process]
 	1. [World Process][world-process]
@@ -27,10 +28,12 @@ Overview of Language, Code Structure, and General Conventions
 
 ### [Plugin Guide][plugin-guide]
 Overview of plugin structure, existing plugins, and how to make your own plugins.
+
 2. [Making Your Own Plugin][diy-plugin]
 
 ### [Pupil Hardware Development][pupil-hardware-dev]
 Documentation and discussion on open-source camera mounts, optics, and cameras.
+
 3. [Camera Mounts][camera-mounts]
 3. [Optics][camera-optics]
 
