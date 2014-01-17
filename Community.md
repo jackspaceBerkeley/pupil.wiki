@@ -19,6 +19,9 @@ A great place to discuss ideas for projects, to raise questions, search through 
 * Have you made a new feature, improvement, edit, something cool that you want to share? Send us a [pull request][pull].  We check on the regular.  If we merge your feature(s) you'll be credited in the Pupil [[Contributors]] page.
 * Want to talk about ideas for a new feature, project, or general questions?  Head over to the [Pupil Labs Google Group][google-group].
 
+## Academic Citation
+If you're working on a paper that incorporates Pupil software or hardware.  Please see the [[academic citation|Academic Citation]] page. 
+
 <a name="email" />
 ## Email
 If you want to talk directly to someone at Pupil Labs, email is the easiest way.
