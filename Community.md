@@ -8,6 +8,7 @@ Connect with the community, share ideas, solve problems and help make Pupil awes
 ## Contribute!
 [Fork the Pupil repository][fork] and start coding!  Send us a pull request when you're ready.  
 
+<a name="google-group" />
 ## Google Group
 [Pupil Google Group][google-group]
 

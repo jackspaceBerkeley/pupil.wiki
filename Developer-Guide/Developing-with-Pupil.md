@@ -2,7 +2,7 @@
 <img align="left" height="150" src="media/icons/Pupil_Logo_wiki-05.png"> 
 <br>
 <br>
-This page will serve as a guide for developers and will contain high level overview of code and organizational structure. If you want to develop a plugin or to extend Pupil for your needs, this is the place to start.  This page will not host detailed documentation of code.  We're working on code documentation, and when it's done we will put code documentation online at read the docs.  If you have any questions, encounter any problems, or want to share progress write a post on the [[Pupil Google Group]]. We will try our best to help you out and answer questions quickly. 
+This page will serve as a guide for developers and will contain high level overview of code and organizational structure. If you want to develop a plugin or to extend Pupil for your needs, this is the place to start.  This page will not host detailed documentation of code.  We're working on code documentation, and when it's done we will put code documentation online at read the docs.  If you have any questions, encounter any problems, or want to share progress write a post on the [Pupil Google Group](Community#google-group). We will try our best to help you out and answer questions quickly. 
 
 <a name="language" />
 ## Language
