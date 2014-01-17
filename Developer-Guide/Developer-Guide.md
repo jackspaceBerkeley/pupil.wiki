@@ -47,5 +47,5 @@ If you have questions, encounter any problems, or want to share progress -- writ
 [diy-plugin]: (Plugin-Guide#make-your-own)
 
 [pupil-hardware-dev]: (Pupil-Hardware-Development)
-[pupil-hardware-dev]: (Pupil-Hardware-Development#camera-mounts)
-[pupil-hardware-dev]: (Pupil-Hardware-Development#camera-optics)
+[camera-mounts]: (Pupil-Hardware-Development#camera-mounts)
+[camera-optics]: (Pupil-Hardware-Development#camera-optics)
