@@ -11,32 +11,24 @@ These pages *will not* contain detailed documentation of code.  We're working on
 If you have questions, encounter any problems, or want to share progress -- write a post on the [Pupil Google Group](Community#google-group). We will try our best to help you out, and answer questions quickly. 
 
 ## Table of Contents
-### [Development Overview](Developing with Pupil)
-Overview of Language, Code Structure, and General Conventions.
 
-1. [Process Structure][process-structure]
-	1. [Eye Process][eye-process]
-	1. [World Process][world-process]
-	1. [Inter Process Communication (IPC)][ipc]
-		1. [Pupil Queue][pupil-queue]
-		1. [Control: World -> Eye][world-eye-control]
-		1. [Quit][quit]
-1. [Timing and Data Conventions][timing-conventions]
-1. [Git Conventions][git-conventions]
-	1. Branches
-	1. Issues
-
-### [Plugin Guide][plugin-guide]
-Overview of plugin structure, existing plugins, and how to make your own plugins.
-
-2. [Making Your Own Plugin][diy-plugin]
-
-### [Pupil Hardware Development][pupil-hardware-dev]
-Documentation and discussion on open-source camera mounts, optics, and cameras.
-
-3. [Camera Mounts][camera-mounts]
-3. [Optics][camera-optics]
-
+1. [Development Overview](Developing with Pupil) - Overview of Language, Code Structure, and General Conventions.
+	1. [Process Structure][process-structure]
+		1. [Eye Process][eye-process]
+		1. [World Process][world-process]
+		1. [Inter Process Communication (IPC)][ipc]
+			1. [Pupil Queue][pupil-queue]
+			1. [Control: World -> Eye][world-eye-control]
+			1. [Quit][quit]
+	1. [Timing and Data Conventions][timing-conventions]
+	1. [Git Conventions][git-conventions]
+		1. Branches
+		1. Issues
+2. [Plugin Guide][plugin-guide] - Overview of plugin structure, existing plugins, and how to make your own plugins.
+	2. [Making Your Own Plugin][diy-plugin]
+3. [Pupil Hardware Development][pupil-hardware-dev] - Documentation and discussion on open-source camera mounts, optics, and cameras.
+	3. [Camera Mounts][camera-mounts]
+	3. [Optics][camera-optics]
 
 
 
