@@ -1,4 +1,4 @@
-[[Home]] > [[Developing with Pupil]]
+[[Home]] > [[Development Overview]]
 
 * [Language](#language)
 * [Process Structure](#process-structure)
@@ -11,7 +11,4 @@
 * [Timing and Data Conventions](#timing-conventions)
 * [World Process Plugins](#world-plugins)
 * [Writing a Plugin](#plugin)
-* [Contributing](#contributing)
-  * [Branching Conventions](#branching)
-  * [Issues](#issues)
-  * [Pull Requests](#pull-requests)
+* [Git Conventions](#git-conventions)

@@ -9,7 +9,7 @@ If this is the first time hearing about the **Pupil** project we recommend you v
 	<td><a href="https://github.com/pupil-labs/pupil/wiki/Community">Community</a></td>
 	<td><a href="https://github.com/pupil-labs/pupil/wiki/Setup">Setup</a></td>
 	<td><a href="https://github.com/pupil-labs/pupil/wiki/User-Guide">User Guide</a></td>
-	<td><a href="https://github.com/pupil-labs/pupil/wiki/Developing-with-Pupil">Developing with Pupil</a></td>
+	<td><a href="https://github.com/pupil-labs/pupil/wiki/Developer-Guide">Developing with Pupil</a></td>
 </tr>
 <tr>
 	<td align="center"><img width="100" src="https://raw.github.com/wiki/pupil-labs/pupil/media/icons/Pupil_Logo_wiki-01.png" /></td>

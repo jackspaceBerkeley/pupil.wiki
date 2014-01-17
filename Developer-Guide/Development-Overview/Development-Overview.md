@@ -1,14 +1,4 @@
-<a name="top" />
-<img align="left" height="150" src="media/icons/Pupil_Logo_wiki-05.png"> 
-<br>
-<br>
-This page will serve as a guide for developers and will contain high level overview of code and organizational structure. 
-
-If you want to develop a plugin or to extend Pupil for your project, this is the place to start.  
-
-This page *will not* serve as a detailed documentation of code.  We're working on code documentation, and when it's done we will put code documentation online at read the docs.  
-
-If you have questions, encounter any problems, or want to share progress -- write a post on the [Pupil Google Group](Community#google-group). We will try our best to help you out, and answer questions quickly. 
+Overview of language, code structure, and general conventions
 
 <a name="language" />
 ## Language
@@ -83,23 +73,8 @@ Pupil Capture is designed to work with multiple captures that free-run at differ
 
 For example: The pupil capture data format records the world video frames with their respective timestamps. Independent of this, the recorder also saves the detected gaze and pupil positions at their frame rate and with their timestamps. For more detail see [[Data Format]].
 
-<a name="world-plugins" />
-## World Process Plugins
-The world process can load plugins for easy integration of new features. Plugins have full access to the world capture img, recent pupil positions, recent gaze positions, and user input. You can create new interface elements and even new OpenGL windows.
-
-At the time of writing these functions where implemented using the plug-in structure.
-* Calibration Routines
-* Recording
-* Gaze Point Visualization
-* Calibration Result Visualization
-* Realtime Streaming of Pupil and Gaze using [0MQ][0mq]
-* Marker Detector
-
-### Make Your Own Plugin
-Want to make your own plugin? Check the [[Plugin Writing Guide]].
-
-<a name="branching" />
-### Branching Conventions
+<a name="git-conventions" />
+### Git Conventions
 We make changes almost daily and sometimes features will be temporarily broken in some development branches.  However, we try to keep the `master` branch as stable as possible and use other branches for feature development and experiments. Here's a breakdown of conventions we try to follow.
 * `tags` - when we've finished making a new feature, or refactored code, we make a tag following the [semantic versioning][semver] protocol.  Check out the [releases][releases]. 
 * `master` - this branch tries to be as stable as possible - incremental and tested features will be merged into the master.  Check out the [master branch][master-branch].  
