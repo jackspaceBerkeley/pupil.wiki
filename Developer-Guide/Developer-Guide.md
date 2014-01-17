@@ -12,7 +12,7 @@ If you have questions, encounter any problems, or want to share progress -- writ
 
 ## Table of Contents
 
-1. [Development Overview](Developing with Pupil) - Overview of Language, Code Structure, and General Conventions.
+1. [Development Overview](Development Overview) - Overview of Language, Code Structure, and General Conventions.
 	1. [Process Structure][process-structure]
 		1. [Eye Process][eye-process]
 		1. [World Process][world-process]
@@ -32,16 +32,16 @@ If you have questions, encounter any problems, or want to share progress -- writ
 
 
 
-[language]: (Developing-with-Pupil#language)
-[process-structure]: (Developing-with-Pupil#process-structure)
-[eye-process]: (Developing-with-Pupil#eye-process)
-[world-process]: (Developing-with-Pupil#world-process)
-[ipc]: (Developing-with-Pupil#ipc)
-[pupil-queue]: (Developing-with-Pupil#pupil-queue)
-[world-eye-control]: (Developing-with-Pupil#world-eye-control)
-[quit]: (Developing-with-Pupil#quit)
-[timing-conventions]: (Developing-with-Pupil#timing-conventions)
-[git-conventions]: (Developing-with-Pupil#git-conventions)
+[language]: (Development-Overview#language)
+[process-structure]: (Development-Overview#process-structure)
+[eye-process]: (Development-Overview#eye-process)
+[world-process]: (Development-Overview#world-process)
+[ipc]: (Development-Overview#ipc)
+[pupil-queue]: (Development-Overview#pupil-queue)
+[world-eye-control]: (Development-Overview#world-eye-control)
+[quit]: (Development-Overview#quit)
+[timing-conventions]: (Development-Overview#timing-conventions)
+[git-conventions]: (Development-Overview#git-conventions)
 
 [plugin-guide]:  (Plugin-Guide)
 [diy-plugin]: (Plugin-Guide#make-your-own)
