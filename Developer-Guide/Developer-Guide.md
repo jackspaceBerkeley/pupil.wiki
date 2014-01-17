@@ -14,43 +14,22 @@ If you have questions, encounter any problems, or want to share progress -- writ
 
 1. [Development Overview](Development Overview) - Overview of Language, Code Structure, and General Conventions.
   1. [Language](Development-Overview#language)
-  1. [Process Structure][process-structure]
-    1. [Eye Process][eye-process]
-    1. [World Process][world-process]
-    1. [Inter Process Communication (IPC)][ipc]
-      1. [Pupil Queue][pupil-queue]
-      1. [Control: World -> Eye][world-eye-control]
-      1. [Quit][quit]
-  1. [Timing and Data Conventions][timing-conventions]
-  1. [Git Conventions][git-conventions]
+  1. [Process Structure](Development-Overview#process-structure)
+    1. [Eye Process](Development-Overview#eye-process)
+    1. [World Process](Development-Overview#world-process)
+    1. [Inter Process Communication (IPC)](Development-Overview#ipc)
+      1. [Pupil Queue](Development-Overview#pupil-queue)
+      1. [Control: World -> Eye](Development-Overview#world-eye-control)
+      1. [Quit](Development-Overview#quit)
+  1. [Timing and Data Conventions](Development-Overview#timing-conventions)
+  1. [Git Conventions](Development-Overview#git-conventions)
     1. Branches
     1. Issues
 2. [Plugin Guide](Plugin Guide) - Overview of plugin structure, existing plugins, and how to make your own plugins.
-  2. [World Process Plugins][world-plugin]
-  2. Eye Process Plugins
-  2. [Plugin Class Template][plugin-class]
-  2. [Making Your Own Plugin][diy-plugin]
+  2. [World Process Plugins](Plugin-Guide#world-plugin)
+  2. [Plugin Class Template](Plugin-Guide#plugin-class)
+  2. [Making Your Own Plugin](Plugin-Guide#diy-plugin)
+  2. [Eye Process Plugins](Plugin-Guide#eye-plugin)
 3. [Pupil Hardware Development](Pupil Hardware Development) - Documentation and discussion on open-source camera mounts, optics, and cameras.
-  3. [Camera Mounts][camera-mounts]
-  3. [Optics][camera-optics]
-
-
-
-[language]: (Development-Overview#language)
-[process-structure]: (Development-Overview#process-structure)
-[eye-process]: (Development-Overview#eye-process)
-[world-process]: (Development-Overview#world-process)
-[ipc]: (Development-Overview#ipc)
-[pupil-queue]: (Development-Overview#pupil-queue)
-[world-eye-control]: (Development-Overview#world-eye-control)
-[quit]: (Development-Overview#quit)
-[timing-conventions]: (Development-Overview#timing-conventions)
-[git-conventions]: (Development-Overview#git-conventions)
-
-[plugin-class]: (Plugin-Guide#plugin-class)
-[world-plugin]: (Plugin-Guide#world-plugin)
-[diy-plugin]: (Plugin-Guide#make-your-own)
-[eye-plugin]: (Plugin-Guide#eye-plugin)
-
-[camera-mounts]: (Pupil-Hardware-Development#camera-mounts)
-[camera-optics]: (Pupil-Hardware-Development#camera-optics)
+  3. [Camera Mounts](Pupil-Hardware-Development#camera-mounts)
+  3. [Optics](Pupil-Hardware-Development#camera-optics)
