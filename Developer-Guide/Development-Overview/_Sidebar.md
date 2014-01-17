@@ -1,4 +1,4 @@
-[[Home]] > [[Developer Guide]] > [Development Overview]]
+[[Home]] > [[Developer Guide]] > [[Development Overview]]
 
 * [Language](#language)
 * [Process Structure](#process-structure)
@@ -9,6 +9,4 @@
     * [Control: World -> Eye](#world-eye-control)
     * [Quit](#quit)
 * [Timing and Data Conventions](#timing-conventions)
-* [World Process Plugins](#world-plugins)
-* [Writing a Plugin](#plugin)
 * [Git Conventions](#git-conventions)
