@@ -1,9 +1,8 @@
-This page contains documentation and discussion on open-source camera mounts, optics, and cameras. 
+This page contains documentation and discussion on open source camera mounts, optics, and cameras. 
 
 <a name="camera-mounts" />
 ## Camera Mounts
-
-We release the CAD files for the camera mounts for you to download, modify and make.
+We release the CAD files for the camera mounts for you to download, modify, in accordance with our [[license|License]].  CAD files for the frame are not open source; [see explanation](License#hardware). 
 
 <p align="center">
 <img width="600" src="media/headset/explo_side_800_mounts.png" />
@@ -33,7 +32,10 @@ Revision commits and their git ids are listed
 
 	https://code.google.com/p/pupil/source/list?repo=hardware
 
+
+
 <a name="camera-optics" />
 ## Optics
+
 
 

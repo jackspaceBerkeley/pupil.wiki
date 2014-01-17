@@ -5,8 +5,9 @@ For noncommercial use, the software is open and the hardware accessible and modi
 ## Software
 All source code written by us is open source for noncommercial uses as specified in our [CC BY-NC-SA license][cc-license]. We encourage you to change and improve the code. We require that you will share your work with the Pupil community.
 
+<a name="hardware" />
 ## Hardware
-The camera mounts of the Pupil headset are open source for noncommercial use with the same license as the code - [CC BY-NC-SA license][cc-license]. We distribute CAD files for camera mounts and document the interface geometry in the [[Developer Guide]] so you can use different cameras or customize for your specific needs. Again, we encourage this and are excited to see new designs, ideas, and support for other camera models.
+The camera mounts of the Pupil headset are open source for noncommercial use with the same license as the code - [CC BY-NC-SA license][cc-license]. We distribute CAD files for camera mounts and document the interface geometry in the [Pupil Hardware Development](Pupil-Hardware-Development#camera-mounts) so you can use different cameras or customize for your specific needs. Again, we encourage this and are excited to see new designs, ideas, and support for other camera models.
 
 The actual frame of the Pupil headset is *not* open-source and distributed via shapeways and direct sales. We do this for a few reasons:
 * The printed geometry is not the actual CAD file. It is the result of a Finite Element Analysis (FEA) simulation that is exported as a triangle mesh. The CAD file itself is useless because the headset does not fit well without the FEA step. The FEA is useless because it is hard to properly manipulate in a CAD environment.
