@@ -12,7 +12,9 @@ You are also welcome to link to our code repositories:
 
 [Moritz Kassner & William Patera, Pupil Github Repository](github.com/pupil-labs/pupil)
 
+<!---
 ## Academic Papers Citing Pupil
 Please let us know if you cite Pupil in your research.  We'd be happy to include it in this list.  
 
 * Swarts, Matthew, and Jin Noh. "Ultra Low Cost Eye Gaze Tracking for Virtual Environments." Virtual Augmented and Mixed Reality. Designing and Developing Augmented and Virtual Environments. Springer Berlin Heidelberg, 2013. 94-102.
+-->
