@@ -3,7 +3,8 @@ An example workflow for eye tracking with Pupil can be summarized below.
 * Plug in cameras
 * Put on the Pupil headset
 * Start Pupil Capture software
-  [[media/animations/launch-pupil-app-035.gif]]
+
+  ![](https://raw.github.com/wiki/pupil-labs/pupil/media/animations/launch-pupil-app-035.gif)
 * Focus cameras
 * Check pupil detection in the Eye window
 * Calibrate
