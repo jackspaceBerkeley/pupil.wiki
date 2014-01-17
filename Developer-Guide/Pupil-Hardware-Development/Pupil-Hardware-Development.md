@@ -5,3 +5,9 @@ Guide to hardware... work in progress...
 
 <a name="camera-optics" />
 ## Optics
+
+Sequence diagram test
+{{{{{{ blue-modern
+  alice->bob: Test
+  bob->alice: Test response
+}}}}}}
