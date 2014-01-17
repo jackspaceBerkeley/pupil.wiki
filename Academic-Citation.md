@@ -1,9 +1,11 @@
 We have been asked a few times about how to cite Pupil in academic research. Here is a way to cite William Patera and Moritz Kassner's joint thesis from MIT, 2012. The authors names appear in alphabetical order (equal hierarchy in authorship).
 
 Chicago Style Citation
+
 Moritz Kassner, William Patera, Pupil: Constructing the Space of Visual Attention, SMArchS Master Thesis, (Cambridge: Massachusetts Institute of Technology, 2012).
 
 APA Style Citation
+
 Kassner, M., & Patera, W. (2012). Pupil: Constructing the space of visual attention (Unpublished master’s thesis). Massachusetts Institute of Technology, Cambridge, MA. Available from http://hdl.handle.net/1721.1/72626
 
 You are also welcome to link to our code repositories:
