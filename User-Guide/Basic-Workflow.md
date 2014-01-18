@@ -1,16 +1,14 @@
-An example workflow for eye tracking with Pupil can be summarized below. [See video][video] for a narrated high resolution walkthrough or click on topics for more detail.
+An example workflow for eye tracking with Pupil can be summarized below. This page serves as quick notes on a workflow with Pupil, much more detailed information in the user guide is linked from each one of the overviews.  [See video][video] for a narrated high resolution walkthrough or click on topics for more detail.
 
 * Plug in cameras
 * Put on the Pupil headset
 * [Start Pupil Capture software](#start-capture)
 * [Focus cameras](#focus-cameras) 
-* [Check pupil detection](#pupil-detection) in the Eye window
+* [Check pupil detection](#pupil-detection)
 * [Calibrate](#calibrate)
 * [Record](#record)
 * [Visualize](#visualize) 
 
-==============
-==============
 
 <a name="start-capture" />
 ## Start Pupil Capture
@@ -34,7 +32,7 @@ Ok, this may seem obvious, but you need to focus your the cameras in order to ge
   * We recommend disabling auto focus for calibration.  You can always turn auto focus back on after calibration
 
 <a name="pupil-detection" />
-## Check pupil Detection
+## Check pupil detection
 After focusing, take a look at the Eye window. If the pupil is detected you will see a red circle around the edge of your pupil and a red dot at the center of your pupil.  Try moving your head around a bit while looking at your eye to see that the pupil is robustly detected.  In most cases, it should just work without having to fiddle with any of the controls. But, let's say you're moving around a really bright environment and your pupil is very small or constricted.  Then you might want to change the minimum and maximum threshold for better performance, and maybe even limit the region of interest (ROI) Here are the steps along with a few low resolution .gif files for clarity. 
 
 * Region of Interest
@@ -52,9 +50,43 @@ Read more about settings, algorithms, and debugging options in [pupil detection]
 
 <a name="calibrate" />
 ## Calibrate
-We have a few different calibration methods -- read more about [calibration here](Pupil-Capture#calibration).
+Pupil uses two cameras. One camera that captures a subject's eye movements - Eye Camera - and another that records the subject's FOV - World Camera. In order to know what someone is looking at, we first need to find out how these two streams of information are correlated. This is what we call calibration.  We will outline a basic workflow using `Screen Marker` calibration method.
 
+* Double check that your pupil is robustly detected
+* Double check that the World camera is focused for the screen and is not over-exposed (you can change exposure settings) 
+* In the `World` window navigate to the `Controls` GUI panel
+* Select `Screen Marker` from the `calibration method` drop down menu  
+* A contextual GUI panel named `calibrate on screen` will appear.  In this panel:
+  * Choose the `monitor` from the drop down menu (if you have more than one monitor)
+  * Choose `fullscreen` (recommended) to display the calibration animation in full screen mode
+  * Click `start/stop` calibrating or press the `c` key on your keyboard
+* Follow the marker on the screen with your eyes and try to keep your head still
+* After calibration is complete, the calibration window will close
+* In the `Controls` GUI panel click `show calibration result` to evaluate the calibration quality.  Quick note -- in a good calibration: the `number of samples` should be more that 180 and the `fraction of used data points` should be more that 0.75 
 
+There are other calibration methods and lots more information about how calibration works -- read more on [calibration](Pupil-Capture#calibration).
 
+<a name="record" />
+## Record
+Once calibrated, you can start capturing data. This means that the capture software will save the world video stream and all corresponding gaze data in a folder.  Quick steps for recording
+* In the `World` window navigate to the `Controls` GUI panel
+* Click the `record` toggle or press `r` on your keyboard
+* A contextual `REC` GUI panel will appear that displays the session name, elapsed recording time, and stop button for recording
+* When you want to stop recording press `stop` in the `REC` contextual GUI or press either `s` or `r` on your keyboard.    
+
+### Where's the recording?
+By default, each recording will live in its own unique data folder contained in the `pupil_recordings` folder. You can make as many recordings as you like.  No recording will be overwritten.  An example default folder structure that contains three recordings would look like this.
+* `pupil_recordings`
+  * 2014-06-21
+    * 001
+    * 002
+    * 003
+
+Read more about [recording](Pupil-Capture#recording)
+
+## Visualize
+Now that you have recorded some data, you can play a video with the gaze positions mapped into the space of the video from your recording.  See [visualizations demo video](http://youtu.be/P2c4h5d8BEA) made using the Simple Player scripts.  There are two methods for creating visualizations of your data:
+* [[Pupil Player]] - playback and visualization software *work in progress*  
+* [[Simple Player]] - stand alone bundled app and visualization scripts
 
 [video]: http://youtu.be/PXo0k7WmGYs
