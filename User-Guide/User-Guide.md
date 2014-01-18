@@ -1,7 +1,6 @@
 <a name="top" />
 <img align="left" height="150" src="media/icons/Pupil_Logo_wiki-04.png"> 
 <br>
-<br>
 Welcome to the Pupil User Guide!
 
 This guide will cover all aspects of getting up and running with **Pupil**.  Before we dive in, let's double check your setup.  
