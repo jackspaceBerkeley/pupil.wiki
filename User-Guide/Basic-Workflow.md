@@ -1,4 +1,4 @@
-An example workflow for eye tracking with Pupil can be summarized below. [See video][video] for a narrated, high resolution walkthrough.
+An example workflow for eye tracking with Pupil can be summarized below. [See video][video] for a narrated high resolution walkthrough or click on topics for more detail.
 
 * Plug in cameras
 * Put on the Pupil headset
