@@ -21,8 +21,7 @@ Yes to both of the above? Continue to the Table of Contents!
   2. [Recording](Pupil-Capture#recording)
 3. [[Pupil Player]] - Detailed discussion of Pupil Player *WIP* 
 4. [[Simple Player]] - How to use Simple Player 
-5. [[Plugins]] 
-6. [[Data Format]]
+5. [[Data Format]]
 
 
 
