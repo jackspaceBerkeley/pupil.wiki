@@ -5,8 +5,8 @@
 Welcome to the Pupil User Guide!
 
 This guide will cover all aspects of getting up and running with **Pupil**.  Before we dive in, let's double check your setup.  
-- [x] Did you install [Pupil software](Setup) on your OS?
-- [x] Do you have a [[Pupil Headset|Getting Pupil Hardware]]
+- Did you install [Pupil software](Setup) on your OS?
+- Do you have a [[Pupil Headset|Getting Pupil Hardware]]
 
 Yes to both of the above? Continue to the Table of Contents!
 
@@ -20,6 +20,8 @@ Yes to both of the above? Continue to the Table of Contents!
   2. Environment
   2. Calibration
 3. Pupil Player
+4. Simple Player
+5. Plugins
 
 
 
