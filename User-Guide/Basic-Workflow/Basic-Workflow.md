@@ -1,3 +1,4 @@
+<a name="top" />
 An example workflow for eye tracking with Pupil can be summarized below. This page serves as quick notes on a workflow with Pupil, much more detailed information in the user guide is linked from each one of the overviews.  [See video][video] for a narrated high resolution walkthrough or click on topics for more detail.
 
 * Plug in cameras
@@ -32,7 +33,7 @@ Ok, this may seem obvious, but you need to focus your the cameras in order to ge
   * We recommend disabling auto focus for calibration.  You can always turn auto focus back on after calibration
 
 <a name="pupil-detection" />
-## Check pupil detection
+## Check Pupil Detection
 After focusing, take a look at the Eye window. If the pupil is detected you will see a red circle around the edge of your pupil and a red dot at the center of your pupil.  Try moving your head around a bit while looking at your eye to see that the pupil is robustly detected.  In most cases, it should just work without having to fiddle with any of the controls. But, let's say you're moving around a really bright environment and your pupil is very small or constricted.  Then you might want to change the minimum and maximum threshold for better performance, and maybe even limit the region of interest (ROI) Here are the steps along with a few low resolution .gif files for clarity. 
 
 * Region of Interest
@@ -74,7 +75,7 @@ Once calibrated, you can start capturing data. This means that the capture softw
 * A contextual `REC` GUI panel will appear that displays the session name, elapsed recording time, and stop button for recording
 * When you want to stop recording press `stop` in the `REC` contextual GUI or press either `s` or `r` on your keyboard.    
 
-### Where's the recording?
+### Where is the recording saved?
 By default, each recording will live in its own unique data folder contained in the `pupil_recordings` folder. You can make as many recordings as you like.  No recording will be overwritten.  An example default folder structure that contains three recordings would look like this.
 * `pupil_recordings`
   * 2014-06-21
@@ -84,6 +85,7 @@ By default, each recording will live in its own unique data folder contained in 
 
 Read more about [recording](Pupil-Capture#recording)
 
+<a name="visualize" />
 ## Visualize
 Now that you have recorded some data, you can play a video with the gaze positions mapped into the space of the video from your recording.  See [visualizations demo video](http://youtu.be/P2c4h5d8BEA) made using the Simple Player scripts.  There are two methods for creating visualizations of your data:
 * [[Pupil Player]] - playback and visualization software *work in progress*  
