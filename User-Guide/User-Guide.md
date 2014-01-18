@@ -10,18 +10,18 @@ This guide will cover all aspects of getting up and running with **Pupil**.  Bef
 Yes to both of the above? Continue to the Table of Contents!
 
 ## Table of Contents
-1. [[Basic Workflow]] - Quick start steps for getting started using Pupil in your eye tracking project
+1. [[Basic Workflow]] - Quick-start for a typical workflow with Pupil
   1. [Setup](Basic-Workflow#start-capture) 
   1. [Calibrate](Basic-Workflow#calibrate)
   1. [Record](Basic-Workflow#record)
   1. [Visualize](Basic-Workflow#visualize)
-2. [[Pupil Capture]]
+2. [[Pupil Capture]] - Detailed discussion of Pupil Capture software 
   2. [Environment](Pupil-Capture#environment)
   2. [All Calibration Methods](Pupil-Capture#calibration)
   2. [Recording](Pupil-Capture#recording)
-3. [[Pupil Player]]
-4. [[Simple Player]]
-5. [[Plugins]]
+3. [[Pupil Player]] - Detailed discussion of Pupil Player *WIP* 
+4. [[Simple Player]] - How to use Simple Player 
+5. [[Plugins]] 
 6. [[Data Format]]
 
 
