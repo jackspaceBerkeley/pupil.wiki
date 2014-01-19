@@ -15,7 +15,7 @@ Yes to both of the above? Continue to the Table of Contents!
   1. [Calibrate](Basic-Workflow#calibrate)
   1. [Record](Basic-Workflow#record)
   1. [Visualize](Basic-Workflow#visualize)
-2. [[Tips and Tricks]]
+2. [[Use Environment]]
   2. Lighting
 3. [[Pupil Capture]] - Detailed discussion of Pupil Capture software 
   3. [Environment](Pupil-Capture#environment)
