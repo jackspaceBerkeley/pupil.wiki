@@ -5,7 +5,8 @@ Pupil uses two cameras. One camera that records a subject's eye movements, that 
 Make sure that the Pupil is properly tracked. Make sure that the world camera is in focus and aimed at the are you plan to calibrate in.
 
 ### Calibration Methods
-First select the calibration method you would like to use: 
+First select the calibration method you would like to use:
+ 
 ![Calibration Methods](media/screenshots/calibration_selection.png)
 
 #### Screen Marker Calibration
@@ -46,7 +47,7 @@ This method is for special situations and far distances. Usually not required.
 ### Calibration Results
 Clicking on "show calibration" will show information on the calibration quality. The number of samples should be more that 180. The fraction of used data points should be more that 0.75.
 
-![Calibration Results](/media/screenshots/calibration_result.png)
+![Calibration Results](media/screenshots/calibration_result.png)
 
 The green outline show the calibrated area. Orange shows the sampled data points. Red shows outliers, usually these are blinks.
 
