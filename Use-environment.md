@@ -9,7 +9,7 @@ The eye camera in its most basic version is modified to "see" visible and IR spe
 
 <a name="indoor-use-tungsten" />
 ### Indoor Use with Tungsten Light
-But normal tungsten lights emit lots of IR that will show up on the eye-camera image. Without modifications, Pupil should be used in a room with LED, NEON or Fluorescent Lighting. IR-Filters will help a lot.
+Normal tungsten lights emit lots of IR that will show up on the eye-camera image.For best results, Pupil should be used in a room with LED, NEON or Fluorescent Lighting.
 
 <a name="outdoor-use" />
 ### Outdoor Use
