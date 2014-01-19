@@ -1,5 +1,3 @@
-Guide for developing plugins... Overview to go here... work in progress...
-
 <a name="world-plugin" />
 ## World Process Plugins
 The world process can load plugins for easy integration of new features. Plugins have full access to the world capture img, recent pupil positions, recent gaze positions, and user input. You can create new interface elements and even new OpenGL windows.
