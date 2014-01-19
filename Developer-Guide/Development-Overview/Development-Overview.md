@@ -32,11 +32,11 @@ Most, and preferably all coordination and control happens within the World proce
 <a name="ipc" />
 ### Inter-Process-Communication
 IPC objects called `g_pool` connect the world and eye process.  There are three IPC objects:
-
+```python
     g_pool.pupil_queue = Queue() # a mulitprocessing.queue
     g_pool.eye_rx, g_pool.eye_tx = Pipe(False) # a unidirectional mulitprocessing.pipe
     g_pool.quit = RawValue(c_bool,0) # a shared boolean value
-
+```
 See where `g_pool` is created in the [source code][g-pool].
 
 <a name="pupil-queue" />
@@ -44,7 +44,7 @@ See where `g_pool` is created in the [source code][g-pool].
 Python `Mulitprocessing.Queue` streams timestampped information from the eye process to the world process.
 
 The pupil detector plugins, run by the Eye process are required to return a result in the form of a Python dictionary with *at least* the following content:
-
+```python
     result = {}
     result['timestamp'] = frame.timestamp
     result['norm_pupil'] = (x,y) # pupil center in normalized coordinates
@@ -56,7 +56,7 @@ The pupil detector plugins, run by the Eye process are required to return a resu
     result['norm_pupil'] = None
 
     return result
-
+```
 This dictionary is sent into the `pupil_queue`. The queue is emptied and read in the world process. Mapping from pupil position to gaze position happens here. The mapping function is supplied by a calibration plugin.
 
 <a name="world-eye-control" />
