@@ -1,0 +1,56 @@
+
+
+## Calibration
+Pupil uses two cameras. One camera that records a subject's eye movements, that we call the eye camera, and another that records the subject's field of vision, that we call the world camera. In order to know what someone is looking at, we first need to find the parameters to a function that correlates these two streams of information.
+
+### Before every calibration
+Make sure that the Pupil is properly tracked. Make sure that the world camera is in focus and aimed at the are you plan to calibrate in.
+
+### Calibration Methods
+First select the calibration method you would like to use: 
+
+#### Screen Marker Calibration
+This is the preferred method to get started. It is best suited for close range eye-tracking in a narrow field of view.
+
+1. select screen marker calibration
+2. select monitor to show calibration and full screen if desired.
+3. type "c" to start calibration
+4. follow the marker on the screen with your eye's, try to keep your head still.
+5. after calibration is done, the calibration window will close.
+6. use show calibration so evaluate the calibration quality.
+
+#### Manual Marker calibration
+This method is done with an operator and a subject. It is suited for midrange distances and can accommodate a wide field of view. You need a marker made of concentric circles. Download here and print or display on smartphone/tablet.
+
+1. select screen marker calibration
+2. type "c" to start
+3. step in from of the subject in the distance you would like to calibrate. (1.5-2m)
+4. ask the subject to follow the marker.
+5. show the marker to the subject and hold still. You will here a "click" sound and a second later a "tick" sound. In between data is sampled.
+6. move the marker to the next location and hold still.
+7. repeat until you have covered the subjects field of view (generally about 9 points should suffice)
+8. show 'stop marker' or type "c" to stop calibration.
+9. use show calibration so evaluate the calibration quality.
+
+#### Natural Features Calibration
+This method is for special situations and far distances. Usually not required.
+
+1. select natural features calibration
+2. type "c" to start
+3. tell the subject to look a point in the scene.
+4. click on that point in the world window.
+5. data will be sampled.
+6. repeat until you have covered the subjects field of view (generally about 9 points should suffice)
+7. type "c" to stop calibration.
+8. use show calibration so evaluate the calibration quality.
+
+### Calibration Results
+Clicking on "show calibration" will show information on the calibration quality. The number of samples should be more that 180. The fraction of used data points should be more that 0.75.
+
+The green outline show the calibrated area. Orange shows the sampled data points. Red shows outliers, usually these are blinks.
+
+### Notes on calibration accuracy
+Using 9-point calibration (I like using the player on a secondary screen) you should easily be able to archive tracking accuracy within the physiological limits (1-2 visual degrees).
+
+* Any calibration run is accurate only at its depth level relative to the eye (parallax error).
+* Any calibration is only accurate to the field of view (in the world video) that you calibrated. For example: If during your calibration you only looked at markers or natural features (depending on your calibration method) that are in the left half, you will not have good accuracy in the right half.
