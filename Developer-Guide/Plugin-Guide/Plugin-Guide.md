@@ -14,7 +14,7 @@ At the time of writing these functions where implemented using the plug-in struc
 
 <a name="plugin-class" />
 ### Plugin Class Template
-If you want to make your own plugin, you can create a class that inherits from Plug_In. You can find the base class along with docs and example code in [pupil_src/shared_modules/plug_in.py](https://github.com/pupil-labs/pupil/tree/master/pupil_src/shared_modules/plug_in.py).
+If you want to make your own plugin, you can create a class that inherits from Plug_In. You can find the base class along with docs and example code in [plugin.py](https://github.com/pupil-labs/pupil/tree/master/pupil_src/shared_modules/plug_in.py).
 
 <a name="plugin-integration" />
 ### Make Your Own Plugin
