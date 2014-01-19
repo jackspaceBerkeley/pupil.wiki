@@ -25,7 +25,7 @@ gaze_positions.npy This files is a numpy file format. We define the coordinates 
 
 | gaze x | gaze y | pupil x | pupil y | timestamp | confidence |
 | --- | --- | --- | --- | --- | --- |
-'gaze x' & 'gaze y' are floating point numbers. Normalized around the video center. These coordinates are already mapped into the world space. This means that they show the thing your subject was looking at.
+gaze x' & 'gaze y' are floating point numbers. Normalized around the video center. These coordinates are already mapped into the world space. This means that they show the thing your subject was looking at.
 
 'pupil x' & 'pupil_y' are floating point numbers. Normalized around the video center. They indicate the detected position of the pupil in the eye space!
 
