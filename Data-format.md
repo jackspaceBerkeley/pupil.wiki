@@ -22,9 +22,9 @@ status, img2 = capture.read() # second frame...
 ## Gaze Positions
 gaze_positions.npy This files is a numpy file format. We define the coordinates of the pupil in the eye video as the pupil center point. These positions gets mapped into the world space and thus becomes the gaze point. This is the current center of the subject visual attention, called the gaze point. We store the gaze positions along with some additional information in a numpy array.
 
-| --- | --- | --- | --- | --- | --- |
-| gaze x | gaze y | pupil x | pupil y | timestamp | confidence |
 
+| gaze x | gaze y | pupil x | pupil y | timestamp | confidence |
+| --- | --- | --- | --- | --- | --- |
 'gaze x' & 'gaze y' are floating point numbers. Normalized around the video center. These coordinates are already mapped into the world space. This means that they show the thing your subject was looking at.
 
 'pupil x' & 'pupil_y' are floating point numbers. Normalized around the video center. They indicate the detected position of the pupil in the eye space!
