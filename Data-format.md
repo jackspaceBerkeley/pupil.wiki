@@ -6,7 +6,7 @@ Every time you click record in Pupil's capture software, it outputs the world vi
 * info.csv a file with meta data
 * additionally a few more files may be saved. More on this later.
 
-These files are stored in a newly created folder inside "your_pupil_folder/recordings/your_recording_name/ XXX" where XXX is an incrementing number. It will never overwrite previous recordings!
+These files are stored in a newly created folder inside `your_pupil_folder/recordings/your_recording_name/ XXX` where `XXX` is an incrementing number. It will never overwrite previous recordings!
 
 ## World Video Stream
 A DIVX compressed video stream of the world view in a .avi container. The video is compressed using ffmpeg's default settings. It gives a good balance between image quality and files size. It plays on most plattforms. The frame rate of this file is set to your capture frame rate. This depends on the camera you use.
@@ -25,13 +25,14 @@ gaze_positions.npy This files is a numpy file format. We define the coordinates 
 
 | gaze x | gaze y | pupil x | pupil y | timestamp | confidence |
 | --- | --- | --- | --- | --- | --- |
-gaze x' & 'gaze y' are floating point numbers. Normalized around the video center. These coordinates are already mapped into the world space. This means that they show the thing your subject was looking at.
 
-'pupil x' & 'pupil_y' are floating point numbers. Normalized around the video center. They indicate the detected position of the pupil in the eye space!
+`gaze x` & `gaze y` are floating point numbers. Normalized around the video center. These coordinates are already mapped into the world space. This means that they show the thing your subject was looking at.
 
-'timestamp' is the time when the eye-camera image that is received by Pupil_Capture. It is derived from CLOCK_MONOTONIC on Linux on MacOS it is the time in seconds (floating point) since the epoch. Using this information together with the world video timestamps we can correlate both data streams.
+`pupil x` & `pupil_y` are floating point numbers. Normalized around the video center. They indicate the detected position of the pupil in the eye space!
 
-'confidence' a measure from 0 to 1 on how confident the detector is about accuracy of the pupil detection result.
+`timestamp` is the time when the eye-camera image that is received by Pupil_Capture. It is derived from CLOCK_MONOTONIC on Linux on MacOS it is the time in seconds (floating point) since the epoch. Using this information together with the world video timestamps we can correlate both data streams.
+
+`confidence` a measure from 0 to 1 on how confident the detector is about accuracy of the pupil detection result.
 
 ## Looking at the data
 You can read and inspect pupil_positions.npy with a couple lines of python code:
@@ -74,7 +75,7 @@ positions = np.load("path_to_data_folder/gaze_positions.npy")
 np.savetxt("/Full/Path/To/Directory/positions.csv", positions, delimiter=",")
 # you could also just save gaze_pos (from above example) like so:
 np.savetxt("/Full/Path/To/Directory/gaze_pos.csv", gaze_pos, delimiter=",")
-'''
+```
 
 
 ## Simple Data visualization
@@ -99,7 +100,7 @@ plt.show()
 ## Synchronisation
 The Pupil capture software runs multiple processes. The world video feed and the eye video feed run and record at the frame rates set by their capture devices (cameras). This allows us to be more flexible. Instead of locking everything into one frame rate, we can capture every feed at specifically set rates. But this also means that we sometimes record world video frames with multiple gaze positions (higher eye-frame rate) or without any (no pupil detected or lower eye frame rate).
 
-In 'calibrate.py' you can find a function that takes world and eye timestamped data and correlates the two. The input data for this function is not in the same format as you will find in the Data dir, you will have to convert first!
+In `calibrate.py` you can find a function that takes world and eye timestamped data and correlates the two. The input data for this function is not in the same format as you will find in the Data dir, you will have to convert first!
 
 ```python
 def preprocess_data(pupil_pts,ref_pts):
