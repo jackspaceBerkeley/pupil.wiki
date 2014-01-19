@@ -16,7 +16,7 @@ At the time of writing these functions where implemented using the plug-in struc
 ### Plugin Class Template
 If you want to make your own plugin, you can create a class that inherits from Plug_In. You can find the base class along with docs and example code in `pupil_src/shared_modules/plug_in.py`.
 
-<a name="plug-in-integration" />
+<a name="plugin-integration" />
 ### Make Your Own Plugin
 To run your plugin all you need to do is import and add it to the plugins list in world.py:
 
