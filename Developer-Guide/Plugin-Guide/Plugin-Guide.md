@@ -15,6 +15,20 @@ At the time of writing these functions where implemented using the plug-in struc
 <a name="plugin-class" />
 ## Plugin Class Template
 
-<a name="diy-plugin" />
+<a name="custom-plugin" />
 ### Make Your Own Plugin
-Want to make your own plugin... Coming soon...
+To run your plugin all you need to do is import and add it to the plugins list in world.py:
+
+```python
+import Your_Plugin 
+g.plugins.append(Your_Plugin(required args))
+```
+
+If you want to close your plugin all you need to do is:
+
+```python
+self.alive = False # from within your Plugin
+# or
+your_plugin.alive = False # from outside
+```
+This will first call Your_Plugin.cleanup() and then destroy the class instance.
