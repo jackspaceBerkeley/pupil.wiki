@@ -31,4 +31,3 @@ If you have questions, encounter any problems, or want to share progress -- writ
   2. [Making Your Own Plugin](Plugin-Guide#plugin-integration)
 3. [Pupil Hardware Development](Pupil Hardware Development) - Documentation and discussion on open-source camera mounts, optics, and cameras.
   3. [Camera Mounts](Pupil-Hardware-Development#camera-mounts)
-  3. [Optics](Pupil-Hardware-Development#camera-optics)
