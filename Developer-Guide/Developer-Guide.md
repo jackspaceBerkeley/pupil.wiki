@@ -28,7 +28,7 @@ If you have questions, encounter any problems, or want to share progress -- writ
 2. [Plugin Guide](Plugin Guide) - Overview of plugin structure, existing plugins, and how to make your own plugins.
   2. [World Process Plugins](Plugin-Guide#world-plugin)
   2. [Plugin Class Template](Plugin-Guide#plugin-class)
-  2. [Making Your Own Plugin](Plugin-Guide#diy-plugin)
+  2. [Making Your Own Plugin](Plugin-Guide#plugin-integration)
 3. [Pupil Hardware Development](Pupil Hardware Development) - Documentation and discussion on open-source camera mounts, optics, and cameras.
   3. [Camera Mounts](Pupil-Hardware-Development#camera-mounts)
   3. [Optics](Pupil-Hardware-Development#camera-optics)
