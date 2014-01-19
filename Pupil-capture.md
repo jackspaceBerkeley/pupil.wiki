@@ -6,7 +6,7 @@ Make sure that the Pupil is properly tracked. Make sure that the world camera is
 
 ### Calibration Methods
 First select the calibration method you would like to use: 
-![Calibration Methods][/media/screenshots/calibration_selection.png]
+![Calibration Methods](media/screenshots/calibration_selection.png)
 
 #### Screen Marker Calibration
 This is the preferred method to get started. It is best suited for close range eye-tracking in a narrow field of view.
