@@ -1,6 +1,8 @@
+Like any Eye-Tracker, the enviroment influences tracking preformance, here some background information.
+
 <a name=lighting-conditions" />
 ## Lighting conditions
-Pupil uses a method called "Dark Pupil Infrared Tracking." This makes it easier to detect and segment the pupil in the infrared (IR) spectrum. Using this method, the pupil appears as a dark spot and the iris as much brighter, regardless of its color in the visible spectrum.  
+Pupil uses a method called "Dark Pupil Infrared Tracking." This makes it easier to detect and segment the pupil in the infrared (IR) spectrum. Using this method, the pupil appears as a dark spot and the iris as much brighter, regardless of its color in the visible spectrum.
 Observing the the eye in the visible light spectrum you (and a camera) will see all kinds of environmental reflections on the cornea.  These reflections will have even greater contrast than the border between the pupil and iris! Attempts to find the pupil center using edge detection usually fails in the visible light spectrum because the surround gives better edges than the pupil.
 
 <a name="indoor-use" />
