@@ -15,13 +15,15 @@ Yes to both of the above? Continue to the Table of Contents!
   1. [Calibrate](Basic-Workflow#calibrate)
   1. [Record](Basic-Workflow#record)
   1. [Visualize](Basic-Workflow#visualize)
-2. [[Pupil Capture]] - Detailed discussion of Pupil Capture software 
-  2. [Environment](Pupil-Capture#environment)
-  2. [All Calibration Methods](Pupil-Capture#calibration)
-  2. [Recording](Pupil-Capture#recording)
-3. [[Pupil Player]] - Detailed discussion of Pupil Player *WIP* 
-4. [[Simple Player]] - How to use Simple Player 
-5. [[Data Format]]
+2. [[Tips and Tricks]]
+  2. Lighting
+3. [[Pupil Capture]] - Detailed discussion of Pupil Capture software 
+  3. [Environment](Pupil-Capture#environment)
+  3. [All Calibration Methods](Pupil-Capture#calibration)
+  3. [Recording](Pupil-Capture#recording)
+4. [[Pupil Player]] - Detailed discussion of Pupil Player *WIP* 
+5. [[Simple Player]] - How to use Simple Player 
+6. [[Data Format]]
 
 
 
