@@ -1,15 +1,15 @@
 ## Calibration
 Pupil uses two cameras. One camera that records a subject's eye movements, that we call the eye camera, and another that records the subject's field of vision, that we call the world camera. In order to know what someone is looking at, we first need to find the parameters to a function that correlates these two streams of information.
 
-### Before every calibration
+## Before every calibration
 Make sure that the Pupil is properly tracked. Make sure that the world camera is in focus and aimed at the are you plan to calibrate in.
 
-### Calibration Methods
+## Calibration Methods
 First select the calibration method you would like to use:
  
 ![Calibration Methods](media/screenshots/calibration_selection.png)
 
-#### Screen Marker Calibration
+### Screen Marker Calibration
 This is the preferred method to get started. It is best suited for close range eye-tracking in a narrow field of view.
 
 1. select screen marker calibration
@@ -19,7 +19,7 @@ This is the preferred method to get started. It is best suited for close range e
 5. after calibration is done, the calibration window will close.
 6. use show calibration so evaluate the calibration quality.
 
-#### Manual Marker calibration
+### Manual Marker calibration
 This method is done with an operator and a subject. It is suited for midrange distances and can accommodate a wide field of view. You need a marker made of concentric circles. Download here and print or display on smartphone/tablet.
 
 1. select screen marker calibration
@@ -32,7 +32,7 @@ This method is done with an operator and a subject. It is suited for midrange di
 8. show 'stop marker' or type "c" to stop calibration.
 9. use show calibration so evaluate the calibration quality.
 
-#### Natural Features Calibration
+### Natural Features Calibration
 This method is for special situations and far distances. Usually not required.
 
 1. select natural features calibration
@@ -44,14 +44,14 @@ This method is for special situations and far distances. Usually not required.
 7. type "c" to stop calibration.
 8. use show calibration so evaluate the calibration quality.
 
-### Calibration Results
+## Calibration Results
 Clicking on "show calibration" will show information on the calibration quality. The number of samples should be more that 180. The fraction of used data points should be more that 0.75.
 
 ![Calibration Results](media/screenshots/calibration_result.png)
 
 The green outline show the calibrated area. Orange shows the sampled data points. Red shows outliers, usually these are blinks.
 
-### Notes on calibration accuracy
+## Notes on calibration accuracy
 Using screen based 9 point calibration method (we like to use a secondary screen) you should easily be able to archive tracking accuracy within the physiological limits (1-2 visual degrees).
 
 * Any calibration run is accurate only at its depth level relative to the eye (parallax error).
