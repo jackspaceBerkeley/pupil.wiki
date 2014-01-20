@@ -52,7 +52,7 @@ Clicking on "show calibration" will show information on the calibration quality.
 The green outline show the calibrated area. Orange shows the sampled data points. Red shows outliers, usually these are blinks.
 
 ### Notes on calibration accuracy
-Using 9-point calibration (I like using the player on a secondary screen) you should easily be able to archive tracking accuracy within the physiological limits (1-2 visual degrees).
+Using screen based 9 point calibration method (we like to use a secondary screen) you should easily be able to archive tracking accuracy within the physiological limits (1-2 visual degrees).
 
 * Any calibration run is accurate only at its depth level relative to the eye (parallax error).
 * Any calibration is only accurate to the field of view (in the world video) that you calibrated. For example: If during your calibration you only looked at markers or natural features (depending on your calibration method) that are in the left half, you will not have good accuracy in the right half.
