@@ -22,4 +22,4 @@ If you are an individual planning on using **Pupil** [exclusively for noncommerc
 <img width="600" src="media/headset/diy_explosion.png" />
 </p>
 
-[website]: http://pupil-labs.com/projects
+[website]: http://pupil-labs.com/pupil
