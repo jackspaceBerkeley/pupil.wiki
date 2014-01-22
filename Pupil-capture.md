@@ -20,7 +20,12 @@ This is the preferred method to get started. It is best suited for close range e
 6. use show calibration so evaluate the calibration quality.
 
 ### Manual Marker calibration
-This method is done with an operator and a subject. It is suited for midrange distances and can accommodate a wide field of view. You need a marker made of concentric circles. Download here and print or display on smartphone/tablet.
+This method is done with an operator and a subject. It is suited for midrange distances and can accommodate a wide field of view. You need a marker made of concentric circles, like the two shown below. 
+
+[[/media/calibration-markers/manual_calibration_marker-01.png]]
+[[/media/calibration-markers/manual_calibration_marker-02.png]]
+
+Download markers and print or display on smartphone/tablet.
 
 1. select screen marker calibration
 2. type "c" to start
