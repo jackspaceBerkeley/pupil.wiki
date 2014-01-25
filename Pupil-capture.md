@@ -14,7 +14,7 @@ This is the preferred method to get started. It is best suited for close range e
 
 1. select screen marker calibration
 2. select monitor to show calibration and full screen if desired.
-3. type "c" to start calibration
+3. type `c` to start calibration
 4. follow the marker on the screen with your eye's, try to keep your head still.
 5. after calibration is done, the calibration window will close.
 6. use show calibration so evaluate the calibration quality.
@@ -28,7 +28,7 @@ This method is done with an operator and a subject. It is suited for midrange di
 [Download markers to print](media/calibration-markers/pupil_calibration_marker.pdf) or display on smartphone/tablet screen.
 
 1. select screen marker calibration
-2. type "c" to start
+2. type `c` to start
 3. step in from of the subject in the distance you would like to calibrate. (1.5-2m)
 4. ask the subject to follow the marker.
 5. show the marker to the subject and hold still. You will here a "click" sound and a second later a "tick" sound. In between data is sampled.
@@ -41,12 +41,12 @@ This method is done with an operator and a subject. It is suited for midrange di
 This method is for special situations and far distances. Usually not required.
 
 1. select natural features calibration
-2. type "c" to start
+2. type `c` to start
 3. tell the subject to look a point in the scene.
 4. click on that point in the world window.
 5. data will be sampled.
 6. repeat until you have covered the subjects field of view (generally about 9 points should suffice)
-7. type "c" to stop calibration.
+7. type `c` to stop calibration.
 8. use show calibration so evaluate the calibration quality.
 
 ## Calibration Results
