@@ -11,16 +11,16 @@ Yes to both of the above? Continue to the Table of Contents!
 
 ## Table of Contents
 1. [[Basic Workflow]] - Quick-start for a typical workflow with Pupil
-  1. [Setup](Basic-Workflow#start-capture) 
-  1. [Calibrate](Basic-Workflow#calibrate)
-  1. [Record](Basic-Workflow#record)
-  1. [Visualize](Basic-Workflow#visualize)
+  1. [Setup](Basic-Workflow#wiki-start-capture) 
+  1. [Calibrate](Basic-Workflow#wiki-calibrate)
+  1. [Record](Basic-Workflow#wiki-record)
+  1. [Visualize](Basic-Workflow#wiki-visualize)
 2. [[Environment]]
-  2. [Lighting](Environment#lighting-conditions)
+  2. [Lighting](Environment#wiki-lighting-conditions)
 3. [[Pupil Capture]] - Detailed discussion of Pupil Capture software 
   3. [Intro](Pupil-Capture)
-  3. [All Calibration Methods](Pupil-Capture#calibration)
-  3. [Recording](Pupil-Capture#recording)
+  3. [All Calibration Methods](Pupil-Capture#wiki-calibration)
+  3. [Recording](Pupil-Capture#wiki-recording)
 4. [[Pupil Player]] - Detailed discussion of Pupil Player *WIP* 
 5. [[Simple Player]] - How to use Simple Player 
 6. [[Data Format]]
