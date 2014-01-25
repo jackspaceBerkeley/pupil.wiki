@@ -24,13 +24,15 @@ All files are hosted in a separate git repository
 
 Or direct `git clone` the latest revision
 
-	git clone http://code.google.com/p/pupil.hardware/ 
-
+```git
+git clone http://code.google.com/p/pupil.hardware/ 
+```
 If you want an older version, just checkout an older version.  In this example we checkout `rev006` rev006 with the git version id of `6ad49c6066d5`
 
-	git clone http://code.google.com/p/pupil.hardware/ 
-	git checkout 6ad49c6066d5       
-
+```git
+git clone http://code.google.com/p/pupil.hardware/ 
+git checkout 6ad49c6066d5       
+```
 Revision commits and their git ids are listed
 
 	https://code.google.com/p/pupil/source/list?repo=hardware
