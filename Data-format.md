@@ -1,15 +1,15 @@
 Every time you click record in Pupil's capture software, it outputs the world video stream and the pupil positions in two different files:
 
-* world.avi Video stream of the world view
-* timestamps.npy 1d array of timestamps for each world video frame.
-* gaze_positions.npy 2d array of gaze positions.
-* info.csv a file with meta data
+* `world.avi` Video stream of the world view
+* `timestamps.npy` 1d array of timestamps for each world video frame.
+* `gaze_positions.npy` 2d array of gaze positions.
+* `info.csv` a file with meta data
 * additionally a few more files may be saved. More on this later.
 
 These files are stored in a newly created folder inside `your_pupil_folder/recordings/your_recording_name/ XXX` where `XXX` is an incrementing number. It will never overwrite previous recordings!
 
 ## World Video Stream
-A DIVX compressed video stream of the world view in a .avi container. The video is compressed using ffmpeg's default settings. It gives a good balance between image quality and files size. It plays on most plattforms. The frame rate of this file is set to your capture frame rate. This depends on the camera you use.
+A DIVX compressed video stream of the world view in a .avi container. The video is compressed using ffmpeg's default settings. It gives a good balance between image quality and files size. It plays on most platforms. The frame rate of this file is set to your capture frame rate. This depends on the camera you use.
 
 OpenCV has a capture module that can be used to extract still frames from the video:
 ```python
@@ -19,25 +19,40 @@ status, img1 = capture.read() # extract the first frame
 status, img2 = capture.read() # second frame...
 ```
 
-## Gaze Positions
-gaze_positions.npy This files is a numpy file format. We define the coordinates of the pupil in the eye video as the pupil center point. These positions gets mapped into the world space and thus becomes the gaze point. This is the current center of the subject visual attention, called the gaze point. We store the gaze positions along with some additional information in a numpy array.
+## Coordinate Systems
+For `v0.3.6` and above, we updated to a normalized coordinate system. In previous versions of Pupil, what we called the “normalized” coordinate system put the origin - `0,0` - at the center of the image and `1,1` at the top right corner of the image. 
 
+We’re trying to reduce the number of coordinate systems used between different representations of images. From now on we only use two coordinate systems.
+* Normalized Space
+
+  Origin at the bottom left and `1,1` at the top right. This is the OpenGL convention and what we find to be an intuitive representation. This is the coordinate system we use most in Pupil. Vectors in this coordinate system are specified by a norm prefix or suffix in their variable name.
+
+* Image Coordinate System
+
+  In some rare cases we use the image coordinate system. This is mainly for pixel access of the image arrays. Here one unit is a pixel and the origin is the top left and the bottom right is the maximum x,y.
+
+Simple player scripts are updated to work with new normalized coordinate system. Don’t worry, recordings made with the legacy coordinate system will still work. We simply check the version in the `info.csv` file and then use the appropriate method for the version with which the capture was made.
+
+## Gaze Positions
+`gaze_positions.npy` This file is a `numpy` file format. Coordinates of the pupil center in the eye video are called the **pupil position**, that has x,y coordinates normalized as described in the coordinate system above. 
+
+The **pupil position** get mapped into the world space and thus becomes the **gaze position**.  This is the current center of the subject visual attention -- or what you're looking at in the world. We store the gaze positions along with some additional information in a numpy array.
 
 | gaze x | gaze y | pupil x | pupil y | timestamp | confidence |
 | --- | --- | --- | --- | --- | --- |
 
-`gaze x` & `gaze y` are floating point numbers. Normalized around the video center. These coordinates are already mapped into the world space. This means that they show the thing your subject was looking at.
+`gaze x` & `gaze y` are floating point numbers. Normalized following the Image Coordinate System convention, defined above.  These coordinates are already mapped into the world space. This means that they will show you what you were looking at (or what your subject was looking at).
 
-`pupil x` & `pupil_y` are floating point numbers. Normalized around the video center. They indicate the detected position of the pupil in the eye space!
+`pupil x` & `pupil_y` are floating point numbers. Normalized following the Image Coordinate System convention. Pupil positions indicate the detected position of the pupil in the space of the eye video feed!
 
-`timestamp` is the time when the eye-camera image that is received by Pupil_Capture. It is derived from CLOCK_MONOTONIC on Linux on MacOS it is the time in seconds (floating point) since the epoch. Using this information together with the world video timestamps we can correlate both data streams.
+`timestamp` is the time when the Eye Camera image is received by Pupil_Capture. It is derived from CLOCK_MONOTONIC on Linux and MacOS.  This number is the time in seconds (floating point) since the epoch. Using this information together with the World Video timestamps we can correlate both data streams.
 
 `confidence` a measure from 0 to 1 on how confident the detector is about accuracy of the pupil detection result.
 
 ## Looking at the data
-You can read and inspect pupil_positions.npy with a couple lines of python code:
+You can read and inspect `pupil_positions.npy` with a couple lines of python code:
 
-```python
+```python 
 import numpy as np
 positions = np.load("path_to_data_folder/gaze_positions.npy")
 number_of_data_points = positions.shape[0]
@@ -66,7 +81,7 @@ gaze_pos = positions[:,0:2]
 pupil_pos = positions[:,2,4] 
 ```
 
-We find numpy to be extremely robust and convenient. But, if you want to get data out of the numpy file and while keeping the structure. See numpy documentation on savetxt function here -- lots of options on how numbers are formatted. Simple example below.
+We find numpy to be extremely robust and convenient. But, if you want to get data out of the numpy file and preserve the data structure, you can use [numpy's `savetxt` function](http://docs.scipy.org/doc/numpy/reference/generated/numpy.savetxt.html).  There are lots of options on how numbers are formatted. Simple example below.
 
 ```python
 # in this example we will dump the entire positions array into a csv file delimited by commas
@@ -76,7 +91,6 @@ np.savetxt("/Full/Path/To/Directory/positions.csv", positions, delimiter=",")
 # you could also just save gaze_pos (from above example) like so:
 np.savetxt("/Full/Path/To/Directory/gaze_pos.csv", gaze_pos, delimiter=",")
 ```
-
 
 ## Simple Data visualization
 Calculate and display the first derivative of gaze y positon using matplotlib:
