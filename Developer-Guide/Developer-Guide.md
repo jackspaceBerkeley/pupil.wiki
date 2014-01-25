@@ -14,20 +14,20 @@ If you have questions, encounter any problems, or want to share progress -- writ
 
 1. [Development Overview](Development Overview) - Overview of Language, Code Structure, and General Conventions.
   1. [Language](Development-Overview#language)
-  1. [Process Structure](Development-Overview#process-structure)
-    1. [Eye Process](Development-Overview#eye-process)
-    1. [World Process](Development-Overview#world-process)
-    1. [Inter Process Communication (IPC)](Development-Overview#ipc)
-      1. [Pupil Queue](Development-Overview#pupil-queue)
-      1. [Control: World -> Eye](Development-Overview#world-eye-control)
+  1. [Process Structure](Development-Overview#wiki-process-structure)
+    1. [Eye Process](Development-Overview#wiki-eye-process)
+    1. [World Process](Development-Overview#wiki-world-process)
+    1. [Inter Process Communication (IPC)](Development-Overview#wiki-inter-process-communication)
+      1. [Pupil Queue](Development-Overview#wiki-pupil-queue)
+      1. [Control: World -> Eye](Development-Overview#wiki-world-eye-control)
       1. [Quit](Development-Overview#quit)
-  1. [Timing and Data Conventions](Development-Overview#timing-conventions)
-  1. [Git Conventions](Development-Overview#git-conventions)
+  1. [Timing and Data Conventions](Development-Overview#wiki-timing-conventions)
+  1. [Git Conventions](Development-Overview#wiki-git-conventions)
     1. Branches
     1. Issues
 2. [Plugin Guide](Plugin Guide) - Overview of plugin structure, existing plugins, and how to make your own plugins.
-  2. [World Process Plugins](Plugin-Guide#world-plugin)
-  2. [Plugin Class Template](Plugin-Guide#plugin-class)
-  2. [Making Your Own Plugin](Plugin-Guide#plugin-integration)
+  2. [World Process Plugins](Plugin-Guide#wiki-world-plugin)
+  2. [Plugin Class Template](Plugin-Guide#wiki-plugin-class)
+  2. [Making Your Own Plugin](Plugin-Guide#wiki-plugin-integration)
 3. [Pupil Hardware Development](Pupil Hardware Development) - Documentation and discussion on open-source camera mounts, optics, and cameras.
-  3. [Camera Mounts](Pupil-Hardware-Development#camera-mounts)
+  3. [Camera Mounts](Pupil-Hardware-Development#wiki-camera-mounts)
