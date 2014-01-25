@@ -28,5 +28,5 @@ This will save a file called `world_viz.avi` within the data folder you supplied
 Take a look at [this demo video][yt-simple-player] for different Simple Player visualizations. 
 
 
-[simple-player-app]: (https://github.com/pupil-labs/pupil/releases/tag/v0.3.5)
-[yt-simple-player]: (http://youtu.be/P2c4h5d8BEA)
+[simple-player-app]: https://github.com/pupil-labs/pupil/releases/tag/v0.3.5
+[yt-simple-player]: http://youtu.be/P2c4h5d8BEA
