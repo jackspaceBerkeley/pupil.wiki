@@ -69,7 +69,11 @@ Pupil Server is used to broadcast data over the network using the excellent libr
 Starting Pupil Server is easy.
 * Go to the Controls GUI
 * Click start/stop server or click the `s` key on your keyboard.  This will open a modal GUI window with the default broadcasting address.
+ 
+  ![Start Pupil Server](media/screenshots/pupil-server-start.png)
 * If you want to change the address, just type in the address after the `tcp://`
+
+  ![Change Stream Address](media/screenshots/pupil-server-address.png)
 
 ### Look at Streaming Data
 If you want to see the result of data streaming from Pupil Server, you can just open up your browser (e.g. Chrome, Safari, Firefox) and paste the address into the navigation bar.  In Chrome this will automatically start a download of the stream.  Once you stop the stream, you can open up the download in a text editor to see the data.
