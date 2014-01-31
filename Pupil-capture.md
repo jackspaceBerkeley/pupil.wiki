@@ -76,4 +76,4 @@ If you want to see the result of data streaming from Pupil Server, you can just 
 
 We have written some simple Python scripts that you can try using Pupil Server to have your gaze control a mouse. Or just print out streaming from Pupil Server.  Check out [Pupil Tools at this gist](https://gist.github.com/willpatera/7908319).
 
-If you want to learn more about the internals of Pupil Server, head over to [Data Format](Data-Format#pupil-server). 
+If you want to learn more about the internals of Pupil Server, head over to [Data Format](Data-Format#wiki-pupil-server). 
