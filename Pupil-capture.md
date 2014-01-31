@@ -61,3 +61,19 @@ Using screen based 9 point calibration method (we like to use a secondary screen
 
 * Any calibration run is accurate only at its depth level relative to the eye (parallax error).
 * Any calibration is only accurate to the field of view (in the world video) that you calibrated. For example: If during your calibration you only looked at markers or natural features (depending on your calibration method) that are in the left half, you will not have good accuracy in the right half.
+
+## Pupil Server
+Pupil Server is used to broadcast data over the network using the excellent library [Zero MQ](http://zeromq.org/).
+
+### Start Pupil Server
+Starting Pupil Server is easy.
+* Go to the Controls GUI
+* Click start/stop server or click the `s` key on your keyboard.  This will open a modal GUI window with the default broadcasting address.
+* If you want to change the address, just type in the address after the `tcp://`
+
+### Look at Streaming Data
+If you want to see the result of data streaming from Pupil Server, you can just open up your browser (e.g. Chrome, Safari, Firefox) and paste the address into the navigation bar.  In Chrome this will automatically start a download of the stream.  Once you stop the stream, you can open up the download in a text editor to see the data.
+
+We have written some simple Python scripts that you can try using Pupil Server to have your gaze control a mouse. Or just print out streaming from Pupil Server.  Check out [Pupil Tools at this gist](https://gist.github.com/willpatera/7908319).
+
+If you want to learn more about the internals of Pupil Server, head over to [Data Format](Data-Format#pupil-server). 
