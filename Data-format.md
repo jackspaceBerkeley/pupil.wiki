@@ -148,3 +148,27 @@ def preprocess_data(pupil_pts,ref_pts):
             break
     return cal_data
 ```
+
+## Pupil Server
+Using Pupil Server you can easily send stream data over the network.  For an introduction on how to use Pupil server go to [Pupil Capture](Pupil-capture#wiki-pupil-server). 
+
+### Message Format for Pupil Server 
+Messages from pupil server are broadcast as simple strings with newline delimiters.  This formatting happens in pupil_server.  See these lines of code as reference.  A raw message sent from Pupil server would look like this:
+
+```
+Pupil
+confidence:0.695435635564
+norm_gaze:(-0.23400470399355955, 0.23847916737192332)
+apparent_pupil_size:41.609413147
+norm_pupil:(0.76884605884552, 0.35504735310872393)
+timestamp:1389761135.56
+```
+
+In this example string we **did not** exclude `timestamp`, `norm_pupil`, `confidence`, and `apparent_pupil_size` in the exclude list.   
+
+### Filtering messages broadcast by Pupil Server
+Filtering the message that pupil server is broadcasting is very easy!  All you have to do is modify the exclude_list in the [pupil server plugin](#).  If you want only the normalized gaze coordinates, and nothing else, to be broadcast by pupil server, then just add to the list of things to be excluded.  Example code snippet below.
+
+```python
+self.exclude_list = ['ellipse','pos_in_roi','major','minor','axes','angle','center', 'timestamp', 'norm_pupil', 'confidence','apparent_pupil_size']
+```
