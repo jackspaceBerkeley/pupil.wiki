@@ -1,3 +1,6 @@
+##About
+Pupil Capture is the software used with the Pupil Headset. It reads the video streams coming from world and eye camera. Using this we do gaze tracking, recording, reference surface tracking and realtime streaming.
+
 ## Calibration
 Pupil uses two cameras. One camera that records a subject's eye movements, that we call the eye camera, and another that records the subject's field of vision, that we call the world camera. In order to know what someone is looking at, we first need to find the parameters to a function that correlates these two streams of information.
 
@@ -28,14 +31,14 @@ This method is done with an operator and a subject. It is suited for midrange di
 [Download markers to print](media/calibration-markers/pupil_calibration_marker.pdf) or display on smartphone/tablet screen.
 
 1. select screen marker calibration
-2. type `c` to start
-3. step in from of the subject in the distance you would like to calibrate. (1.5-2m)
-4. ask the subject to follow the marker.
-5. show the marker to the subject and hold still. You will here a "click" sound and a second later a "tick" sound. In between data is sampled.
-6. move the marker to the next location and hold still.
-7. repeat until you have covered the subjects field of view (generally about 9 points should suffice)
-8. show 'stop marker' or type "c" to stop calibration.
-9. use show calibration so evaluate the calibration quality.
+1. type `c` to start
+1. step in from of the subject in the distance you would like to calibrate. (1.5-2m)
+1. ask the subject to follow the marker.
+1. show the marker to the subject and hold still. You will here a "click" sound and a second later a "tick" sound. In between data is sampled.
+1. move the marker to the next location and hold still.
+1. repeat until you have covered the subjects field of view (generally about 9 points should suffice)
+1. show 'stop marker' or type "c" to stop calibration.
+1. use show calibration so evaluate the calibration quality.
 
 ### Natural Features Calibration
 This method is for special situations and far distances. Usually not required.
