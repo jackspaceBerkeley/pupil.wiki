@@ -16,7 +16,7 @@ This is similar to a video player check out all knobs and dials of the GUI. Pupi
 
 
 ## Export Video with Visualizations
-The Exporter will run  in the background and export your video with the current visualization settings. You need to make sure that your exports have a good filename. 
+Using the exporter you can save out videos. It will run  in the background and export your video with the current visualization settings. Please make sure that your exports have a good filename. 
 
 ## Plugins
-Pupil Player uses the same Plugin framework found in Pupil Capture to add functionality. We implement all visualizations, marker tracking and the exporter using this structure. Very little (often none) work needs to be done to make a Capture Plugin work for the Pupil Player and vice versa. For more see the developer guide.
+Pupil Player uses the same Plugin framework found in Pupil Capture to add functionality. We implement all visualizations, marker tracking and the exporter using this structure. Very little (often none) work needs to be done to make a Capture Plugin work for the Pupil Player and vice versa. For more see the [developer guide](https://github.com/pupil-labs/pupil/wiki/Plugin%20Guide).
