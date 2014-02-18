@@ -10,6 +10,10 @@ At the time of writing these functions where implemented using the plug-in struc
 * Realtime Streaming of Pupil and Gaze using [0MQ][0mq]
 * Marker Detector
 
+<a name="player-plugin" />
+## Pupil Player Plugins
+The Pupil Player uses the identical plugin structure. Little or no work need to be done to use a Player Plugin in Capture and vice versa.
+
 <a name="plugin-class" />
 ### Plugin Class Template
 If you want to make your own plugin, you can create a class that inherits from Plug_In. You can find the base class along with docs and example code in [plugin.py](https://github.com/pupil-labs/pupil/tree/master/pupil_src/shared_modules/plugin.py).
