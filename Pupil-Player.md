@@ -11,7 +11,8 @@ python main.py "path/to/recording_directory"
 
 ## Using Pupil Player
 This is similar to a video player check out all knobs and dials of the GUI. Pupil Player will *never* remove or overwrite any of your data gathered during capture.
-!(Pupil Player)[/media/pupil_player_screeshot.png]
+
+![Pupil Player Screenshot](media/screenshots/pupil_player_main.png)
 
 ## Export Video with Visualizations
 The Exporter will run  in the background and export your video with the current visualization settings. You need to make sure that your exports have a good filename. 
