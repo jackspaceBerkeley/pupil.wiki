@@ -1,3 +1,5 @@
+![Pupil Player Screenshot](media/screenshots/pupil_player_main.png)
+
 ## About
 Pupil Player is the second tool you will you after Pupil Capture. It is a media and data visualizer at its core. You will use it to look at Pupil Capture recording. Visualize your data and export it. Features like the reference surface tracker found in Pupil Capture are also available here to do after the fact surface tracking.
 
@@ -12,7 +14,6 @@ python main.py "path/to/recording_directory"
 ## Using Pupil Player
 This is similar to a video player check out all knobs and dials of the GUI. Pupil Player will *never* remove or overwrite any of your data gathered during capture.
 
-![Pupil Player Screenshot](media/screenshots/pupil_player_main.png)
 
 ## Export Video with Visualizations
 The Exporter will run  in the background and export your video with the current visualization settings. You need to make sure that your exports have a good filename. 
