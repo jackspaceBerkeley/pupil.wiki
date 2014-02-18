@@ -12,7 +12,7 @@ A quick note on operating systems -- If you have a choice we recommend the OS's 
 
 <a name="get-pupil-app" />
 ## Get the Pupil App
-If you want to use Pupil Software and don't need to make changes to the source code, you can download and run our latest standalone Pupil app bundles from our [release page][release-page]. Follow the instructions written on the release page. Its dead simple. No need to read anything below this line.
+If you want to use Pupil Software and don't need to make changes to the source code, you can download and run our latest standalone Pupil app bundles from our [release page][release-page]. Follow the instructions written on the release page. Its dead simple. *No need to read anything below this line.*
 
 We are always working on new features, fixing bugs, and making improvements so make sure to visit the [release page][release-page] frequently to get the latest!
 
