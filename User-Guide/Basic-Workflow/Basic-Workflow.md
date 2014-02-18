@@ -89,6 +89,6 @@ Read more about [recording](Pupil-Capture#recording)
 ## Visualize
 Now that you have recorded some data, you can play a video with the gaze positions mapped into the space of the video from your recording.  See [visualizations demo video](http://youtu.be/P2c4h5d8BEA) made using the Simple Player scripts.  There are two methods for creating visualizations of your data:
 * [[Pupil Player]] - playback and visualization software *work in progress*  
-* [[Simple Player]] - stand alone bundled app and visualization scripts
+* [[Simple Player]] - simple visualization scripts
 
 [video]: http://youtu.be/PXo0k7WmGYs
