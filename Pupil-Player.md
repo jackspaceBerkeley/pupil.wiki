@@ -12,7 +12,7 @@ python main.py "path/to/recording_directory"
 ```
 
 ## Using Pupil Player
-This is similar to a video player check out all knobs and dials of the GUI. Pupil Player will *never* remove or overwrite any of your data gathered during capture.
+This is similar to a video player check out all knobs and dials of the GUI. Pupil Player will **never** remove or overwrite any of your data gathered during capture.
 
 
 ## Export Video with Visualizations
