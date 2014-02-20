@@ -68,7 +68,7 @@ Using screen based 9 point calibration method (we like to use a secondary screen
 
 
 ## Recording
-Clicking in start/stop recording or hitting 'r' will toggle recording. Have a look at [Data-Format]. To see what you get.
+Clicking in start/stop recording or hitting 'r' will toggle recording. Have a look at Data Format. To see what you get.
 
 
 ## Pupil Server
