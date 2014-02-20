@@ -65,6 +65,12 @@ Using screen based 9 point calibration method (we like to use a secondary screen
 * Any calibration run is accurate only at its depth level relative to the eye (parallax error).
 * Any calibration is only accurate to the field of view (in the world video) that you calibrated. For example: If during your calibration you only looked at markers or natural features (depending on your calibration method) that are in the left half, you will not have good accuracy in the right half.
 
+
+
+## Recording
+Clicking in start/stop recording or hitting 'r' will toggle recording. Have a look at [Data-Format]. To see what you get.
+
+
 ## Pupil Server
 Pupil Server is used to broadcast data over the network using the excellent library [Zero MQ](http://zeromq.org/).
 
