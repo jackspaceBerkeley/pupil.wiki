@@ -83,12 +83,37 @@ If you want to see the result of data streaming from Pupil Server, you can just 
 
 We have written some simple Python scripts that you can try using Pupil Server to have your gaze control a mouse. Or just print out streaming from Pupil Server.  Check out [Pupil Tools at this gist](https://gist.github.com/willpatera/7908319).
 
-## Pupil Server
-Using Pupil Server you can easily send stream data over the network.  For an introduction on how to use Pupil server go to [Pupil Capture](Pupil-capture#wiki-pupil-server). 
 
-### Receiving Data
+### Receiving Data with your own app.
 ZeroMQ has bindings to many languages. Reading the stream using python goes like so:
 ```python
+import zmq
+ 
+#network setup
+port = "5000"
+context = zmq.Context()
+socket = context.socket(zmq.SUB)
+socket.connect("tcp://127.0.0.1:"+port)
+#filter by messages by stating string 'STRING'. '' receives all messages
+socket.setsockopt(zmq.SUBSCRIBE, '')
+ 
+while True:
+    msg = socket.recv()
+    print "raw msg:\n", msg
+    
+    items = msg.split("\n") 
+    msg_type = items.pop(0)
+    items = dict([i.split(':') for i in items[:-1] ])
+    
+    if msg_type == 'Pupil':
+        try:
+            print "norm_gaze: ", items['norm_gaze']
+ 
+        except KeyError:
+            pass
+    else:
+        # process non gaze position events from plugins here
+        pass
 ```
 
 ### Message Format for Pupil Server 
