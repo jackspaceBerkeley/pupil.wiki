@@ -81,9 +81,6 @@ Starting Pupil Server is easy.
 ### Look at Streaming Data
 If you want to see the result of data streaming from Pupil Server, you can just open up your browser (e.g. Chrome, Safari, Firefox) and paste the address into the navigation bar.  In Chrome this will automatically start a download of the stream.  Once you stop the stream, you can open up the download in a text editor to see the data.
 
-We have written some simple Python scripts that you can try using Pupil Server to have your gaze control a mouse. Or just print out streaming from Pupil Server.  Check out [Pupil Tools at this gist](https://gist.github.com/willpatera/7908319).
-
-
 ### Receiving Data with your own app.
 ZeroMQ has bindings to many languages. Reading the stream using python goes like so:
 ```python
@@ -115,6 +112,8 @@ while True:
         # process non gaze position events from plugins here
         pass
 ```
+
+We have written some simple Python scripts that you can try using Pupil Server to have your gaze control a mouse. Or just print out streaming from Pupil Server.  Check out [Pupil Tools at this gist](https://gist.github.com/willpatera/7908319).
 
 ### Message Format for Pupil Server 
 Messages from pupil server are broadcast as simple strings with newline delimiters.  This formatting happens in pupil_server.  See these lines of code as reference.  A raw message sent from Pupil server would look like this:
