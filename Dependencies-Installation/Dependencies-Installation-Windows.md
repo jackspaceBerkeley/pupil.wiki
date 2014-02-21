@@ -1,3 +1,11 @@
+## Installation Options
+For Windows there are two routes for installation.  
+
+* **New** as of 02/22/2014 - Fork [Rich Stoner's Windows branch](https://github.com/richstoner/pupil/tree/windows) and read his [installation instructions](https://github.com/richstoner/pupil/blob/windows/win7notes.md)
+* Or, follow the below installation instructions. 
+
+-------------------------------------------------
+
 ## Install Dependencies
 Many thanks to Hector Palada for his work on getting Pupil up and running on Windows 8 (64 bit). Here are his notes on the installation process. For discussion or questions on Windows installation head over to the [Pupil Google Group][google-group].
 
