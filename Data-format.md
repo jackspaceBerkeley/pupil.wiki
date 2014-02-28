@@ -41,9 +41,9 @@ The **pupil position** get mapped into the world space and thus becomes the **ga
 | gaze x | gaze y | pupil x | pupil y | timestamp | confidence |
 | --- | --- | --- | --- | --- | --- |
 
-`gaze x` & `gaze y` are floating point numbers. Normalized following the Image Coordinate System convention, defined above.  These coordinates are already mapped into the world space. This means that they will show you what you were looking at (or what your subject was looking at).
+`gaze x` & `gaze y` are floating point numbers. Following the 'Normalized Space' Coordinate System convention, defined above.  These coordinates are already mapped into the world space. This means that they will show you what you were looking at (or what your subject was looking at).
 
-`pupil x` & `pupil_y` are floating point numbers. Normalized following the Image Coordinate System convention. Pupil positions indicate the detected position of the pupil in the space of the eye video feed!
+`pupil x` & `pupil_y` are floating point numbers.Again, Following the 'Normalized Space' Coordinate System convention. Pupil positions indicate the detected position of the pupil in the space of the eye video feed!
 
 `timestamp` is the time when the Eye Camera image is received by Pupil_Capture. It is derived from CLOCK_MONOTONIC on Linux and MacOS.  This number is the time in seconds (floating point) since the epoch. Using this information together with the World Video timestamps we can correlate both data streams.
 
