@@ -136,7 +136,8 @@ timestamp:1389761135.56
 In this example string we **did not** exclude `timestamp`, `norm_pupil`, `confidence`, and `apparent_pupil_size` in the exclude list.   
 
 ### Filtering messages broadcast by Pupil Server
-Filtering the message that pupil server is broadcasting is very easy!  All you have to do is modify the exclude_list in the [pupil server plugin](https://github.com/pupil-labs/pupil/blob/master/pupil_src/capture/pupil_server.py#L29).  If you want only the normalized gaze coordinates, and nothing else, to be broadcast by pupil server, then just add to the list of things to be excluded.  Example code snippet below.
+In general the pupil_server will stream any event and any message from the pupil server, a lot of stuff! This may not be desirable. This is why we have the exclude list. You put stuff in there that you do not want streamed. 
+All you have to do is modify the exclude_list in the [pupil server plugin](https://github.com/pupil-labs/pupil/blob/master/pupil_src/capture/pupil_server.py#L29).  If you want only the normalized gaze coordinates, and nothing else, to be broadcast by pupil server, then just add to the list of things to be excluded.  Example code snippet below.
 
 ```python
 self.exclude_list = ['ellipse','pos_in_roi','major','minor','axes','angle','center', 'timestamp', 'norm_pupil', 'confidence','apparent_pupil_size']
