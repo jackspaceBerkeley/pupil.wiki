@@ -22,7 +22,7 @@ Yes to both of the above? Continue to the Table of Contents!
   3. [All Calibration Methods](Pupil-Capture#wiki-calibration)
   3. [Recording](Pupil-Capture#wiki-recording)
   3. [Streaming Data](Pupil-Capture#wiki-pupil-server)
-4. [[Pupil Player]] - Detailed discussion of Pupil Player *WIP* 
+4. [[Pupil Player]] - Detailed discussion of Pupil Player 
 5. [[Simple Player]] - How to use Simple Player 
 6. [[Data Format]]
 
