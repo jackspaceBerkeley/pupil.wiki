@@ -10,6 +10,11 @@ Once you have a Pupil Headset all you need to do is install the Pupil bundled ap
 
 A quick note on operating systems -- If you have a choice we recommend the OS's in this order: Linux, Mac, Windows. Pupil is equally well supported on Mac and Linux. Getting Pupil running on Linux is the most convenient. Windows is supported through the user community, and currently not all features are available.
 
+## Minimum Hardware Specs
+We are able to make recordings with Pupil Capture on a 2010 11inch Macbook Air. The CPU of our test machine is a Intel Core2Duo SU9400 - this means that Pupil should run on any "i" type intel processor now.
+
+This test was done using Linux, we know that some internals on MacOS are slightly less efficient so you may need a little bit more steam if you run MacOS (any recent Mac will do fine though.) 
+
 <a name="get-pupil-app" />
 ## Get the Pupil App
 If you want to use Pupil Software and don't need to make changes to the source code, you can download and run our latest standalone Pupil app bundles from our [release page][release-page]. Follow the instructions written on the release page. Its dead simple. *No need to read anything below this line.*
