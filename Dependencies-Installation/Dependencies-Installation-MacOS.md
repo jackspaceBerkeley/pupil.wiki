@@ -46,7 +46,7 @@ PyOpenGL, ZMQ, ...
     sudo pip install numexpr
     sudo pip install billiard
 
-**Advanced:** If you're not use system python, you will need `py-objc`
+**Advanced:** If you're not using system python, you will need `py-objc`
 
     sudo pip install -U pyobjc-core
     sudo pip install -U pyobjc
