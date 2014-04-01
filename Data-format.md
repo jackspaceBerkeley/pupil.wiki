@@ -78,7 +78,7 @@ gaze_x = positions[:,0]
 gaze_y = positions[:,1]
 # Or if we want gaze_pos as x,y pair and pupil_pos as a separate array we could do this
 gaze_pos = positions[:,0:2]
-pupil_pos = positions[:,2,4] 
+pupil_pos = positions[:,2:4] 
 ```
 
 We find numpy to be extremely robust and convenient. But, if you want to get data out of the numpy file and preserve the data structure, you can use [numpy's `savetxt` function](http://docs.scipy.org/doc/numpy/reference/generated/numpy.savetxt.html).  There are lots of options on how numbers are formatted. Simple example below.
