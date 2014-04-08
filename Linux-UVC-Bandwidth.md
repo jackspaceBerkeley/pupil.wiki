@@ -12,6 +12,7 @@
     sudo make install
     sudo rmmod uvcvideo
     sudo modprobe uvcvideo quirks=0x440
+    sudo sh -c 'echo "options uvcvideo quirks=0x440" > /etc/modprobe.d/pupil_uvc_cam.conf'
 
 
 
