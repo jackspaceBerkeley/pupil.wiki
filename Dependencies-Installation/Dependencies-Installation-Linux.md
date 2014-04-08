@@ -62,7 +62,7 @@ If you don't want these changes to be permanent do the following instead.
     sudo modprobe uvcvideo quirks=0x80
 
 Sometimes if you are faced with serious bandwidth issues, it may help to patch and recompile the uvc driver:
-[Linx-UVC-patch]
+[Patch Guide](Linux-UVC-Bandwidth)
 
 
 [opencv]: http://opencv.org/
