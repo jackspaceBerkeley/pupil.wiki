@@ -2,7 +2,7 @@ These instructions have been tested for MacOS 10.8 and 10.9.  Use the linked web
 
 ## Install Apple Dev Tools
 * Install the latest [Apple Developer Command Line Tools][apple-clt] -- free, but requires Apple ID.
-* Download and install XQuartz - [http://xquartz.macosforge.org/downloads/SL/XQuartz-2.7.4.dmg][xquartz]
+<!--* Download and install XQuartz - [http://xquartz.macosforge.org/downloads/SL/XQuartz-2.7.4.dmg][xquartz]-->
 
 ## Install Homebrew
 [Homebrew][brew] describes itself as "the missing package manager for OSX."  It makes development on MacOS much easier, [plus it's open source][brew-github].  Install with the ruby script.  
