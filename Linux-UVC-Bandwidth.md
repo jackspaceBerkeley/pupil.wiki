@@ -5,7 +5,8 @@
     cd media_build 
     ./build --main-git
     cd media
-    git apply https://gist.githubusercontent.com/mkassner/10134241/raw/1c9f632bd1894fb7dab000ba4dbcadcbf1ca271f/mjepg_bandwidth.patch
+    wget https://gist.githubusercontent.com/mkassner/10134241/raw/1c9f632bd1894fb7dab000ba4dbcadcbf1ca271f/mjepg_bandwidth.patch
+    git apply mjepg_bandwidth.patch  
     cd ../
     make -C v4l/
     sudo make install
