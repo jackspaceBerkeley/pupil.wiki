@@ -12,7 +12,7 @@ Now lets install homebrew's python
 
    brew install python
 
-Add Homebrew installed executables and Python scripts to your path.  Add the following two lines to your ~/.bash_profile.
+Add Homebrew installed executables and Python scripts to your path.  Add the following two lines to your ~/.bash_profile. (you can open textedit like so: sudo open ~/.bash_profile)
 
     export PATH=/usr/local/bin:/usr/local/sbin:$PATH
     export PYTHONPATH=/usr/local/lib/python2.7/site-packages:$PYTHONPATH
@@ -48,6 +48,5 @@ PyOpenGL, ZMQ, ...
 **That's it -- you're Done!**
 
 [apple-clt]: https://developer.apple.com/downloads/
-[xquartz]: http://xquartz.macosforge.org/downloads/SL/XQuartz-2.7.4.dmg
 [brew]: http://brew.sh/
 [brew-github]: https://github.com/Homebrew/homebrew
