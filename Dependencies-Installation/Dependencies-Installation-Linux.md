@@ -61,9 +61,9 @@ If you don't want these changes to be permanent do the following instead.
     sudo rmmod uvcvideo
     sudo modprobe uvcvideo quirks=0x80
 
-Sometimes if you are faced with serious bandwidth issues, then you may have to decrease the eye-cam resolution. Navigate to [capture/main.py][eye_size] and modify the eye_size variable:
+Sometimes if you are faced with serious bandwidth issues, it may help to patch and recompile the uvc driver:
+[Linx-UVC-patch]
 
-    eye_size = (360,240)
 
 [opencv]: http://opencv.org/
 [atb]: http://anttweakbar.sourceforge.net/doc/
