@@ -39,7 +39,7 @@ Let's get started! Its time to put `brew` to work! Just copy paste commands into
 PyOpenGL, ZMQ, ... 
 
     pip install PyOpenGL
-    pip install pyzmq
+    pip install pyzmq==13.1
     pip install numexpr
     pip install billiard
     pip install pyobjc-core
