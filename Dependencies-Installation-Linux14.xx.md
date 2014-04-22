@@ -1,21 +1,15 @@
-These installation instructions are proven to work on 64bit Ubuntu 12.10 and 12.04LTS running on a virtual machine install of Ubuntu and a native Linux install on a Core2Duo Dell Workstation, Lenovo Thinkpad X201, and MacBook Pro, and MacBook Air.
+These installation instructions are proven to work on 64bit Ubuntu 14.04LTS running on a virtual machine.
 
 ## Install Dependecies
 
 Let's get started! Its time for `apt-get`.  Just copy paste into the terminal and listen to your machine purr.
 
-    sudo apt-get install python-opengl mesa-common-dev  libglu1-mesa-dev libglfw2  git python-setuptools libv4l-dev v4l-utils cmake graphviz python-zmq curl python-pip
+    sudo apt-get install python-opengl mesa-common-dev libglu1-mesa-dev git python-setuptools libv4l-dev v4l-utils cmake python-zmq python-pip libav-tools python-opencv
 
-Install the new version of numpy, numexpr, scipy with `pip`
+Install the numexpr with `pip`
 
-    sudo pip install numpy
-    sudo pip install scipy
     sudo pip install numexpr
-    sudo pip install matplotlib
 
-Install [OpenCV][opencv] 2.4.6.1 and dependencies via script
-
-    curl https://raw.githubusercontent.com/jayrambhia/Install-OpenCV/master/Ubuntu/2.4/opencv2_4_8.sh | sh
 
 Install [anttweakbar][atb] manually
 
@@ -32,18 +26,14 @@ Install [anttweakbar][atb] manually
 
 install [glfw3][glfw] manually
 
-    sudo apt-get install -y xorg-dev
     cd ~/
     git clone http://github.com/glfw/glfw
     cd glfw/
     cmake -G "Unix Makefiles"  -DBUILD_SHARED_LIBS=TRUE
     sudo make install
+    sudo ln -s /usr/local/lib/libglfw.so.3 /usr/lib/libglfw.so.3 
     cd ../
     sudo rm -r glfw
-    sudo apt-get -y remove libglfw2
-    sudo apt-get -y remove xorg-dev
-    sudo apt-get -y autoremove
-    sudo apt-get -y install xorg
 
 That's it -- **Done!**
 
