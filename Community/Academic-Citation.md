@@ -1,6 +1,6 @@
 We have been asked a few times about how to cite Pupil in academic research. Please cite our technical report paper, available on [arxiv.org](http://arxiv.org/abs/1405.0006). Alternately, you can cite William Patera and Moritz Kassner's joint thesis from MIT, 2012. 
 
-### Pupil Technical Report
+## Pupil Technical Report
 
 **Abstract**
 
