@@ -52,17 +52,7 @@ That's it -- **Done!**
 ## USB Bandwidth on Linux
 The Linux UVC driver is very picky with bandwidth allocation. Combined with the fact that most webcams are greedy and like to ask for 100% bandwidth, that makes it almost impossible to run 2 webcams on the same USB controller. Below is a fix that allows it to work regardless. If you have a computer with one USB controller for each Camera (most machines have two), then there is no need for the fix. Just plug in one camera per controller.  
 
-Apply a bandwidth limitation quirk. Paste the below line into your terminal and then reboot.
-
-    sudo sh -c 'echo "options uvcvideo quirks=0x80" > /etc/modprobe.d/pupil_uvc_cam.conf'
-
-If you don't want these changes to be permanent do the following instead.
-
-    sudo rmmod uvcvideo
-    sudo modprobe uvcvideo quirks=0x80
-
-Sometimes if you are faced with serious bandwidth issues, it may help to patch and recompile the uvc driver:
-[Patch Guide](Linux-UVC-Bandwidth)
+[UVC Bandwidth Patch Guide](Linux-UVC-Bandwidth)
 
 
 [opencv]: http://opencv.org/
