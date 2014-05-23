@@ -1,9 +1,14 @@
 ### modify the UVC driver to run Pupil **Dev** from a single USB controller
 These commands are also used by the patch_uvc_driver.sh script that comes with the linux Pupil_Capture bundle.
 
+Apply a bandwidth limitation quirk. Paste the below line into your terminal and then reboot.
+
+    sudo sh -c 'echo "options uvcvideo quirks=0x80" > /etc/modprobe.d/pupil_uvc_cam.conf'
+
+If you don't want these changes to be permanent do the following instead.
+
     sudo rmmod uvcvideo
     sudo modprobe uvcvideo quirks=0x80
-    sudo sh -c 'echo "options uvcvideo quirks=0x80" > /etc/modprobe.d/pupil_uvc_cam.conf'
 
 ### modify the UVC driver to run Pupil **Pro** from a single USB controller
 This does not work with Pupil Dev (its eye camera does not like it). 
