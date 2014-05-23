@@ -1,4 +1,12 @@
-### modify the UVC driver to run Pupil pro from a single USB controller
+### modify the UVC driver to run Pupil **Dev** from a single USB controller
+These commands are also used by the patch_uvc_driver.sh script that comes with the linux Pupil_Capture bundle.
+
+    sudo rmmod uvcvideo
+    sudo modprobe uvcvideo quirks=0x80
+    sudo sh -c 'echo "options uvcvideo quirks=0x80" > /etc/modprobe.d/pupil_uvc_cam.conf'
+
+### modify the UVC driver to run Pupil **Pro** from a single USB controller
+This does not work with Pupil Dev (its eye camera does not like it). 
 
     apt-get install patchutils libproc-processtable-perl
     git clone git://linuxtv.org/media_build.git 
@@ -14,6 +22,5 @@
     sudo modprobe uvcvideo quirks=0x440 jpg_compression=2
     sudo sh -c 'echo "options uvcvideo quirks=0x440 jpg_compression=2" > /etc/modprobe.d/pupil_uvc_cam.conf'
 
-
-
+A reboot is recommended. jpg_compression=3 should work as well.
 
