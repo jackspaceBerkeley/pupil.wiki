@@ -29,8 +29,8 @@ Let's get started! Its time to put `brew` to work! Just copy paste commands into
     brew install numpy
     brew install scipy
     brew tap homebrew/science
-    brew install ffmpeg
-    brew install opencv
+    brew install ffmpeg --HEAD --with-tools
+    brew install opencv --with-ffmpeg
     brew install anttweakbar
     brew tap homebrew/versions
     brew install glfw3
