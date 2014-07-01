@@ -1,4 +1,4 @@
-##About
+## About
 Pupil Capture is the software used with the Pupil Headset. It reads the video streams coming from world and eye camera. Using this we do gaze tracking, recording, reference surface tracking and realtime streaming.
 
 ## Calibration
