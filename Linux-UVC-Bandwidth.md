@@ -13,7 +13,7 @@ If you don't want these changes to be permanent do the following instead.
 ### modify the UVC driver to run Pupil **Pro** from a single USB controller
 This does not work with Pupil Dev (its eye camera does not like it). 
 
-    apt-get install patchutils libproc-processtable-perl
+    sudo apt-get install patchutils libproc-processtable-perl git
     git clone git://linuxtv.org/media_build.git 
     cd media_build 
     ./build --main-git
