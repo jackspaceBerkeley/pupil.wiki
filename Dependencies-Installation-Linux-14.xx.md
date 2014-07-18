@@ -26,6 +26,7 @@ Install [anttweakbar][atb] manually
 
 install [glfw3][glfw] manually
 
+    sudo apt-get install libxrandr-dev libxi-dev libxcursor-dev
     cd ~/
     git clone http://github.com/glfw/glfw
     cd glfw/
