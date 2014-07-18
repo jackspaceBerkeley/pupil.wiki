@@ -4,7 +4,7 @@ These installation instructions are proven to work on 64bit Ubuntu 14.04LTS runn
 
 Let's get started! Its time for `apt-get`.  Just copy paste into the terminal and listen to your machine purr.
 
-    sudo apt-get install python-opengl mesa-common-dev libglu1-mesa-dev git python-setuptools libv4l-dev v4l-utils cmake python-zmq python-pip libav-tools python-opencv
+    sudo apt-get install python-opengl mesa-common-dev libglu1-mesa-dev git python-setuptools libv4l-dev v4l-utils cmake python-zmq python-dev python-pip libav-tools python-opencv
 
 Install the numexpr with `pip`
 
