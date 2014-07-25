@@ -8,11 +8,11 @@ These instructions have been tested for MacOS 10.8 and 10.9.  Use the linked web
 
     ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
 
-Now lets install homebrew's python.
+Install Homebrew `Python`.
 
     brew install python
 
-Add Homebrew installed executables and Python scripts to your path.  Add the following two lines to your ~/.bash_profile. (you can open textedit like so: `sudo open ~/.bash_profile`)
+Add Homebrew installed executables and Python scripts to your path.  Add the following two lines to your ~/.bash_profile. (you can open textedit from the terminal like so: `sudo open ~/.bash_profile`)
 
     export PATH=/usr/local/bin:$PATH
     export PYTHONPATH=/usr/local/lib/python2.7/site-packages:$PYTHONPATH
