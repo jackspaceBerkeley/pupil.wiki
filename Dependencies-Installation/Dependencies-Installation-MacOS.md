@@ -14,7 +14,7 @@ Now lets install homebrew's python.
 
 Add Homebrew installed executables and Python scripts to your path.  Add the following two lines to your ~/.bash_profile. (you can open textedit like so: `sudo open ~/.bash_profile`)
 
-    export PATH=/usr/local/bin:/usr/local/sbin:$PATH
+    export PATH=/usr/local/bin:$PATH
     export PYTHONPATH=/usr/local/lib/python2.7/site-packages:$PYTHONPATH
 
 *Don't have a ~/.bash_profile?* No problem, create one.
