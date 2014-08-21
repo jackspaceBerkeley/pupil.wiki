@@ -28,6 +28,6 @@ If this is the first time hearing about the **Pupil** project we recommend you v
 </table>
 
 ## Questions?
-Check out our [[Community]] page for different ways of getting in touch.
+Check out the [[Community]] page for different ways of getting in touch.
 
 [website]: http://pupil-labs.com/pupil
