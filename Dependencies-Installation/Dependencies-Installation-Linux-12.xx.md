@@ -13,9 +13,9 @@ Install the new version of numpy, numexpr, scipy with `pip`
     sudo pip install numexpr
     sudo pip install matplotlib
 
-Install [OpenCV][opencv] 2.4.6.1 and dependencies via script
+Install [OpenCV][opencv] and dependencies via script
 
-    curl https://raw.githubusercontent.com/jayrambhia/Install-OpenCV/master/Ubuntu/2.4/opencv2_4_8.sh | sh
+    curl https://raw.githubusercontent.com/pupil-labs/Install-OpenCV/master/Ubuntu/2.4/opencv2_4_9.sh | sh
 
 Install [anttweakbar][atb] manually
 
