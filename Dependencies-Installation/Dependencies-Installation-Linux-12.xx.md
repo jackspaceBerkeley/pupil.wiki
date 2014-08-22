@@ -32,18 +32,16 @@ Install [anttweakbar][atb] manually
 
 install [glfw3][glfw] manually
 
-    sudo apt-get install -y xorg-dev
+    sudo apt-get install libxrandr-dev libxi-dev libxcursor-dev libxxf86vm-dev
     cd ~/
     git clone http://github.com/glfw/glfw
     cd glfw/
     cmake -G "Unix Makefiles"  -DBUILD_SHARED_LIBS=TRUE
     sudo make install
+    sudo ln -s /usr/local/lib/libglfw.so.3 /usr/lib/libglfw.so.3 
     cd ../
     sudo rm -r glfw
-    sudo apt-get -y remove libglfw2
-    sudo apt-get -y remove xorg-dev
-    sudo apt-get -y autoremove
-    sudo apt-get -y install xorg
+
 
 That's it -- **Done!**
 
