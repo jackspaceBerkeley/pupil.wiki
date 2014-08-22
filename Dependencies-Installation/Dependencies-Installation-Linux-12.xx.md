@@ -9,6 +9,7 @@ Let's get started! Its time for `apt-get`.  Just copy paste into the terminal an
 Install the new version of numpy, numexpr, scipy with `pip`
 
     sudo pip install numpy
+    sudo apt-get install libatlas-base-dev gfortran
     sudo pip install scipy
     sudo pip install numexpr
     sudo pip install matplotlib
