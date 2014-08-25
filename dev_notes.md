@@ -9,3 +9,8 @@ No faster than current implementation.
 
 Waiting for v4l2 to support c930e h264 capture, then wen will use dual steaming with raw for preview and h264 direct to file.
 
+
+
+## 12.04 pyav depedecies:
+use https://gist.github.com/mkassner/1caa1b45c19521c884d5
+and use https://gist.github.com/mkassner/a07778f01ddd6baaecf1 instead of the wiki opencv install script.
