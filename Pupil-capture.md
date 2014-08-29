@@ -142,3 +142,29 @@ All you have to do is modify the exclude_list in the [pupil server plugin](https
 ```python
 self.exclude_list = ['ellipse','pos_in_roi','major','minor','axes','angle','center', 'timestamp', 'norm_pupil', 'confidence','apparent_pupil_size']
 ```
+
+## Marker Tracking
+The marker tracking plugin allows you to define surfaces within your environment and track surfaces in realtime using a 5x5 square marker. We were greatly inspired by the [ArUco marker tracking library](http://www.uco.es/investiga/grupos/ava/node/26). 
+
+*  Markers - We use a 5x5 square marker. This is not the same marker that is used by ArUco (they use 7x7). *  Using a 5x5 marker gives us 64 unique markers. 
+*  Why the 5x5 grid? The 5x5 grid allows us to make smaller markers that can still be detected. Markers can be printed on paper, stickers, or displayed on the screen.
+
+See the video linked below for an introduction and workflow.
+
+**[Marker Tracking Intro Video](http://youtu.be/bmqDGE6a9kc)**
+
+### Defining Surfaces with Markers
+A surface can be defined by one or more markers. Surfaces can be defined with Pupil Capture in real-time, or offline with Pupil Player. Below we provide an outline of steps. 
+
+*  Generate markers with [this script](https://gist.github.com/willpatera/7908319#file-make_square_markers-py). 
+*  Define surfaces within your environment using one or more fiducial markers. Surfaces can be defined with a minimum of one marker. The maximum number of markers per surface is limited by the number of markers we can produce with a 5x5 grid.
+*  Use Pupil Capture or Pupil Player to register surfaces, name them, and edit them.
+*  Registered surfaces are saved automatically, so that the next time you run Pupil Capture or Pupil Player, your surfaces (if they can be seen) will appear when you start the marker tracking plugin.
+*  Surfaces defined with more than 2 markers are detected even if some markers go outside the field of vision or are obscured.
+*  We have created a window that shows registered surfaces within the world view and the gaze positions that occur within those surfaces in realtime.
+*  Streaming Surfaces with Pupil Capture - Detected surfaces as well as gaze positions relative to the surface can be streamed locally or over the network with pupil server. Check out [this video](http://youtu.be/qHmfMxGST7A) for a demonstration.
+*  Surface Metrics with Pupil Player - if you have defined surfaces, you can generate surface visibility reports or gaze count per surface. See our [blog post](http://pupil-labs.com/blog/2014/07/0392-player-release.html) for more information.
+
+
+
+
