@@ -159,6 +159,7 @@ A surface can be defined by one or more markers. Surfaces can be defined with Pu
 *  Generate markers with [this script](https://gist.github.com/willpatera/7908319#file-make_square_markers-py), or download the image below.
 
 ![All 64 Markers](http://pupil-labs.com/media/img/all_markers.png)
+NOTE: When printing markers, ensure that white space remains around the mark, unless the mark is to be affixed onto a light-colored background.
 
 *  Define surfaces within your environment using one or more fiducial markers. Surfaces can be defined with a minimum of one marker. The maximum number of markers per surface is limited by the number of markers we can produce with a 5x5 grid.
 *  Use Pupil Capture or Pupil Player to register surfaces, name them, and edit them.
