@@ -159,8 +159,7 @@ A surface can be defined by one or more markers. Surfaces can be defined with Pu
 *  Generate markers with [this script](https://gist.github.com/willpatera/7908319#file-make_square_markers-py), or download the image below.
 
 ![All 64 Markers](http://pupil-labs.com/media/img/all_markers.png)
-NOTE: When printing markers, ensure that white space remains around the mark, unless the mark is to be affixed onto a light-colored background.
-
+_Note_ When printing markers, ensure that white space remains around the square marker. You can scale the markers to different sizes, but make sure to have a white border width of at least 1.2 x the marker grid size for marker, unless the marker is affixed onto a white (or light colored) background.
 *  Define surfaces within your environment using one or more fiducial markers. Surfaces can be defined with a minimum of one marker. The maximum number of markers per surface is limited by the number of markers we can produce with a 5x5 grid.
 *  Use Pupil Capture or Pupil Player to register surfaces, name them, and edit them.
 *  Registered surfaces are saved automatically, so that the next time you run Pupil Capture or Pupil Player, your surfaces (if they can be seen) will appear when you start the marker tracking plugin.
@@ -168,6 +167,5 @@ NOTE: When printing markers, ensure that white space remains around the mark, un
 *  We have created a window that shows registered surfaces within the world view and the gaze positions that occur within those surfaces in realtime.
 *  Streaming Surfaces with Pupil Capture - Detected surfaces as well as gaze positions relative to the surface can be streamed locally or over the network with pupil server. Check out [this video](http://youtu.be/qHmfMxGST7A) for a demonstration.
 *  Surface Metrics with Pupil Player - if you have defined surfaces, you can generate surface visibility reports or gaze count per surface. See our [blog post](http://pupil-labs.com/blog/2014/07/0392-player-release.html) for more information.
-
 
 
