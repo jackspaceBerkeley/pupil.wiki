@@ -20,9 +20,12 @@ status, img2 = capture.read() # second frame...
 ```
 
 ## Coordinate Systems
-For `v0.3.6` and above, we updated to a normalized coordinate system. In previous versions of Pupil, what we called the “normalized” coordinate system put the origin - `0,0` - at the center of the image and `1,1` at the top right corner of the image. 
+For `v0.3.6` and above, we updated to a normalized coordinate system with the origin `0,0` at the bottom left and `1,1` at the top right. 
+
+In previous versions of Pupil (prior to `v0.3.6`), what we called the “normalized” coordinate system put the origin - `0,0` - at the center of the image and `1,1` at the top right corner of the image. 
 
 We’re trying to reduce the number of coordinate systems used between different representations of images. From now on we only use two coordinate systems.
+
 * Normalized Space
 
   Origin at the bottom left and `1,1` at the top right. This is the OpenGL convention and what we find to be an intuitive representation. This is the coordinate system we use most in Pupil. Vectors in this coordinate system are specified by a norm prefix or suffix in their variable name.
