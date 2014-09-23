@@ -2,7 +2,8 @@ We have been asked a few times about how to cite Pupil in academic research. Ple
 
 ## Pupil Technical Report
 
-** Title **
+**Title**
+
 Pupil: An Open Source Platform for Pervasive Eye Tracking and Mobile Gaze-based Interaction
 
 **Abstract**
@@ -31,6 +32,7 @@ Available on arxiv.org: [http://arxiv.org/abs/1405.0006](http://arxiv.org/abs/14
 ---
 ## PETMEI Workshop Paper
 **Title**
+
 Pupil: An Open Source Platform for Pervasive Eye Tracking and Mobile Gaze-based Interaction
 
 **Abstract**
@@ -39,7 +41,7 @@ In this paper we present Pupil -- an accessible, affordable, and extensible open
 
 **Permalink to Article**
 
-Available on dl.acm.org: [http://dl.acm.org/citation.cfm?doid=2638728.2641695]
+Available on dl.acm.org: [http://dl.acm.org/citation.cfm?doid=2638728.2641695](http://dl.acm.org/citation.cfm?doid=2638728.2641695)
 
 ### BibTeX Style Citation
 
