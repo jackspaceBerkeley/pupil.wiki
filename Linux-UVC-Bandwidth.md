@@ -18,14 +18,14 @@ This does not work with Pupil Dev (its eye camera does not like it).
     cd media_build 
     ./build --main-git
     cd media
-    wget https://gist.githubusercontent.com/mkassner/10134241/raw/1c9f632bd1894fb7dab000ba4dbcadcbf1ca271f/mjepg_bandwidth.patch
+    wget https://gist.githubusercontent.com/mkassner/10134241/raw/58a48f0e05c85f85a5be41a6207e0d0aebc51ac9/mjepg_bandwidth.patch
     git apply mjepg_bandwidth.patch  
     cd ../
     make -C v4l/
     sudo make install
     sudo rmmod uvcvideo
-    sudo modprobe uvcvideo quirks=0x440 jpg_compression=2
-    sudo sh -c 'echo "options uvcvideo quirks=0x440 jpg_compression=2" > /etc/modprobe.d/pupil_uvc_cam.conf'
+    sudo modprobe uvcvideo quirks=0x4040 jpg_compression=2
+    sudo sh -c 'echo "options uvcvideo quirks=0x4040 jpg_compression=2" > /etc/modprobe.d/pupil_uvc_cam.conf'
 
 (jpg_compression=3 should work as well.)
 
