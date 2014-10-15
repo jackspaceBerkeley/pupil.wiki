@@ -27,5 +27,5 @@ This does not work with Pupil Dev (its eye camera does not like it).
     sudo modprobe uvcvideo quirks=0x4040 jpg_compression=2
     sudo sh -c 'echo "options uvcvideo quirks=0x4040 jpg_compression=2" > /etc/modprobe.d/pupil_uvc_cam.conf'
 
-(jpg_compression=3 should work as well.)
+(jpg_compression=3 should work as well. if  modprobe does not work try sudo make unload before)
 
