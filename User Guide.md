@@ -24,7 +24,6 @@ Yes to both of the above? Continue to the Table of Contents!
   3. [Streaming Data](Pupil-Capture#pupil-server)
   3. [Marker Tracking](Pupil-capture#marker-tracking)
 4. [[Pupil Player]] - Detailed discussion of Pupil Player 
-5. [[Simple Player]] - How to use Simple Player 
-6. [[Data Format]]
+5. [[Data Format]]
 
 
