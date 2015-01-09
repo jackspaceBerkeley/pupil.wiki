@@ -6,6 +6,7 @@ This does not work with Pupil Dev (its eye camera does not like it).
     cd media_build 
     ./build --main-git
     cd media
+    git checkout 94acbe12f589bfcb37ed8a12c5efd14140044642
     wget https://gist.githubusercontent.com/mkassner/10134241/raw/5ea34a0269d5b4bc12ec3ee466238cf82000e29d/mjepg_bandwidth.patch
     git apply --ignore-space-change --ignore-whitespace mjepg_bandwidth.patch  
     cd ../
