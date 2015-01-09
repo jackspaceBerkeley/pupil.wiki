@@ -18,7 +18,7 @@ This does not work with Pupil Dev (its eye camera does not like it).
     cd media_build 
     ./build --main-git
     cd media
-wget https://gist.githubusercontent.com/mkassner/10134241/raw/673170c24272cf472775cf957209f9d954b9760c/mjepg_bandwidth.patch
+    wget https://gist.githubusercontent.com/mkassner/10134241/raw/673170c24272cf472775cf957209f9d954b9760c/mjepg_bandwidth.patch
     git apply --ignore-space-change --ignore-whitespace mjepg_bandwidth.patch  
     cd ../
     make -C v4l/
