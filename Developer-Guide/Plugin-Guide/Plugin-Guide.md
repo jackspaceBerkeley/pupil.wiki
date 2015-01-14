@@ -24,7 +24,7 @@ To run your plugin all you need to do is import and add it to the plugins list i
 
 ```python
 import Your_Plugin 
-g.plugins.append(Your_Plugin(required args))
+g_pool.plugins.append(Your_Plugin(required args))
 ```
 
 If you want to close your plugin all you need to do is:
