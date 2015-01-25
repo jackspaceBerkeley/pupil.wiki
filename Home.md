@@ -12,11 +12,11 @@ If this is the first time hearing about the **Pupil** project we recommend you v
 	<td><a href="https://github.com/pupil-labs/pupil/wiki/Developer-Guide">Developer Guide</a></td>
 </tr>
 <tr>
-	<td align="center"><img width="100" src="https://raw.github.com/wiki/pupil-labs/pupil/media/icons/Pupil_Logo_wiki-01.png" /></td>
-	<td  align="center"><img width="100" src="https://raw.github.com/wiki/pupil-labs/pupil/media/icons/Pupil_Logo_wiki-02.png" /></td>
-	<td align="center"><img width="100" src="https://raw.github.com/wiki/pupil-labs/pupil/media/icons/Pupil_Logo_wiki-03.png" /></td>
-	<td align="center"><img width="100" src="https://raw.github.com/wiki/pupil-labs/pupil/media/icons/Pupil_Logo_wiki-04.png" /></td>
-	<td align="center"><img width="100" src="https://raw.github.com/wiki/pupil-labs/pupil/media/icons/Pupil_Logo_wiki-05.png" /></td>
+	<td align="center"><img width="100" src="https://github.com/pupil-labs/pupil/wiki/media/icons/Pupil_Logo_wiki-01.png" /></td>
+	<td  align="center"><img width="100" src="https://github.com/pupil-labs/pupil/wiki/media/icons/Pupil_Logo_wiki-02.png" /></td>
+	<td align="center"><img width="100" src="https://github.com/pupil-labs/pupil/wiki/media/icons/Pupil_Logo_wiki-03.png" /></td>
+	<td align="center"><img width="100" src="https://github.com/pupil-labs/pupil/wiki/media/icons/Pupil_Logo_wiki-04.png" /></td>
+	<td align="center"><img width="100" src="https://github.com/pupil-labs/pupil/wiki/media/icons/Pupil_Logo_wiki-05.png" /></td>
 </tr>
 <tr>
 	<td>How and where to get your mobile eye tracking headset</td>
