@@ -25,11 +25,11 @@ This guide explains how to load our image of Ubunut 14.04 onto an SD-Card.
   ```bash
   sudo newfs_msdos -F 16 /dev/rdisk1
   ```
-4. unmount and write image (make sure the path to image and disk number are appropriate):
-  ```bash
+4. Unmount and write image (make sure the path to image and disk number are appropriate):
+```bash
   diskutil unmountDisk /dev/disk1
   sudo dd if=~/Desktop/pupil_ubuntu.dmg of=/dev/rdisk1 bs=5m
-  ```
+```
 5. Wait until done.
 6. Insert the SD-Card into the machine you want to load Ubuntu with.
 7. On Mac you will now restart and hold `alt` when the machine starts up. You will be presented with a selection of boot options. Select the one with USB logo it might mistakenly say `windows` but it will boot into Ubuntu.
