@@ -2,12 +2,10 @@ If you just want to try out Pupil on Ubunutu and you have a Mac/PC with SD-Card 
 
 This guide explains how to load our image of Ubunut 14.04 onto an SD-Card.
 
-1. insert SD-Card. (We will erase all contents!)
-2. find out its node name
-```bash
-diskutil list
-```
-This will print our somethimg like this:
+1. Insert SD-Card. (We will erase all contents!)
+2. Find out its node name
+
+Run `diskutil list` to find the SD-Card name. In the example case it is `1`. **Going forward replace the number with the one you have. **
 ```bash
 ⌘ ~/ diskutil list
 /dev/disk0
@@ -23,6 +21,18 @@ This will print our somethimg like this:
    2:                      Linux                         7.7 GB     disk1s2
    3:                 Linux_Swap                         2.0 GB     disk1s3
 ```
+3. Format the SD-Card:
+```bash
+sudo newfs_msdos -F 16 /dev/rdisk1
+```
+4. unmount and write image (make sure the path to image and disk number are appropriate):
+```bash
+diskutil unmountDisk /dev/disk1
+sudo dd if=~/Desktop/pupil_ubuntu.dmg of=/dev/rdisk1 bs=5m
+```
+5. Wait until done.
+6. Insert the SD-Card into the machine you want to load Ubuntu with.
+6 On Mac you will now restart and hold `alt` when the machine starts up. You will be presented with a selection of boot options. Select the one with USB logo it might mistakenly say `windows` but it will boot into Ubuntu.
 
 
 
