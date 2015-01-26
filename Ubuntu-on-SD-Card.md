@@ -6,7 +6,6 @@ This guide explains how to load our image of Ubunut 14.04 onto an SD-Card.
 0. Download the preprepared image:
 1. Insert SD-Card. (We will erase all contents!)
 2. Find out its node name
-
   Run `diskutil list` to find the SD-Card name. In the example case it is `1`. ** Going forward replace the number with the one you have. **
   ```bash
   ⌘ ~/ diskutil list
@@ -28,7 +27,6 @@ This guide explains how to load our image of Ubunut 14.04 onto an SD-Card.
   sudo newfs_msdos -F 16 /dev/rdisk1
   ```
 4. Unmount and write image (make sure the path to image and disk number are appropriate):
-
   ```bash
   diskutil unmountDisk /dev/disk1
   sudo dd if=~/Desktop/pupil_ubuntu.dmg of=/dev/rdisk1 bs=5m
