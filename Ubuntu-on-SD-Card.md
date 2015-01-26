@@ -39,6 +39,13 @@ This guide explains how to load our image of Ubunut 14.04 onto an SD-Card.
 
 1. Insert the SD-Card into the machine you want to load Ubuntu with.
 2. On Mac you will now restart and hold `alt` when the machine starts up. You will be presented with a selection of boot options. Select the one with USB logo it might mistakenly say `windows` but it will boot into Ubuntu. 
+3. The user password is: `pupil_pupil`. You should change that.
 
-
+##What we did to the Ubuntu installation:
+Not much really:
+0. Installed Ubuntu 14.04 on an SD-Card
+1. Patch the UVC driver
+2. Download `Pupil Player` and `Pupil Capture`. 
+3. Created launcher shortcuts.
+4. Created an image of the SD-Card.
 
