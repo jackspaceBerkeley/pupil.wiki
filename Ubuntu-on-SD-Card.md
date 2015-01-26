@@ -45,8 +45,8 @@ This guide explains how to load our image of Ubunut 14.04 onto an SD-Card.
 Not much really:
 
 0. Installed Ubuntu 14.04 on an SD-Card
-1. Patch the UVC driver
-2. Download `Pupil Player` and `Pupil Capture`. 
+1. Patched the UVC driver 
+2. Downloaded `Pupil Player` and `Pupil Capture`. 
 3. Created launcher shortcuts.
 4. Created an image of the SD-Card.
 
