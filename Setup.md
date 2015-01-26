@@ -40,7 +40,7 @@ Pupil is a prototype and will continue to be in active development. If you plan 
 Once you have all dependencies installed, you're 99% done. Now, all you have to do [fork][fork] the github repository.  Or, using the terminal you can clone the Pupil repository using `git`:
 
     cd /the_folder_where_Pupil_will_live/
-    git clone https://code.google.com/p/pupil/ 
+    git clone https://github.com/pupil-labs/pupil.git
 
 ### Run Pupil Capture from Source
 You're in development land now.  If you're running from the source, there will be no icon to click. So fire up the terminal, navigate to the cloned Pupil repository, and start Pupil using Python.
