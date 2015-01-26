@@ -6,30 +6,30 @@ This guide explains how to load our image of Ubunut 14.04 onto an SD-Card.
 2. Find out its node name
 
   Run `diskutil list` to find the SD-Card name. In the example case it is `1`. ** Going forward replace the number with the one you have. **
-```bash
-⌘ ~/ diskutil list
-/dev/disk0
+  ```bash
+  ⌘ ~/ diskutil list
+  /dev/disk0
    #:                       TYPE NAME                    SIZE       IDENTIFIER
    0:      GUID_partition_scheme                        *251.0 GB   disk0
    1:                        EFI EFI                     209.7 MB   disk0s1
    2:                  Apple_HFS Macintosh HD            250.1 GB   disk0s2
    3:                 Apple_Boot Recovery HD             650.0 MB   disk0s3
-/dev/disk1
+  /dev/disk1
    #:                       TYPE NAME                    SIZE       IDENTIFIER
    0:     FDisk_partition_scheme                        *16.0 GB    disk1
    1:                      Linux                         6.1 GB     disk1s1
    2:                      Linux                         7.7 GB     disk1s2
    3:                 Linux_Swap                         2.0 GB     disk1s3
-```
+  ```
 3. Format the SD-Card:
-```bash
-sudo newfs_msdos -F 16 /dev/rdisk1
-```
+  ```bash
+  sudo newfs_msdos -F 16 /dev/rdisk1
+  ```
 4. unmount and write image (make sure the path to image and disk number are appropriate):
-```bash
-diskutil unmountDisk /dev/disk1
-sudo dd if=~/Desktop/pupil_ubuntu.dmg of=/dev/rdisk1 bs=5m
-```
+  ```bash
+  diskutil unmountDisk /dev/disk1
+  sudo dd if=~/Desktop/pupil_ubuntu.dmg of=/dev/rdisk1 bs=5m
+  ```
 5. Wait until done.
 6. Insert the SD-Card into the machine you want to load Ubuntu with.
 7. On Mac you will now restart and hold `alt` when the machine starts up. You will be presented with a selection of boot options. Select the one with USB logo it might mistakenly say `windows` but it will boot into Ubuntu.
