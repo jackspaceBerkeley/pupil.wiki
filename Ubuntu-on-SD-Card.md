@@ -26,13 +26,13 @@ This guide explains how to load our image of Ubunut 14.04 onto an SD-Card. The S
 3. Format the SD-Card:
 
   ```bash
-  sudo newfs_msdos -F 16 /dev/disk1
+  sudo newfs_msdos -F 16 /dev/rdisk1
   ```
 4. Unmount and write image (make sure the path to image and disk number are appropriate):
 
   ```bash
   diskutil unmountDisk /dev/disk1
-  sudo dd if=~/Desktop/pupil_ubuntu.dmg of=/dev/disk1 bs=5m
+  sudo dd if=~/Desktop/pupil_ubuntu.dmg of=/dev/rdisk1 bs=5m
   ```
 5. Wait until done.
 
