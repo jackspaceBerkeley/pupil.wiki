@@ -44,7 +44,7 @@ install pupil module `pyglui`
     cd ~/
     git clone http://github.com/pupil-labs/pyglui --recursive
     cd pyglui
-    python setup.py install
+    sudo python setup.py install
 
 
 
