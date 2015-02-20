@@ -36,16 +36,16 @@ We use to a normalised coordinate system with the origin `0,0` at the bottom lef
 
 We store the gaze positions along with some additional information in a numpy array.
 
-| timestamp | confidence | id | norm_pos x | norm_pos y | diameter | additional fields | 
+| timestamp | confidence | id | pos_x | pos_y | diameter | additional fields | 
 | --- | --- | --- | --- | --- | --- | --- |
 
 `timestamp` is the time when the Eye Camera image is received by Pupil_Capture. It is derived from CLOCK_MONOTONIC on Linux and MacOS.  This number is the time in seconds (floating point) since the epoch. Using this information together with the World Video timestamps we can correlate both data streams. The epoch can be set in Pupil Capture.
 
-'confidence' is an assessment by the pupil detector on how sure we can be on this measurement. A value of `0` indicates no confidence. `1` indicates perfect confidence. In our experience usefull data carries a confidence value greater than ~0.6. A `confidence` of exactly `0` means that we don't know anything. So you should ignore the position data.
+`confidence` is an assessment by the pupil detector on how sure we can be on this measurement. A value of `0` indicates no confidence. `1` indicates perfect confidence. In our experience usefull data carries a confidence value greater than ~0.6. A `confidence` of exactly `0` means that we don't know anything. So you should ignore the position data.
 
 'id' denounces the data source for this pupil position. In monolater setups it is always `0`. For bilateral eye trackers this value is `1` or `0` depending on wich eye. 
 
-`norm_pos x` & `norm_pos y` are floating point numbers. Following the 'Normalized Space' Coordinate System convention defined above. Pupil positions indicate the detected position of the pupil in the space of the eye video feed!
+`pos_x` & `pos_y` are floating point numbers. Following the 'Normalized Space' Coordinate System convention defined above. Pupil positions indicate the detected position of the pupil in the space of the eye video feed!
 
 `diameter` is the pupil diameter in video camera pixels.
 
