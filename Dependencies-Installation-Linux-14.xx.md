@@ -34,10 +34,10 @@ install [glfw3][glfw] manually
 
 install pupil module `pyv4l2`
 
-   cd ~/
-   git clone http://github.com/pupil-labs/pyv4l2
-   cd pyv4l2
-   sudo python setup.py install
+    cd ~/
+    git clone http://github.com/pupil-labs/pyv4l2
+    cd pyv4l2
+    sudo python setup.py install
 
 install pupil module `pyglui`
 
@@ -45,7 +45,6 @@ install pupil module `pyglui`
     git clone http://github.com/pupil-labs/pyglui --recursive
     cd pyglui
     python setup.py install
-
 
 
 
