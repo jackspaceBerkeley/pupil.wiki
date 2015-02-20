@@ -31,7 +31,7 @@ Let's get started! Its time to put `brew` to work! Just copy paste commands into
     brew tap homebrew/science
     brew install ffmpeg --HEAD --with-tools
     brew install opencv --with-ffmpeg
-    brew install anttweakbar
+    brew install glew
     brew tap homebrew/versions
     brew install glfw3
 
@@ -44,6 +44,13 @@ PyOpenGL, ZMQ, ...
     pip install billiard
     pip install pyobjc-core
     pip install -U pyobjc
+    pip install cython
+
+
+## Install Pupil Labs UI module:
+    git clone http://github.com/pupil-labs/pyglui --recursive
+    cd pyglui
+    python setup.py install
 
 **That's it -- you're Done!**
 
