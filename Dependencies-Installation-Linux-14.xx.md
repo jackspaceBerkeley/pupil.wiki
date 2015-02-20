@@ -4,25 +4,19 @@ These installation instructions are proven to work on 64bit Ubuntu 14.04LTS runn
 
 Let's get started! Its time for `apt-get`.  Just copy paste into the terminal and listen to your machine purr.
 
-    sudo apt-get install python-opengl mesa-common-dev libglu1-mesa-dev git python-setuptools libv4l-dev v4l-utils cmake python-zmq python-dev python-pip libav-tools python-opencv python-scipy build-essential
+    sudo apt-get install python-opengl mesa-common-dev libglu1-mesa-dev git python-setuptools libv4l-dev v4l-utils cmake python-zmq python-dev python-pip libav-tools python-opencv python-scipy build-essential libglew-dev nasm
 
-Install the numexpr with `pip`
+Manual install of dependencies
+    wget -O libjpeg-turbo-1.3.90.tar.gz http://sourceforge.net/projects/libjpeg-    turbo/files/1.3.90%20%281.4%20beta1%29/libjpeg-turbo-1.3.90.tar.gz/download
+    tar xvzf libjpeg-turbo-1.3.90.tar.gz
+    cd libjpeg-turbo-1.3.90
+    ./configure --with-pic
+    sudo make install
 
+Install packages with `pip`
     sudo pip install numexpr
-
-
-Install [anttweakbar][atb] manually
-
-    cd ~/
-    wget -O AntTweakBar_116.zip http://sourceforge.net/projects/anttweakbar/files/latest/download?source=dlp
-    unzip AntTweakBar_116.zip
-    cd AntTweakBar/src
-    make
-    sudo mv ../lib/libAntTweakBar.so /usr/lib/
-    sudo mv ../lib/libAntTweakBar.so.1 /usr/lib/
-    cd ~/
-    rm -rf AntTweakBar_116.zip
-    rm -rf AntTweakBar
+    sudo pip install cython
+    sudo pip install psutil
 
 install [glfw3][glfw] manually
 
@@ -35,6 +29,17 @@ install [glfw3][glfw] manually
     sudo ln -s /usr/local/lib/libglfw.so.3 /usr/lib/libglfw.so.3 
     cd ../
     sudo rm -r glfw
+
+install pupil module pyv4l2
+
+   git clone http://github.com/pupil-labs/pyv4l2
+   cd pyv4l2
+   sudo python setup.py install
+
+
+
+
+
 
 That's it -- **Done!**
 
