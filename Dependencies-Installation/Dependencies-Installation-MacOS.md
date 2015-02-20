@@ -45,6 +45,7 @@ PyOpenGL, ZMQ, ...
     pip install pyobjc-core
     pip install -U pyobjc
     pip install cython
+    pip install psutil
 
 
 ## Install Pupil Labs UI module:
