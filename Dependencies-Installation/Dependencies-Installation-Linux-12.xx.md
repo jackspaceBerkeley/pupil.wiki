@@ -1,7 +1,7 @@
 These installation instructions are proven to work on 64bit Ubuntu 12.10 and 12.04LTS running on a virtual machine install of Ubuntu and a native Linux install on a Core2Duo Dell Workstation, Lenovo Thinkpad X201, and MacBook Pro, and MacBook Air.
 
 ## Deprecation
-These instruction are for Pupil <v.3.9 only!
+These instruction are for Pupil < v0.3.9 only!
 
 ## Install Dependecies
 
