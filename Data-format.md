@@ -134,34 +134,42 @@ The Pupil capture software runs multiple processes. The world video feed and the
 In `calibrate.py` you can find a function that takes world and eye timestamped data and correlates the two. The input data for this function is not in the same format as you will find in the Data dir, you will have to convert first!
 
 ```python
-def preprocess_data(pupil_pts,ref_pts):
-    '''small utility function to deal with timestamped but uncorrelated data
-    input must be lists that contain dicts with at least "timestamp" and "norm_pos"
+def correlate_gaze(gaze_list,timestamps):
     '''
-    cal_data = []
+    gaze_list: timestamp | confidence | gaze x | gaze y |
+    timestamps: timestamps to correlate gaze data to
 
-    if len(ref_pts)<=2:
-        return cal_data
 
-    cur_ref_pt = ref_pts.pop(0)
-    next_ref_pt = ref_pts.pop(0)
-    while True:
-        matched = []
-        while pupil_pts:
-            #select all points before the half-way point between current and next ref data sample
-            if pupil_pts[0]['timestamp'] <=(cur_ref_pt['timestamp']+next_ref_pt['timestamp'])/2.:
-                matched.append(pupil_pts.pop(0))
-            else:
-                for p_pt in matched:
-                    #only use close points
-                    if abs(p_pt['timestamp']-cur_ref_pt['timestamp']) <= 1/15.: #assuming 30fps + slack
-                        data_pt = p_pt["norm_pupil"][0], p_pt["norm_pupil"][1],cur_ref_pt['norm_pos'][0],cur_ref_pt['norm_pos'][1]
-                        cal_data.append(data_pt)
-                break
-        if ref_pts:
-            cur_ref_pt = next_ref_pt
-            next_ref_pt = ref_pts.pop(0)
-        else:
+    this takes a gaze positions list and a timestamps list and makes a new list
+    with the length of the number of recorded frames.
+    Each slot conains a list that will have 0, 1 or more assosiated gaze postions.
+    '''
+    gaze_list = list(gaze_list)
+    timestamps = list(timestamps)
+
+    positions_by_frame = [[] for i in timestamps]
+
+    frame_idx = 0
+    try:
+        data_point = gaze_list.pop(0)
+    except:
+        logger.warning("No gaze positons in this recording.")
+        return positions_by_frame
+
+    gaze_timestamp = data_point[0]
+
+    while gaze_list:
+        # if the current gaze point is before the mean of the current world frame timestamp and the next worldframe timestamp
+        try:
+            t_between_frames = ( timestamps[frame_idx]+timestamps[frame_idx+1] ) / 2.
+        except IndexError:
             break
-    return cal_data
-```
+        if gaze_timestamp <= t_between_frames:
+            ts,confidence,x,y, = data_point
+            positions_by_frame[frame_idx].append({'norm_gaze':(x,y), 'confidence':confidence, 'timestamp':ts})
+            data_point = gaze_list.pop(0)
+            gaze_timestamp = data_point[0]
+        else:
+            frame_idx+=1
+
+    return positions_by_frame
