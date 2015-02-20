@@ -1,30 +1,27 @@
 Every time you click record in Pupil's capture software, it outputs the world video stream and the pupil positions in two different files:
 
-* `world.avi` Video stream of the world view
-* `timestamps.npy` 1d array of timestamps for each world video frame.
-* `gaze_positions.npy` 2d array of gaze positions.
+* `world.mkv` Video stream of the world view
+* `world_timestamps.npy` 1d array of timestamps for each world video frame.
+* `pupil_positions.npy` array of pupil position data.
+* `gaze_positions.npy`  array of gaze position data.
 * `info.csv` a file with meta data
 * additionally a few more files may be saved. More on this later.
 
 These files are stored in a newly created folder inside `your_pupil_folder/recordings/your_recording_name/ XXX` where `XXX` is an incrementing number. It will never overwrite previous recordings!
 
 ## World Video Stream
-A DIVX compressed video stream of the world view in a .avi container. The video is compressed using ffmpeg's default settings. It gives a good balance between image quality and files size. It plays on most platforms. The frame rate of this file is set to your capture frame rate. This depends on the camera you use.
+A DIVX compressed video stream of the world view in a .mkv container. The video is compressed using ffmpeg's default settings. It gives a good balance between image quality and files size. It plays on most platforms. The frame rate of this file is set to your capture frame rate. 
 
 OpenCV has a capture module that can be used to extract still frames from the video:
 ```python
 import cv2
-capture = cv2.VideoCapture("absolute_path_to_video/world.avi")
+capture = cv2.VideoCapture("absolute_path_to_video/world.mkv")
 status, img1 = capture.read() # extract the first frame
 status, img2 = capture.read() # second frame...
 ```
 
 ## Coordinate Systems
-For `v0.3.6` and above, we updated to a normalized coordinate system with the origin `0,0` at the bottom left and `1,1` at the top right. 
-
-In previous versions of Pupil (prior to `v0.3.6`), what we called the “normalized” coordinate system put the origin - `0,0` - at the center of the image and `1,1` at the top right corner of the image. 
-
-We’re trying to reduce the number of coordinate systems used between different representations of images. From now on we only use two coordinate systems.
+We use to a normalised coordinate system with the origin `0,0` at the bottom left and `1,1` at the top right. 
 
 * Normalized Space
 
@@ -34,33 +31,51 @@ We’re trying to reduce the number of coordinate systems used between different
 
   In some rare cases we use the image coordinate system. This is mainly for pixel access of the image arrays. Here one unit is a pixel and the origin is the top left and the bottom right is the maximum x,y.
 
-Simple player scripts are updated to work with new normalized coordinate system. Don’t worry, recordings made with the legacy coordinate system will still work. We simply check the version in the `info.csv` file and then use the appropriate method for the version with which the capture was made.
+## Pupil Positions
+`pupil_positions.npy` This file is a `numpy` file format. Coordinates of the pupil center in the eye video are called the **pupil position**, that has x,y coordinates normalized as described in the coordinate system above. 
+
+We store the gaze positions along with some additional information in a numpy array.
+
+| timestamp | confidence | id | norm_pos x | norm_pos y | diameter | additional fields | 
+| --- | --- | --- | --- | --- | --- | --- |
+
+`timestamp` is the time when the Eye Camera image is received by Pupil_Capture. It is derived from CLOCK_MONOTONIC on Linux and MacOS.  This number is the time in seconds (floating point) since the epoch. Using this information together with the World Video timestamps we can correlate both data streams. The epoch can be set in Pupil Capture.
+
+'confidence' is an assessment by the pupil detector on how sure we can be on this measurement. A value of `0` indicates no confidence. `1` indicates perfect confidence. In our experience usefull data carries a confidence value greater than ~0.6. A `confidence` of exactly `0` means that we don't know anything. So you should ignore the position data.
+
+'id' denounces the data source for this pupil position. In monolater setups it is always `0`. For bilateral eye trackers this value is `1` or `0` depending on wich eye. 
+
+`norm_pos x` & `norm_pos y` are floating point numbers. Following the 'Normalized Space' Coordinate System convention defined above. Pupil positions indicate the detected position of the pupil in the space of the eye video feed!
+
+`diameter` is the pupil diameter in video camera pixels.
+
+'additional fields' can be added to the recording data format in the future.
+
+
 
 ## Gaze Positions
-`gaze_positions.npy` This file is a `numpy` file format. Coordinates of the pupil center in the eye video are called the **pupil position**, that has x,y coordinates normalized as described in the coordinate system above. 
+`gaze_positions.npy` This file is a `numpy` file format. The **pupil position** get mapped into the world space and thus becomes the **gaze position**.  This is the current center of the subject visual attention -- or what you're looking at in the world. We store the gaze positions along with some additional information in a numpy array.
 
-The **pupil position** get mapped into the world space and thus becomes the **gaze position**.  This is the current center of the subject visual attention -- or what you're looking at in the world. We store the gaze positions along with some additional information in a numpy array.
+| timestamp |confidence | norm_pos x | norm_pos y |
+| --- | --- | --- | --- | 
 
-| gaze x | gaze y | pupil x | pupil y | timestamp | confidence |
-| --- | --- | --- | --- | --- | --- |
+`timestamp` is the time when the Eye Camera image is received by Pupil_Capture. It is derived from CLOCK_MONOTONIC on Linux and MacOS.  This number is the time in seconds (floating point) since the epoch. Using this information together with the World Video timestamps we can correlate both data streams. The epoch can be set in Pupil Capture.
+
+`confidence` a measure from 0 to 1 on how confident we can be about accuracy of the gaze points. This takes into account the confidence of all data sources and processes that lead up to this measurement. (For a monolateral setup this will currently only be the pupil confidence but we will build on this soon.) 
 
 `gaze x` & `gaze y` are floating point numbers. Following the 'Normalized Space' Coordinate System convention, defined above.  These coordinates are already mapped into the world space. This means that they will show you what you were looking at (or what your subject was looking at).
 
-`pupil x` & `pupil_y` are floating point numbers. Following the 'Normalized Space' Coordinate System convention defined above. Pupil positions indicate the detected position of the pupil in the space of the eye video feed!
 
-`timestamp` is the time when the Eye Camera image is received by Pupil_Capture. It is derived from CLOCK_MONOTONIC on Linux and MacOS.  This number is the time in seconds (floating point) since the epoch. Using this information together with the World Video timestamps we can correlate both data streams.
-
-`confidence` a measure from 0 to 1 on how confident the detector is about accuracy of the pupil detection result.
 
 ## Looking at the data
 You can read and inspect `pupil_positions.npy` with a couple lines of python code:
 
 ```python 
 import numpy as np
-positions = np.load("path_to_data_folder/gaze_positions.npy")
+positions = np.load("path_to_data_folder/pupil_positions.npy")
 number_of_data_points = positions.shape[0]
 ```
-Numpy is row-major. In our case, we have an infinite number of rows with 5 columns (one column for each element of data specified above). In order to examine a moment in time, you could look at a single row. This single row of recorded data includes five items or gaze x, gaze y, pupil x, pupil y, and timestamp.
+Numpy is row-major. In our case, we have an infinite number of rows with 5 columns (one column for each element of data specified above). In order to examine a moment in time, you could look at a single row. 
 
 ```python
 print positions[10]
@@ -77,11 +92,10 @@ Numpy also makes it easy to examine your data using slices. So, if you only want
 
 ```python
 # If we want separate arrays of x or y gaze coordinates.
-gaze_x = positions[:,0]
-gaze_y = positions[:,1]
-# Or if we want gaze_pos as x,y pair and pupil_pos as a separate array we could do this
-gaze_pos = positions[:,0:2]
-pupil_pos = positions[:,2:4] 
+pos_x = positions[:,3]
+pos_y = positions[:,4]
+# Or if we want pupil_pos as a separate array we could do this
+pupil_pos = positions[:,3:5] 
 ```
 
 We find numpy to be extremely robust and convenient. But, if you want to get data out of the numpy file and preserve the data structure, you can use [numpy's `savetxt` function](http://docs.scipy.org/doc/numpy/reference/generated/numpy.savetxt.html).  There are lots of options on how numbers are formatted. Simple example below.
@@ -101,16 +115,16 @@ Calculate and display the first derivative of gaze y positon using matplotlib:
 ```python
 import matplotlib.pyplot as plt
 import numpy as np
-list = np.load("path_to_data_folder/gaze_positions.npy")
+pupil_positions = np.load("path_to_data_folder/pupil_positions.npy")
 
-y = list[:,1]
+y = pupil_positions[:,4]
 dy = y.copy()
 dy[1:] = y[1:]-y[0:-1]
 
 dy, = plt.plot(dy)
 y, = plt.plot(y)
 
-plt.legend([dy,y],["1st derivative gaze y","gaze y position"])
+plt.legend([dy,y],["1st derivative pupil y","pupil y position"])
 plt.show()
 ```
 
