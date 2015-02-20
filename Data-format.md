@@ -43,7 +43,7 @@ We store the gaze positions along with some additional information in a numpy ar
 
 `confidence` is an assessment by the pupil detector on how sure we can be on this measurement. A value of `0` indicates no confidence. `1` indicates perfect confidence. In our experience usefull data carries a confidence value greater than ~0.6. A `confidence` of exactly `0` means that we don't know anything. So you should ignore the position data.
 
-`id` denounces the data source for this pupil position. In monolater setups it is always `0`. For bilateral eye trackers this value is `1` or `0` depending on wich eye. 
+`id` denounces the data source for this pupil position. In monolater setups it is always `0`. For bilateral eye trackers this value is `1` or `0` depending on which eye. 
 
 `pos_x` & `pos_y` are floating point numbers. Following the 'Normalized Space' Coordinate System convention defined above. Pupil positions indicate the detected position of the pupil in the space of the eye video feed! We call this `pupil_position`.
 
