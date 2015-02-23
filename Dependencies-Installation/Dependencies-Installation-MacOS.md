@@ -6,7 +6,7 @@ These instructions have been tested for MacOS 10.8 and 10.9.  Use the linked web
 ## Install Homebrew
 [Homebrew][brew] describes itself as "the missing package manager for OSX."  It makes development on MacOS much easier, [plus it's open source][brew-github].  Install with the ruby script.  
 
-    ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
+    ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
 Install Homebrew `Python`.
 
