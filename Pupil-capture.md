@@ -1,36 +1,41 @@
 ## About
-Pupil Capture is the software used with the Pupil Headset. It reads the video streams coming from world and eye camera. Using this we do gaze tracking, recording, reference surface tracking and realtime streaming.
+Pupil Capture is the software used with the Pupil Headset. The software reads the video streams coming in from the world camera and the eye camera. Pupil Capture uses the video streams to detect your pupil, track your gaze, detect and track markers in your environment, record video and events, and stream data in realtime.
 
 ## Calibration
-Pupil uses two cameras. One camera that records a subject's eye movements, that we call the eye camera, and another that records the subject's field of vision, that we call the world camera. In order to know what someone is looking at, we first need to find the parameters to a function that correlates these two streams of information.
+Pupil uses two cameras. One camera records a subject's eye movements -- we call this the `eye camera`. Another camera records the subject's field of vision -- we call this the `world camera`. In order to know what someone is looking at, we must find the parameters to a function that correlates these two streams of information.
 
 ## Before every calibration
-Make sure that the Pupil is properly tracked. Make sure that the world camera is in focus and aimed at the are you plan to calibrate in.
+Make sure that the users pupil is properly tracked. Make sure that the world camera is in focus for the distance at which you want to calibrate, and that you can see the entire area you want to calibrate within the world cameras extents (FOV). 
 
 ## Calibration Methods
 First select the calibration method you would like to use:
  
-![Calibration Methods](media/screenshots/calibration_selection.png)
+![Calibration Methods](media/screenshots/v04_calibration_menu.png)
 
 ### Screen Marker Calibration
-This is the preferred method to get started. It is best suited for close range eye-tracking in a narrow field of view.
+This is the default method, and a quick method to get started. It is best suited for close range eye-tracking in a narrow field of view.
 
-1. select screen marker calibration
-2. select monitor to show calibration and full screen if desired.
-3. type `c` to start calibration
-4. follow the marker on the screen with your eye's, try to keep your head still.
-5. after calibration is done, the calibration window will close.
-6. use show calibration so evaluate the calibration quality.
+![Screen marker calibration controls](media/screenshots/v04_calibration_screen_marker_controls.png)
 
-### Manual Marker calibration
-This method is done with an operator and a subject. It is suited for midrange distances and can accommodate a wide field of view. You need a marker made of concentric circles, like the two shown below. 
+1. Select `Screen Marker Calibration`
+2. Select your `Monitor` (if more than 1 monitor) 
+3. Toggle `Use fullscreen` to use the entire extents of your monitor (recommended). You can adjust the scale of the pattern for a larger or smaller calibration target.
+4. Press `c` on your keyboard or click the blue `C` button in the left hand side of the world window to start calibration.
+5. Follow the marker on the screen with your eyes. Try to keep your head still during calibration.
+6. The calibration window will close when calibration is complete.
+7. Load the `Show Calibration` plugin from the `General` sub-menu to evaluate calibration quality.
+
+In the `Advanced` sub-menu you can set the `sample duration` -- the number of frames to sample the eye and marker position. You can also set parameters that are used to debug and detect the circular marker on the screen. 
+   
+### Manual Marker Calibration
+This method is done with an operator and a subject. It is suited for midrange distances and can accommodate a wide field of view. You need markers made of concentric circles, like the two shown below. 
 
 ![Manual Calibration Marker](media/calibration-markers/manual_calibration_marker-01.png)
 ![Manual Calibration Stop Marker](media/calibration-markers/manual_calibration_marker-02.png)
 
 [Download markers to print](media/calibration-markers/pupil_calibration_marker.pdf) or display on smartphone/tablet screen.
 
-1. select screen marker calibration
+1. Select `Screen Marker Calibration
 1. type `c` to start
 1. step in from of the subject in the distance you would like to calibrate. (1.5-2m)
 1. ask the subject to follow the marker.

@@ -8,7 +8,7 @@ Observing the the eye in the visible light spectrum you (and a camera) will see 
 
 <a name="indoor-use" />
 ### Indoor Use
-The eye camera in its most basic version is modified to "see" visible and IR spectrum light. We do this by removing the IR cutoff filter from the lens. Furthermore, the camera uses active IR illumination. Generally CMOS image sensors are very sensitive to IR light. Our IR LED's can overpower visible light reflections in most indoor scenarios. Computer screens and fluorescent lightbulbs emit almost no infrared light. Using Pupil with exposed photo film as IR filter gives good results.
+The eye camera can "see" in visible and IR spectrum light. We do this by removing the IR cutoff filter from the lens. Furthermore, the camera uses active IR illumination. Generally CMOS image sensors are very sensitive to IR light. Our IR LED's can overpower visible light reflections in most indoor scenarios. Computer screens and fluorescent lightbulbs emit almost no infrared light. A bandpass filter made of exposed photo film is added to allow a specific bandwidth of IR light to pass to the camera, and gives good results.
 
 <a name="indoor-use-tungsten" />
 ### Indoor Use with Tungsten Light
