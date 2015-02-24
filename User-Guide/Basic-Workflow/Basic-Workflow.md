@@ -45,7 +45,7 @@ After focusing, take a look at the Eye window. If the pupil is detected you will
 ![Eye ROI screenshot](https://raw.githubusercontent.com/wiki/pupil-labs/pupil/media/screenshots/v04_eye_roi.png)
 *ROI edit mode with sidebar menu collapsed. ROI is the area within the white rectangle.*
 * Pupil Min/Max
-  * In the 'General' menu switch the `Mode` to 'Algorithm`
+  * In the 'General' menu in the sidebar, switch the `Mode` to 'Algorithm`
   * Scroll down to the `Pupil Detector` submenu
   * Adjust `Pupil min` and `Pupil max` sliders.
   * Red circles in the bottom left visualize `Pupil min` and `Pupil max` values. 
@@ -54,47 +54,52 @@ After focusing, take a look at the Eye window. If the pupil is detected you will
 ![Pupil min/max settings](https://raw.githubusercontent.com/wiki/pupil-labs/pupil/media/screenshots/v04_eye_detector_menu.png)
 *Algorithm view mode, with sidebar menu open. Pupil min/max diameter sliders are in the sidebar menu and visualization of diameters in bottom left of the window.*
 
-Read more about settings, algorithms, and debugging options in [pupil detection](Pupil-Capture#pupil-detection) 
+See [Pupil Capture](Pupil-Capture#pupil-detection) for more details about pupil detector settings and advanced options. 
 
 <a name="calibrate" />
 ## Calibrate
-Pupil uses two cameras. One camera that captures a subject's eye movements - Eye Camera - and another that records the subject's FOV - World Camera. In order to know what someone is looking at, we first need to find out how these two streams of information are correlated. This is what we call calibration.  We will outline a basic workflow using `Screen Marker` calibration method.
+Pupil uses two cameras. One camera that captures a subject's eye movements - Eye Camera - and another that records the subject's FOV - World Camera. In order to know what someone is looking at, we first need to find out how these two streams of information are correlated. This is what we call calibration.  We will outline a basic workflow using the `Screen Marker` calibration method.
 
-* Double check that your pupil is robustly detected
-* Double check that the World camera is focused for the screen and is not over-exposed (you can change exposure settings) 
-* In the `World` window navigate to the `Controls` GUI panel
-* Select `Screen Marker` from the `calibration method` drop down menu  
-* A contextual GUI panel named `calibrate on screen` will appear.  In this panel:
-  * Choose the `monitor` from the drop down menu (if you have more than one monitor)
-  * Choose `fullscreen` (recommended) to display the calibration animation in full screen mode
-  * Click `start/stop` calibrating or press the `c` key on your keyboard
-* Follow the marker on the screen with your eyes and try to keep your head still
+* Double check that your pupil is robustly detected in the `Eye` window.
+* Open the main sidebar GUI by clicking on the toggle (upper right corner).
+* Double check that the `World` camera is focused for the screen and is not over-exposed (you can change exposure settings) in the `Camera settings` sub-menu.
+* In the `Calibration` sub-menu select `Screen Marker Calibration` as the method.
+* In the `Calibration>Controls` sub-menu: 
+  * Choose the `monitor` from the drop down menu (if you have more than one monitor).
+  * Click `fullscreen` (recommended) to display the calibration animation in full screen mode.
+* Press the `c` key on your keyboard or press the circular `C` button in the left hand side of the world window.  
+* Follow the marker on the screen with your eyes and try to keep your head stationary.
 * After calibration is complete, the calibration window will close
-* In the `Controls` GUI panel click `show calibration result` to evaluate the calibration quality.  Quick note -- in a good calibration: the `number of samples` should be more that 180 and the `fraction of used data points` should be more that 0.75 
+* In the `General` menu `Open Plugin>Show Calibration` to evaluate the calibration quality.  Quick note -- in a good calibration: the `Number of used samples` should be more that 180 and the `Fraction of used data points` should be greater than 0.75. 
 
 There are other calibration methods and lots more information about how calibration works -- read more on [calibration](Pupil-Capture#calibration).
 
 <a name="record" />
 ## Record
-Once calibrated, you can start capturing data. This means that the capture software will save the world video stream and all corresponding gaze data in a folder.  Quick steps for recording
-* In the `World` window navigate to the `Controls` GUI panel
-* Click the `record` toggle or press `r` on your keyboard
-* A contextual `REC` GUI panel will appear that displays the session name, elapsed recording time, and stop button for recording
-* When you want to stop recording press `stop` in the `REC` contextual GUI or press either `s` or `r` on your keyboard.    
+Once calibrated, you can start capturing data. This means that the capture software will save the world video stream and all corresponding gaze data in a folder. Quick steps:
+* Start recording: Press the `r` key on your keyboard or press the circular 'R' button in the left hand side of the world window.
+* The elapsed recording time will appear next to the 'R' button.
+* Stop recording: Press the 'r' key on your keyboard or press the circular 'R' button in the left hand side of the world window. 
 
 ### Where is the recording saved?
-By default, each recording will live in its own unique data folder contained in the `pupil_recordings` folder. You can make as many recordings as you like.  No recording will be overwritten.  An example default folder structure that contains three recordings would look like this.
+By default, each recording will live in its own unique data folder contained in the `pupil_recordings` folder. You can make as many recordings as you like.  No recording will be overwritten.  An example default folder structure that contains three recording sessions would look like this.
 * `pupil_recordings`
-  * 2014-06-21
+  * 2015-02-24
     * 001
     * 002
     * 003
 
-Read more about [recording](Pupil-Capture#recording)
+### Can I change where recordings are saved?
+The location or `Path to recordings` and `Session name` can be changed within the `Recorder` sub-menu in the GUI. Note -- you must supply an existing and valid path for your `Path to recordings`.
+
+### Can I record the `Eye` video?
+You can turn on the `Record eye` switch in the `Recorder` sub-menu. The eye video will be saved in the same directory as the world video and all other data.
+
+Read more about [recording](Pupil-Capture#recording).
 
 <a name="visualize" />
 ## Visualize
 Now that you have recorded some data, you can play back the video and visualize gaze data, marker data, and more. See: 
-* [[Pupil Player]] - playback and visualization software 
+* [[Pupil Player]] - playback and visualization software. 
 
 [video]: http://youtu.be/PXo0k7WmGYs
