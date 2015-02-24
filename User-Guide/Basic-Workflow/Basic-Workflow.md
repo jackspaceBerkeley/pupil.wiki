@@ -26,9 +26,9 @@ Ok, this may seem obvious, but you need to focus your the cameras in order to ge
 * Eye
   * Disable auto focus (Dev only)
   * Manually focus in Eye window GUI (Pupil Dev). Focus the camera by adjusting the arm or rotating the lens (Pupil Pro)  
-  * If details of the iris (the color part of your eye) clearly, then you're done.
+  * If details of the iris (the color part of your eye) are seen clearly, then you're done.
 * World
-  * Set the focus for the distance at which you will be calibrating
+  * Set the focus for the distance at which you will be calibrating.
   * You can toggle the auto focus button on/off until the camera focuses itself at your desired depth or focus manually. 
   * We recommend disabling auto focus for calibration.  You can always turn auto focus back on after calibration
 
@@ -36,11 +36,11 @@ Ok, this may seem obvious, but you need to focus your the cameras in order to ge
 ## Check Pupil Detection
 After focusing, take a look at the Eye window. If the pupil is detected you will see a red circle around the edge of your pupil and a red dot at the center of your pupil.  Try moving your head around a bit while looking at your eye to see that the pupil is robustly detected.  In most cases, it should just work without having to fiddle with any of the controls. But, let's say you're moving around a really bright environment and your pupil is very small or constricted.  Then you might want to change the minimum and maximum threshold for better performance, and maybe even limit the region of interest (ROI) Here are the steps along with a few low resolution .gif files for clarity. 
 
-* Region of Interest
-  * Go to the `Display` GUI window
-  * From the `Mode` menu select `Region of Interest`
-  * Click `Draw_ROI` toggle button
-  * Click & drag a rectangle in the Eye window.  Everything outside this window will be ignored by the algorithm. 
+* Region of Interest (ROI)
+  * Open the main sidebar GUI by clicking on the toggle (upper right corner).
+  * In the `General` menu switch to the `Mode` titled `ROI`.
+  * A white rectangle and blue circle handles will appear.
+  * Drag the handles to change the size of the ROI rectangle. Everything outside the rectangle will be ignored by the pupil detection algorithm. 
 * Pupil Min/Max
   * Go to the `Display` GUI window
   * From the `Mode` menu select `Algorithm` - This is used to fine tune the pupil detector algorithm, and to see how it is working
