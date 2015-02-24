@@ -18,12 +18,12 @@ This is the default method, and a quick method to get started. It is best suited
 ![Screen marker calibration controls](media/screenshots/v04_calibration_screen_marker_controls.png)
 
 1. Select `Screen Marker Calibration`
-2. Select your `Monitor` (if more than 1 monitor) 
-3. Toggle `Use fullscreen` to use the entire extents of your monitor (recommended). You can adjust the scale of the pattern for a larger or smaller calibration target.
-4. Press `c` on your keyboard or click the blue `C` button in the left hand side of the world window to start calibration.
-5. Follow the marker on the screen with your eyes. Try to keep your head still during calibration.
-6. The calibration window will close when calibration is complete.
-7. Load the `Show Calibration` plugin from the `General` sub-menu to evaluate calibration quality.
+1. Select your `Monitor` (if more than 1 monitor) 
+1. Toggle `Use fullscreen` to use the entire extents of your monitor (recommended). You can adjust the scale of the pattern for a larger or smaller calibration target.
+1. Press `c` on your keyboard or click the blue `C` button in the left hand side of the world window to start calibration.
+1. Follow the marker on the screen with your eyes. Try to keep your head still during calibration.
+1. The calibration window will close when calibration is complete.
+1. Load the `Show Calibration` plugin from the `General` sub-menu to evaluate calibration quality.
 
 In the `Advanced` sub-menu you can set the `sample duration` -- the number of frames to sample the eye and marker position. You can also set parameters that are used to debug and detect the circular marker on the screen. 
    
@@ -35,30 +35,36 @@ This method is done with an operator and a subject. It is suited for midrange di
 
 [Download markers to print](media/calibration-markers/pupil_calibration_marker.pdf) or display on smartphone/tablet screen.
 
-1. Select `Screen Marker Calibration
-1. type `c` to start
-1. step in from of the subject in the distance you would like to calibrate. (1.5-2m)
-1. ask the subject to follow the marker.
-1. show the marker to the subject and hold still. You will here a "click" sound and a second later a "tick" sound. In between data is sampled.
-1. move the marker to the next location and hold still.
-1. repeat until you have covered the subjects field of view (generally about 9 points should suffice)
-1. show 'stop marker' or type "c" to stop calibration.
-1. use show calibration so evaluate the calibration quality.
+![Manual Marker Calibration GUI](media/screenshots/v04_calibration_manual_marker_controls.png)
+
+1. Select `Manual Marker Calibration`
+1. Press `c` on your keyboard or click the blue `C` button in the left hand side of the world window to start calibration.
+1. Stand in front of the subject (the person wearing the Pupil headset) at the distance you would like to calibrate. (1.5-2m)
+1. Ask the subject to follow the marker with their eyes and hold their head still.
+1. Show the marker to the subject and hold the marker still. You will hear a "click" sound when data sampling starts, and one second later a "tick" sound when data sampling stops.
+1. Move the marker to the next location and hold the marker still.
+1. Repeat until you have covered the subjects field of view (generally about 9 points should suffice).
+1. Show the 'stop marker' or press `c` on your keyboard or click the blue `C` button in the left hand side of the world window to stop calibration.
+1. Load the `Show Calibration` plugin from the `General` sub-menu to evaluate calibration quality.
+
+You will notice that there are no standard controls, only an `Advanced` sub-menu to control detection parameters of the marker and to debug by showing edges of the detected marker in the world view. 
 
 ### Natural Features Calibration
 This method is for special situations and far distances. Usually not required.
 
-1. select natural features calibration
-2. type `c` to start
-3. tell the subject to look a point in the scene.
-4. click on that point in the world window.
-5. data will be sampled.
-6. repeat until you have covered the subjects field of view (generally about 9 points should suffice)
-7. type `c` to stop calibration.
-8. use show calibration so evaluate the calibration quality.
+![Natural Features Calibration GUI](media/screenshots/v04_calibration_natural_features_controls.png)
+
+1. Select `Natural Features Calibration`
+1. Press `c` on your keyboard or click the blue `C` button in the left hand side of the world window to start calibration.
+1. Ask the subject (the person wearing the Pupil headset) to look a point in within their field of vision. Note -- pick a salient feature in the environment.
+1. Click on that point in the world window. 
+1. Data will be sampled.
+1. Repeat until you have covered the subjects field of view (generally about 9 points should suffice)
+1. Press `c` on your keyboard or click the blue `C` button in the left hand side of the world window to stop calibration.
+1. Load the `Show Calibration` plugin from the `General` sub-menu to evaluate calibration quality.
 
 ## Calibration Results
-Clicking on "show calibration" will show information on the calibration quality. The number of samples should be more that 180. The fraction of used data points should be more that 0.75.
+Loading the `Show Calibration` plugin from the `General` sub-menu will show information on the calibration quality. The `Number of used samples` should be more than `180`. The `fraction of used data points` should be more that `0.75`.
 
 ![Calibration Results](media/screenshots/calibration_result.png)
 
