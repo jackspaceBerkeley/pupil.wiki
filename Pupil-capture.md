@@ -35,6 +35,8 @@ This method is done with an operator and a subject. It is suited for midrange di
 
 [Download markers to print](media/calibration-markers/pupil_calibration_marker.pdf) or display on smartphone/tablet screen.
 
+![Manual Marker Calibration GUI](media/screenshots/v04_calibration_manual_marker_controls.png)
+
 1. Select `Screen Marker Calibration
 1. type `c` to start
 1. step in from of the subject in the distance you would like to calibrate. (1.5-2m)
@@ -47,6 +49,8 @@ This method is done with an operator and a subject. It is suited for midrange di
 
 ### Natural Features Calibration
 This method is for special situations and far distances. Usually not required.
+
+![Natural Features Calibration GUI](media/screenshots/v04_calibration_natural_features_controls.png)
 
 1. select natural features calibration
 2. type `c` to start
