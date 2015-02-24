@@ -158,9 +158,10 @@ self.exclude_list = ['ellipse','pos_in_roi','major','minor','axes','angle','cent
 ```
 
 ## Marker Tracking
-The marker tracking plugin allows you to define surfaces within your environment and track surfaces in realtime using a 5x5 square marker. We were greatly inspired by the [ArUco marker tracking library](http://www.uco.es/investiga/grupos/ava/node/26). 
+The `Marker Tracking` plugin allows you to define surfaces within your environment and track surfaces in realtime using a 5x5 square marker. We were greatly inspired by the [ArUco marker tracking library](http://www.uco.es/investiga/grupos/ava/node/26). 
 
-*  Markers - We use a 5x5 square marker. This is not the same marker that is used by ArUco (they use 7x7). *  Using a 5x5 marker gives us 64 unique markers. 
+*  Markers - We use a 5x5 square marker. This is not the same marker that is used by ArUco (they use 7x7). 
+*  Using a 5x5 marker gives us 64 unique markers. 
 *  Why the 5x5 grid? The 5x5 grid allows us to make smaller markers that can still be detected. Markers can be printed on paper, stickers, or displayed on the screen.
 
 See the video linked below for an introduction and workflow.
