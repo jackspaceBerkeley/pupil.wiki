@@ -41,6 +41,9 @@ After focusing, take a look at the Eye window. If the pupil is detected you will
   * In the `General` menu switch to the `Mode` titled `ROI`.
   * A white rectangle and blue circle handles will appear.
   * Drag the handles to change the size of the ROI rectangle. Everything outside the rectangle will be ignored by the pupil detection algorithm. 
+
+![Eye ROI screenshot](https://raw.githubusercontent.com/wiki/pupil-labs/pupil/media/screenshots/v04_eye_roi.png)
+
 * Pupil Min/Max
   * In the 'General' menu switch the `Mode` to 'Algorithm`
   * Scroll down to the `Pupil Detector` submenu
