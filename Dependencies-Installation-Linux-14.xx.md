@@ -7,13 +7,15 @@ Let's get started! Its time for `apt-get`.  Just copy paste into the terminal an
     sudo apt-get install python-opengl mesa-common-dev libglu1-mesa-dev git python-setuptools libv4l-dev v4l-utils cmake python-zmq python-dev python-pip libav-tools python-opencv python-scipy build-essential libglew-dev nasm
 
 Manual install of dependencies
-    wget -O libjpeg-turbo-1.3.90.tar.gz http://sourceforge.net/projects/libjpeg-    turbo/files/1.3.90%20%281.4%20beta1%29/libjpeg-turbo-1.3.90.tar.gz/download
+
+    wget -O libjpeg-turbo-1.3.90.tar.gz http://sourceforge.net/projects/libjpeg-turbo/files/1.3.90%20%281.4%20beta1%29/libjpeg-turbo-1.3.90.tar.gz/download
     tar xvzf libjpeg-turbo-1.3.90.tar.gz
     cd libjpeg-turbo-1.3.90
     ./configure --with-pic
     sudo make install
 
 Install packages with `pip`
+
     sudo pip install numexpr
     sudo pip install cython
     sudo pip install psutil
@@ -32,18 +34,17 @@ install [glfw3][glfw] manually
 
 install pupil module `pyv4l2`
 
-   cd ~/
-   git clone http://github.com/pupil-labs/pyv4l2
-   cd pyv4l2
-   sudo python setup.py install
+    cd ~/
+    git clone http://github.com/pupil-labs/pyv4l2
+    cd pyv4l2
+    sudo python setup.py install
 
 install pupil module `pyglui`
 
     cd ~/
     git clone http://github.com/pupil-labs/pyglui --recursive
     cd pyglui
-    python setup.py install
-
+    sudo python setup.py install
 
 
 
