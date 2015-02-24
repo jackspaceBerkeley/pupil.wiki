@@ -43,13 +43,16 @@ After focusing, take a look at the Eye window. If the pupil is detected you will
   * Drag the handles to change the size of the ROI rectangle. Everything outside the rectangle will be ignored by the pupil detection algorithm. 
 
 ![Eye ROI screenshot](https://raw.githubusercontent.com/wiki/pupil-labs/pupil/media/screenshots/v04_eye_roi.png)
-
+**ROI edit mode with sidebar menu collapsed. ROI is the area within the white rectangle.** 
 * Pupil Min/Max
   * In the 'General' menu switch the `Mode` to 'Algorithm`
   * Scroll down to the `Pupil Detector` submenu
   * Adjust `Pupil min` and `Pupil max` sliders.
   * Red circles in the bottom left visualize `Pupil min` and `Pupil max` values. 
   * The green circle and value displayed at the center of the circles is the current pupil diameter. Make sure the green circle is within the two red circles.
+
+![Pupil min/max settings](https://raw.githubusercontent.com/wiki/pupil-labs/pupil/media/screenshots/v04_eye_detector_menu.png)
+**Algorithm view mode, with sidebar menu open. Pupil min/max diameter sliders are in the sidebar menu and visualization of diameters in bottom left of the window.** 
 
 Read more about settings, algorithms, and debugging options in [pupil detection](Pupil-Capture#pupil-detection) 
 
