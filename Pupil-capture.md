@@ -68,7 +68,7 @@ Loading the `Show Calibration` plugin from the `General` sub-menu will show an e
 
 ![Show Calibration Results](media/screenshots/v04_calibration_show_calibration_results.png)
 
-The green outline show the calibrated area. Orange shows the sampled data points. Red shows outliers. Usually large outliers are blinks, other large outliers can often be attributed to subject error (not looking at the marker).
+The green outline show the calibrated area. Orange shows the sampled data points. Red shows outliers. Usually large outliers are blinks, other large outliers can often be attributed to subject error (not looking at the marker). Open image in another tab to see it at full resolution.
 
 ## Notes on calibration accuracy
 Using screen based 9 point calibration method, you should easily be able to archive tracking accuracy within the physiological limits (1-2 visual degrees). 
@@ -84,23 +84,22 @@ Press `r` on your keyboard or press the blue circular `R` button in the left han
 You can set the folder or `Path to recordings` and the `Recording session name` in the `Recorder` sub-menu within the GUI. Note -- you must specify an existing folder, otherwise the `Path to recordings` will revert to the default path.  
  
 ### What will be in the session folder?
-If you open up a session folder you will see a collection of video(s) and data files. Take a look at [Data format] to see exactly what you get.
+If you open up a session folder you will see a collection of video(s) and data files. Take a look at [[Data format]] to see exactly what you get.
 
-## Pupil Server
-Pupil Server is used to broadcast data over the network using the excellent library [Zero MQ](http://zeromq.org/).
+## Pupil Broadcast Server
+`Pupil Server` is a plugin that is used to broadcast data over the network using the excellent library [Zero MQ](http://zeromq.org/).
 
-### Start Pupil Server
+### Using Pupil Server
 Starting Pupil Server is easy.
-* Go to the Controls GUI
-* Click start/stop server or click the `s` key on your keyboard.  This will open a modal GUI window with the default broadcasting address.
- 
-  ![Start Pupil Server](media/screenshots/pupil-server-start.png)
+* Load the `Pupil Server` plugin from the `General` sub-menu in the GUI.
+* It will automatically begin broadcasting at the default `Address` specified. 
+* Change the address and port as desired. 
+
+  ![Pupil Server settings](media/screenshots/v04_plugin_server_settings.png)
 * If you want to change the address, just type in the address after the `tcp://`
 
-  ![Change Stream Address](media/screenshots/pupil-server-address.png)
-
 ### Look at Streaming Data
-If you want to see the result of data streaming from Pupil Server, you can just open up your browser (e.g. Chrome, Safari, Firefox) and paste the address into the navigation bar.  In Chrome this will automatically start a download of the stream.  Once you stop the stream, you can open up the download in a text editor to see the data.
+If you want to see the data streaming from Pupil Server, you can just open up your browser (e.g. Chrome, Safari, Firefox) and paste the address into the navigation bar.  In Chrome this will automatically start a download of the stream.  Once you stop the stream, you can open up the download in a text editor to see the data.
 
 ### Receiving Data with your own app.
 ZeroMQ has bindings to many languages. Reading the stream using python goes like so:
