@@ -20,7 +20,7 @@ This is the default method, and a quick method to get started. It is best suited
 1. Select `Screen Marker Calibration`
 1. Select your `Monitor` (if more than 1 monitor) 
 1. Toggle `Use fullscreen` to use the entire extents of your monitor (recommended). You can adjust the scale of the pattern for a larger or smaller calibration target.
-1. Press `c` on your keyboard or click the blue `C` button in the left hand side of the world window to start calibration.
+1. Press `c` on your keyboard or click the blue circular `C` button in the left hand side of the world window to start calibration.
 1. Follow the marker on the screen with your eyes. Try to keep your head still during calibration.
 1. The calibration window will close when calibration is complete.
 1. Load the `Show Calibration` plugin from the `General` sub-menu to evaluate calibration quality.
@@ -38,13 +38,13 @@ This method is done with an operator and a subject. It is suited for midrange di
 ![Manual Marker Calibration GUI](media/screenshots/v04_calibration_manual_marker_controls.png)
 
 1. Select `Manual Marker Calibration`
-1. Press `c` on your keyboard or click the blue `C` button in the left hand side of the world window to start calibration.
+1. Press `c` on your keyboard or click the blue circular `C` button in the left hand side of the world window to start calibration.
 1. Stand in front of the subject (the person wearing the Pupil headset) at the distance you would like to calibrate. (1.5-2m)
 1. Ask the subject to follow the marker with their eyes and hold their head still.
 1. Show the marker to the subject and hold the marker still. You will hear a "click" sound when data sampling starts, and one second later a "tick" sound when data sampling stops.
 1. Move the marker to the next location and hold the marker still.
 1. Repeat until you have covered the subjects field of view (generally about 9 points should suffice).
-1. Show the 'stop marker' or press `c` on your keyboard or click the blue `C` button in the left hand side of the world window to stop calibration.
+1. Show the 'stop marker' or press `c` on your keyboard or click the blue circular `C` button in the left hand side of the world window to stop calibration.
 1. Load the `Show Calibration` plugin from the `General` sub-menu to evaluate calibration quality.
 
 You will notice that there are no standard controls, only an `Advanced` sub-menu to control detection parameters of the marker and to debug by showing edges of the detected marker in the world view. 
@@ -55,32 +55,36 @@ This method is for special situations and far distances. Usually not required.
 ![Natural Features Calibration GUI](media/screenshots/v04_calibration_natural_features_controls.png)
 
 1. Select `Natural Features Calibration`
-1. Press `c` on your keyboard or click the blue `C` button in the left hand side of the world window to start calibration.
+1. Press `c` on your keyboard or click the blue circular `C` button in the left hand side of the world window to start calibration.
 1. Ask the subject (the person wearing the Pupil headset) to look a point in within their field of vision. Note -- pick a salient feature in the environment.
 1. Click on that point in the world window. 
 1. Data will be sampled.
 1. Repeat until you have covered the subjects field of view (generally about 9 points should suffice)
-1. Press `c` on your keyboard or click the blue `C` button in the left hand side of the world window to stop calibration.
+1. Press `c` on your keyboard or click the blue circular `C` button in the left hand side of the world window to stop calibration.
 1. Load the `Show Calibration` plugin from the `General` sub-menu to evaluate calibration quality.
 
 ## Calibration Results
-Loading the `Show Calibration` plugin from the `General` sub-menu will show information on the calibration quality. The `Number of used samples` should be more than `180`. The `fraction of used data points` should be more that `0.75`.
+Loading the `Show Calibration` plugin from the `General` sub-menu will show an evaluation of the calibration quality. In a "good" calibration, the `Number of used samples` should be more than `180` and the `fraction of used data points` should be more that `0.75`.
 
-![Calibration Results](media/screenshots/calibration_result.png)
+![Show Calibration Results](media/screenshots/v04_calibration_show_calibration_results.png)
 
-The green outline show the calibrated area. Orange shows the sampled data points. Red shows outliers, usually these are blinks.
+The green outline show the calibrated area. Orange shows the sampled data points. Red shows outliers. Usually large outliers are blinks, other large outliers can often be attributed to subject error (not looking at the marker).
 
 ## Notes on calibration accuracy
-Using screen based 9 point calibration method (we like to use a secondary screen) you should easily be able to archive tracking accuracy within the physiological limits (1-2 visual degrees).
+Using screen based 9 point calibration method, you should easily be able to archive tracking accuracy within the physiological limits (1-2 visual degrees). 
 
-* Any calibration run is accurate only at its depth level relative to the eye (parallax error).
+* Any calibration is accurate only at its depth level relative to the eye (parallax error).
 * Any calibration is only accurate to the field of view (in the world video) that you calibrated. For example: If during your calibration you only looked at markers or natural features (depending on your calibration method) that are in the left half, you will not have good accuracy in the right half.
 
-
-
 ## Recording
-Clicking in start/stop recording or hitting 'r' will toggle recording. Have a look at Data Format. To see what you get.
+Press `r` on your keyboard or press the blue circular `R` button in the left hand side of the world window to start recording. You will see red text with the elapsed time of recording next to the `R` button. To stop recording, press `r` on your keyboard or press the `R` button on screen. 
 
+![Recorder](media/screenshots/v04_recorder_settings.png)
+
+You can set the folder or `Path to recordings` and the `Recording session name` in the `Recorder` sub-menu within the GUI. Note -- you must specify an existing folder, otherwise the `Path to recordings` will revert to the default path.  
+ 
+### What will be in the session folder?
+If you open up a session folder you will see a collection of video(s) and data files. Take a look at [Data format] to see exactly what you get.
 
 ## Pupil Server
 Pupil Server is used to broadcast data over the network using the excellent library [Zero MQ](http://zeromq.org/).
