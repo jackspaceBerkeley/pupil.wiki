@@ -34,7 +34,7 @@ Ok, this may seem obvious, but you need to focus your the cameras in order to ge
 
 <a name="pupil-detection" />
 ## Check Pupil Detection
-After focusing, take a look at the Eye window. If the pupil is detected you will see a red circle around the edge of your pupil and a red dot at the center of your pupil.  Try moving your head around a bit while looking at your eye to see that the pupil is robustly detected.  In most cases, it should just work without having to fiddle with any of the controls. But, let's say you're moving around a really bright environment and your pupil is very small or constricted.  Then you might want to change the minimum and maximum threshold for better performance, and maybe even limit the region of interest (ROI) Here are the steps along with a few low resolution .gif files for clarity. 
+After focusing, take a look at the Eye window. If the pupil is detected you will see a red circle around the edge of your pupil and a red dot at the center of your pupil.  Try moving your head around a bit while looking at your eye to see that the pupil is robustly detected.  In most cases, it should just work without having to fiddle with any of the controls. But, let's say you're moving around a really bright environment and your pupil is very small or constricted.  Then you might want to change the minimum and maximum threshold for better performance, and maybe even limit the region of interest (ROI).
 
 * Region of Interest (ROI)
   * Open the main sidebar GUI by clicking on the toggle (upper right corner).
@@ -42,10 +42,11 @@ After focusing, take a look at the Eye window. If the pupil is detected you will
   * A white rectangle and blue circle handles will appear.
   * Drag the handles to change the size of the ROI rectangle. Everything outside the rectangle will be ignored by the pupil detection algorithm. 
 * Pupil Min/Max
-  * Go to the `Display` GUI window
-  * From the `Mode` menu select `Algorithm` - This is used to fine tune the pupil detector algorithm, and to see how it is working
-  * Look at the green circle in the bottom left of the eye window.  Red circles are the min and max threshold for pupil detection. 
-  * From the `Pupil_Detector` GUI window set `pupil_min` and `pupil_max`.  Make sure the green circle stays within the two red circles
+  * In the 'General' menu switch the `Mode` to 'Algorithm`
+  * Scroll down to the `Pupil Detector` submenu
+  * Adjust `Pupil min` and `Pupil max` sliders.
+  * Red circles in the bottom left visualize `Pupil min` and `Pupil max` values. 
+  * The green circle and value displayed at the center of the circles is the current pupil diameter. Make sure the green circle is within the two red circles.
 
 Read more about settings, algorithms, and debugging options in [pupil detection](Pupil-Capture#pupil-detection) 
 
