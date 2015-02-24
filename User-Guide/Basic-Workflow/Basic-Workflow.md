@@ -13,7 +13,7 @@ An example workflow for eye tracking with Pupil can be summarized below. This pa
 
 <a name="start-capture" />
 ## Start Pupil Capture
-If you downloaded and unzipped the Pupil Capture bundle, you will see a Pupil icon.  Just double click the Pupil icon and the app and you should see 2 windows – Eye and World. Skim through the notes on Eye and World windows below. 
+If you downloaded and unzipped the Pupil Capture bundle, you will see a Pupil icon.  Just double click the Pupil icon and the app and you should see 2 windows – Eye and World. If cameras are *not* plugged in, the windows will still load but with colored squares for World and Gray squares for Eye. Skim through the notes on Eye and World windows below. 
 
 * Eye - displays a video feed of your eye, camera controls for the eye camera, and controls and visualization for eye tracking algorithms.     
 * World - displays a video feed of your field of view (FOV), camera controls for the world, controls for plugins like calibration, recording, streaming, and more.
@@ -30,7 +30,7 @@ Ok, this may seem obvious, but you need to focus your the cameras in order to ge
 * World
   * Set the focus for the distance at which you will be calibrating.
   * You can toggle the auto focus button on/off until the camera focuses itself at your desired depth or focus manually. 
-  * We recommend disabling auto focus for calibration.  You can always turn auto focus back on after calibration
+  * We recommend disabling auto focus for calibration.  You can always turn auto focus back on after calibration.
 
 <a name="pupil-detection" />
 ## Check Pupil Detection
