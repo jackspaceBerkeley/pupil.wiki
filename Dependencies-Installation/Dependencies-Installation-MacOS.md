@@ -1,4 +1,4 @@
-These instructions have been tested for MacOS 10.8 and 10.9.  Use the linked websites and Terminal to execute the instructions.
+These instructions have been tested for MacOS 10.8, 10.9, and 10.10.  Use the linked websites and Terminal to execute the instructions.
 
 ## Install Apple Dev Tools
 * Install the latest [Apple Developer Command Line Tools][apple-clt] -- free, but requires Apple ID.
