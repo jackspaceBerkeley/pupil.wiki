@@ -10,7 +10,7 @@ Every time you click record in Pupil's capture software, a new recording is star
 These files are stored in a newly created folder inside `your_pupil_recordings_dir/your_recording_name/ XXX` where `XXX` is an incrementing number. It will never overwrite previous recordings!
 
 ## Open a recording in Pupil Player:
-Just drag the 'XXX' folder onto the pupil player icon to open.
+Just drag the `XXX` folder onto the Pupil Player App icon to open! This will open your recording in Pupil Player.
 
 This is how you do the same thing in Terminal:
 
