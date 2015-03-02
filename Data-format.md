@@ -1,4 +1,4 @@
-Every time you click record in Pupil's capture software, it outputs the world video stream and the pupil positions in two different files:
+Every time you click record in Pupil's capture software, a new recording is started and you data is saved into a recording folder. It contains:
 
 * `world.mkv` Video stream of the world view
 * `world_timestamps.npy` 1d array of timestamps for each world video frame.
@@ -7,7 +7,7 @@ Every time you click record in Pupil's capture software, it outputs the world vi
 * `info.csv` a file with meta data
 * additionally a few more files may be saved. More on this later.
 
-These files are stored in a newly created folder inside `your_pupil_folder/recordings/your_recording_name/ XXX` where `XXX` is an incrementing number. It will never overwrite previous recordings!
+These files are stored in a newly created folder inside `your_pupil_recordings_dir/your_recording_name/ XXX` where `XXX` is an incrementing number. It will never overwrite previous recordings!
 
 ## World Video Stream
 A mpeg4 compressed video stream of the world view in a .mkv container. The video is compressed using ffmpeg's default settings. It gives a good balance between image quality and files size. It plays on most platforms. The frame rate of this file is set to your capture frame rate. 
