@@ -9,6 +9,13 @@ Every time you click record in Pupil's capture software, a new recording is star
 
 These files are stored in a newly created folder inside `your_pupil_recordings_dir/your_recording_name/ XXX` where `XXX` is an incrementing number. It will never overwrite previous recordings!
 
+## Open a recording in Pupil Player:
+Just drag the 'XXX' folder onto the pupil player icon to open.
+
+If you like the terminal better:
+
+    pupil_player 'path_to_the_XXX_dir'
+
 ## World Video Stream
 A mpeg4 compressed video stream of the world view in a .mkv container. The video is compressed using ffmpeg's default settings. It gives a good balance between image quality and files size. It plays on most platforms. The frame rate of this file is set to your capture frame rate. 
 
