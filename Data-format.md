@@ -21,7 +21,10 @@ If you are running from source if would be like this:
     cd pupil_src/player
     python main.py 'path_to_the_XXX_dir'
    
-## World Video Stream
+## The Pupil Recording Data Format
+The data format for Pupil recordings is 100% open:
+
+### World Video Stream
 A mpeg4 compressed video stream of the world view in a .mkv container. The video is compressed using ffmpeg's default settings. It gives a good balance between image quality and files size. It plays on most platforms. The frame rate of this file is set to your capture frame rate. 
 
 OpenCV has a capture module that can be used to extract still frames from the video:
@@ -32,7 +35,7 @@ status, img1 = capture.read() # extract the first frame
 status, img2 = capture.read() # second frame...
 ```
 
-## Coordinate Systems
+### Coordinate Systems
 We use to a normalised coordinate system with the origin `0,0` at the bottom left and `1,1` at the top right. 
 
 * Normalized Space
@@ -43,7 +46,7 @@ We use to a normalised coordinate system with the origin `0,0` at the bottom lef
 
   In some rare cases we use the image coordinate system. This is mainly for pixel access of the image arrays. Here one unit is a pixel and the origin is the top left and the bottom right is the maximum x,y.
 
-## Pupil Positions
+### Pupil Positions
 `pupil_positions.npy` This file is a `numpy` file format. Coordinates of the pupil center in the eye video are called the **pupil position**, that has x,y coordinates normalized as described in the coordinate system above. 
 
 We store the gaze positions along with some additional information in a numpy array.
@@ -65,7 +68,7 @@ We store the gaze positions along with some additional information in a numpy ar
 
 
 
-## Gaze Positions
+### Gaze Positions
 `gaze_positions.npy` This file is a `numpy` file format. The **pupil position** get mapped into the world space and thus becomes the **gaze position**.  This is the current center of the subject visual attention -- or what you're looking at in the world. We store the gaze positions along with some additional information in a numpy array.
 
 | timestamp |confidence | pos_x | pos_y |
