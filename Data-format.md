@@ -12,7 +12,7 @@ These files are stored in a newly created folder inside `your_pupil_recordings_d
 ## Open a recording in Pupil Player:
 Just drag the 'XXX' folder onto the pupil player icon to open.
 
-If you like the terminal better:
+This is how you do the same thing in Terminal:
 
     pupil_player 'path_to_the_XXX_dir'
 
