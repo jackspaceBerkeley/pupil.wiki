@@ -16,6 +16,11 @@ This is how you do the same thing in Terminal:
 
     pupil_player 'path_to_the_XXX_dir'
 
+If you are running from source if would be like this:
+
+   cd pupil_src/player
+   python main.py 'path_to_the_XXX_dir'
+
 ## World Video Stream
 A mpeg4 compressed video stream of the world view in a .mkv container. The video is compressed using ffmpeg's default settings. It gives a good balance between image quality and files size. It plays on most platforms. The frame rate of this file is set to your capture frame rate. 
 
