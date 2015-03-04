@@ -13,7 +13,7 @@ An example workflow for eye tracking with Pupil can be summarized below. This pa
 
 <a name="start-capture" />
 ## Start Pupil Capture
-If you downloaded and unzipped the Pupil Capture bundle, you will see a Pupil icon.  Just double click the Pupil icon and the app and you should see 2 windows – Eye and World. If cameras are *not* plugged in, the windows will still load but with colored squares for World and Gray squares for Eye. Skim through the notes on Eye and World windows below. 
+If you downloaded and installed the Pupil Capture bundle, you will see a Pupil icon.  Just double click the Pupil icon and and you should see 2 windows – `Eye` and `World`. If cameras are *not* plugged in, both windows will still load but with colored squares for World and gray squares for Eye. Skim through the notes on Eye and World windows below. 
 
 * Eye - displays a video feed of your eye, camera controls for the eye camera, and controls and visualization for eye tracking algorithms.     
 * World - displays a video feed of your field of view (FOV), camera controls for the world, controls for plugins like calibration, recording, streaming, and more.
@@ -36,6 +36,8 @@ Ok, this may seem obvious, but you need to focus your the cameras in order to ge
 ## Check Pupil Detection
 After focusing, take a look at the Eye window. If the pupil is detected you will see a red circle around the edge of your pupil and a red dot at the center of your pupil.  Try moving your head around a bit while looking at your eye to see that the pupil is robustly detected.  In most cases, it should just work without having to fiddle with any of the controls. But, let's say you're moving around a really bright environment and your pupil is very small or constricted.  Then you might want to change the minimum and maximum threshold for better performance, and maybe even limit the region of interest (ROI).
 
+See [this video](http://youtu.be/6sWmOcGMDTk) for a demonstration of how to set the ROI and pupil min/max diameter.
+
 * Region of Interest (ROI)
   * Open the main sidebar GUI by clicking on the toggle (upper right corner).
   * In the `General` menu switch to the `Mode` titled `ROI`.
@@ -44,7 +46,7 @@ After focusing, take a look at the Eye window. If the pupil is detected you will
 
 ![Eye ROI screenshot](https://raw.githubusercontent.com/wiki/pupil-labs/pupil/media/screenshots/v04_eye_roi.png)
 *ROI edit mode with sidebar menu collapsed. ROI is the area within the white rectangle.*
-* Pupil Min/Max
+* pupil min/max diameter
   * In the 'General' menu in the sidebar, switch the `Mode` to 'Algorithm`
   * Scroll down to the `Pupil Detector` submenu
   * Adjust `Pupil min` and `Pupil max` sliders.
