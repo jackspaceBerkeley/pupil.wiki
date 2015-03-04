@@ -85,6 +85,8 @@ Once calibrated, you can start capturing data. This means that the capture softw
 * The elapsed recording time will appear next to the 'R' button.
 * Stop recording: Press the 'r' key on your keyboard or press the circular 'R' button in the left hand side of the world window. 
 
+See a video demonstration of how to set recordings path, session name, and start recording -- [here](http://youtu.be/VzIXFUqv99s).
+
 ### Where is the recording saved?
 By default, each recording will live in its own unique data folder contained in the `pupil_recordings` folder. You can make as many recordings as you like.  No recording will be overwritten.  An example default folder structure that contains three recording sessions would look like this.
 * `pupil_recordings`
