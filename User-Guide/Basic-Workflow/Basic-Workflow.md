@@ -62,6 +62,8 @@ See [Pupil Capture](Pupil-Capture#pupil-detection) for more details about pupil 
 ## Calibrate
 Pupil uses two cameras. One camera that captures a subject's eye movements - Eye Camera - and another that records the subject's FOV - World Camera. In order to know what someone is looking at, we first need to find out how these two streams of information are correlated. This is what we call calibration.  We will outline a basic workflow using the `Screen Marker` calibration method.
 
+Check out a video walkthrough using the `Screen Marker` calibration method [here](http://youtu.be/O2_LxTZk7Fg).
+
 * Double check that your pupil is robustly detected in the `Eye` window.
 * Open the main sidebar GUI by clicking on the toggle (upper right corner).
 * Double check that the `World` camera is focused for the screen and is not over-exposed (you can change exposure settings) in the `Camera settings` sub-menu.
