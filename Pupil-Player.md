@@ -5,6 +5,9 @@ Pupil Player is the second tool you will you after Pupil Capture. It is a media 
 
 ## Starting Pupil Player
 If you use the bundle (aka "downloaded ready-to-go app") just drag the recording directory (the triple digit one) onto the Player icon.
+
+Check out [this video](http://youtu.be/qkqoo2oZyqI) for a demonstration of how to start the Pupil Capture bundle.
+
 If you run from source do:
 ```shell
 cd "path_to_pupil_dir/pupil_src/player"
