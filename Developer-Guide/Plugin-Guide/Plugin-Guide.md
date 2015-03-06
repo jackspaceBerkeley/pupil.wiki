@@ -7,7 +7,7 @@ At the time of writing these functions where implemented using the plug-in struc
 * Recording
 * Gaze Point Visualization
 * Calibration Result Visualization
-* Realtime Streaming of Pupil and Gaze using [0MQ][0mq]
+* Realtime Streaming of Pupil and Gaze using [0MQ](http://zeromq.org/)
 * Marker Detector
 
 <a name="player-plugin" />
