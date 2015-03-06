@@ -85,6 +85,8 @@ Once calibrated, you can start capturing data. This means that the capture softw
 * The elapsed recording time will appear next to the 'R' button.
 * Stop recording: Press the 'r' key on your keyboard or press the circular 'R' button in the left hand side of the world window. 
 
+![Pupil min/max settings](https://raw.githubusercontent.com/wiki/pupil-labs/pupil/media/screenshots/v04_world_recording.png)
+
 See a video demonstration of how to set recordings path, session name, and start recording -- [here](http://youtu.be/VzIXFUqv99s).
 
 ### Where is the recording saved?
@@ -106,6 +108,7 @@ Read more about [recording](Pupil-Capture#recording).
 <a name="visualize" />
 ## Visualize
 Now that you have recorded some data, you can play back the video and visualize gaze data, marker data, and more. See: 
-* [[Pupil Player]] - playback and visualization software. 
 
-[video]: http://youtu.be/PXo0k7WmGYs
+
+
+* [[Pupil Player]] - playback and visualization software. 
