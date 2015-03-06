@@ -107,8 +107,9 @@ Read more about [recording](Pupil-Capture#recording).
 
 <a name="visualize" />
 ## Visualize
+
+![Pupil min/max settings](https://raw.githubusercontent.com/wiki/pupil-labs/pupil/media/screenshots/v04_player_offline_surface_heatmap.png)
+
 Now that you have recorded some data, you can play back the video and visualize gaze data, marker data, and more. See: 
-
-
 
 * [[Pupil Player]] - playback and visualization software. 
