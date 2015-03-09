@@ -20,6 +20,8 @@ Version 2.7.3 (either 64 or 32 bit depending on your system architecture)
 Download and install the following packages 
 (thanks to Christoph Gohlke for creating and sharing these packages)
 
+(since *.whl packages are more readily available, with Python v > 2.7.9, use the command line as follows: "pip install [PACKAGE_NAME]")
+
 [SciPy](http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy)
 * 64-bit: scipy-0.11.0.win-amd64-py2.7.‌exe
 * 32-bit: scipy-0.11.0.win32-py2.7.‌exe
@@ -40,6 +42,12 @@ Download and install the following packages
 [OpenCV](http://www.lfd.uci.edu/~gohlke/pythonlibs/#opencv)
 * 64-bit: opencv-python-2.4.4.win-amd64-py2.7.‌exe
 * 32-bit: opencv-python-2.4.4.win32-py2.7.‌exe
+
+For more recent versions of pupil (with pupil server), add:
+
+[zmq](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyzmq)
+* 64-bit: pyzmq‑14.5.0‑cp27‑none‑win_amd64.whl
+* 32-bit: pyzmq‑14.5.0‑cp27‑none‑win32.whl
 
 ### Install FFMPEG
 * Download the [64-bit version](http://ffmpeg.zeranoe.com/builds/win64/static/ffmpeg-20130401-git-599866f-win64-static.7z) or [32-bit version](http://ffmpeg.zeranoe.com/builds/win32/static/ffmpeg-20130401-git-599866f-win32-static.7z).
