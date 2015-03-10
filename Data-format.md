@@ -36,15 +36,15 @@ status, img2 = capture.read() # second frame...
 ```
 
 ### Coordinate Systems
-We use to a normalised coordinate system with the origin `0,0` at the bottom left and `1,1` at the top right. 
+We use a normalized coordinate system with the origin `0,0` at the bottom left and `1,1` at the top right. 
 
 * Normalized Space
 
-  Origin `0,0` at the bottom left and `1,1` at the top right. This is the OpenGL convention and what we find to be an intuitive representation. This is the coordinate system we use most in Pupil. Vectors in this coordinate system are specified by a norm prefix or suffix in their variable name.
+Origin `0,0` at the bottom left and `1,1` at the top right. This is the OpenGL convention and what we find to be an intuitive representation. This is the coordinate system we use most in Pupil. Vectors in this coordinate system are specified by a norm prefix or suffix in their variable name.
 
 * Image Coordinate System
 
-  In some rare cases we use the image coordinate system. This is mainly for pixel access of the image arrays. Here one unit is a pixel and the origin is the top left and the bottom right is the maximum x,y.
+In some rare cases we use the image coordinate system. This is mainly for pixel access of the image arrays. Here one unit is a pixel and the origin is the top left and the bottom right is the maximum x,y.
 
 ### Pupil Positions
 `pupil_positions.npy` This file is a `numpy` file format. Coordinates of the pupil center in the eye video are called the **pupil position**, that has x,y coordinates normalized as described in the coordinate system above. 
