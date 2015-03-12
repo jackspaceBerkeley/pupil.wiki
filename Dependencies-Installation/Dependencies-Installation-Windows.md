@@ -10,6 +10,10 @@ Running Pupil from source includes the installation of several dependencies. Ple
 ### Utils
 * Install [7-zip](http://www.7-zip.org/download.html) for extraction purposes.
 
+### Visual C++ Runtime
+* Install [Visual C++ 2008 Redistributable](http://www.microsoft.com/en-us/download/details.aspx?id=15336)
+* Install [Visual C++ 2013 Redistributable](http://www.microsoft.com/en-us/download/details.aspx?id=40784)
+
 ### Python 
 * Download and install version 2.7.9 (x64): [Windows x86-64 MSI installer](https://www.python.org/ftp/python/2.7.9/python-2.7.9.amd64.msi)
 * Add your Python installation path to the PATH environment variable, e.g. "C:/Python27/"
@@ -44,7 +48,7 @@ To install an extension run `python -m pip install [PACKAGE_NAME.whl]`
 
 ### Setup GLFW. 
 * Download [64-bit Windows binaries](http://www.glfw.org/download.html).
-* Unzip and search folder containing `glfw3.dll`.
+* Unzip and search folder `vs-2013` containing `glfw3.dll`.
 * Rename that folder to `external` and copy it to `pupil/pupil_src/shared_modules/`.
 
 ### Install GCC
