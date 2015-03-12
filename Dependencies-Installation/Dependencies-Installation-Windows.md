@@ -18,7 +18,6 @@ Running Pupil from source includes the installation of several dependencies. Ple
 Most Python extensions can be directly installed via **pip**. Certain packages, however, don't work out-of-the-box. Then we recommend to download and install the pre-built *.whl packages by [Christoph Gohlke](http://www.lfd.uci.edu/~gohlke/pythonlibs/). Thanks for creating and sharing these packages!
 
 To install an extension, either directly or as *.whl, run `python -m pip install [PACKAGE_NAME]`
-* e.g. `python -m pip install scipy‑0.15.1‑cp27‑none‑win_amd64.whl`
 
 * [SciPy](http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy): scipy‑0.15.1‑cp27‑none‑win_amd64.whl
 * [PyOpenGL](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyopengl): PyOpenGL‑3.1.1a1‑cp27‑none‑win_amd64.whl
