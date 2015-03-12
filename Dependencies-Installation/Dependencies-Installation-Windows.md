@@ -11,7 +11,7 @@ Running Pupil from source includes the installation of several dependencies. Ple
 * Install [7-zip](http://www.7-zip.org/download.html) for extraction purposes.
 
 ### Visual C++ Runtime
-* Install [Visual C++ 2008 Redistributable](http://www.microsoft.com/en-us/download/details.aspx?id=15336)
+* Install Visual Studio 2008 Professional (requirement for Cython)
 * Install [Visual C++ 2013 Redistributable](http://www.microsoft.com/en-us/download/details.aspx?id=40784)
 
 ### Python 
