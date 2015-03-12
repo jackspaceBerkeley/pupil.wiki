@@ -42,19 +42,10 @@ To install an extension run `python -m pip install [PACKAGE_NAME.whl]`
 * In the `System variables` section select the `path` variable
 * At the end of the `variable value` text box, add the following: '; C:\Program Files\ffmpeg'
 
-### Install GLFW. 
-
-* 64-bit:      
- * Download http://sourceforge.net/projects/glfw/files/glfw/3.0.3/glfw-3.0.3.bin.WIN64.zip/download.
- * Unzip and go to the `llib-mingw` folder. 
- * Copy all files to `C:\Windows\System32\`
- * Within the System32 folder, right click on the `cmd` application and Run as Administrator
- * Type the following into the command prompt:
-    ```shell
-    cd  C:\Windows\System32
-    regsvr32 GLFW.dll
-    ```
-    _Disregard any error messages._  
+### Setup GLFW. 
+* Download **[64-bit Windows binaries](http://www.glfw.org/download.html)**.
+* Unzip and search folder containing `glfw3.dll`.
+* Rename that folder to `external` and copy it to `pupil/pupil_src/shared_modules/`.
 
 ### Install GCC
 Download and install a [gcc toolchain for windows](http://sourceforge.net/projects/tdm-gcc/files/TDM-GCC%20Installer/tdm-gcc-webdl.exe/download). Make sure to select the x64 option. Apart from that use the default settings.
