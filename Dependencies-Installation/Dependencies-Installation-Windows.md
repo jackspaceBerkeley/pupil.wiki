@@ -23,7 +23,7 @@ To install an extension, either directly or as *.whl, run `python -m pip install
 * [PyOpenGL](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyopengl): PyOpenGL‑3.1.1a1‑cp27‑none‑win_amd64.whl
 * [Numpy](http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy): numpy‑1.9.2+mkl‑cp27‑none‑win_amd64.whl
 * [OpenCV](http://www.lfd.uci.edu/~gohlke/pythonlibs/#opencv): opencv_python‑2.4.11‑cp27‑none‑win_amd64.whl
-* [zmq](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyzmq): pyzmq‑14.5.0‑cp27‑none‑win_amd64.whl
+* [PyZMQ](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyzmq): pyzmq‑14.5.0‑cp27‑none‑win_amd64.whl
 * [PyAudio](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyaudio): PyAudio‑0.2.8‑cp27‑none‑win_amd64.whl (**optional**).
 
 ### Install FFMPEG
