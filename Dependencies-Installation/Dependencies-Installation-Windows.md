@@ -75,7 +75,7 @@ Open Git Bash and run `git clone http://github.com/pupil-labs/pyglui --recursive
 Open command line with admin rights:
     cd pyglui
     python setup.py install
-(requires Microsoft Visual Studio 2008)
+(requires Microsoft Visual Studio 2008, MinGW might also work specifying `--compiler` accordingly)
 
 ## Run Pupil!
 in the command prompt (CMD):
