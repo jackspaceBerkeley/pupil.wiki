@@ -14,7 +14,7 @@ Running Pupil from source includes the installation of several dependencies. Ple
 * Download and install version 2.7.9 (x64): [Windows x86-64 MSI installer](https://www.python.org/ftp/python/2.7.9/python-2.7.9.amd64.msi)
 * Add your Python installation path to the PATH environment variable, e.g. "C:/Python27/"
 
-### Python Extensions
+#### Python Extensions
 Python extensions can be installed via **pip**. We recommend to download and install the pre-built wheel (*.whl) packages by [Christoph Gohlke](http://www.lfd.uci.edu/~gohlke/pythonlibs/). Thanks for creating and sharing these packages!
 To install an extension run `python -m pip install [PACKAGE_NAME.whl]`
 
@@ -56,12 +56,10 @@ To install an extension run `python -m pip install [PACKAGE_NAME.whl]`
     ```
     _Disregard any error messages._  
 
-
 ### Install GCC
-Download and install a gcc toolchain for windows [http://sourceforge.net/projects/tdm-gcc/files/TDM-GCC%20Installer/tdm-gcc-webdl.exe/download](http://sourceforge.net/projects/tdm-gcc/files/TDM-GCC%20Installer/tdm-gcc-webdl.exe/download). Use all the default settings.
+Download and install a [gcc toolchain for windows](http://sourceforge.net/projects/tdm-gcc/files/TDM-GCC%20Installer/tdm-gcc-webdl.exe/download). Make sure to select the x64 option. Apart from that use the default settings.
   * Open `C:\MinGW\bin\` and copy/rename `mingw32-make` to `make`
-  * If you have the folder do the same in `C:\MinGW64\bin\`
-
+  * Do the same for `C:\MinGW64\bin\`
 
 ### Install Git & clone Pupil Source Code
 Download and install [Git](http://git-scm.com/download/win). This enables you to download and update the Pupil source code. 
