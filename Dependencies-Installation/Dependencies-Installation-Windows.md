@@ -15,9 +15,8 @@ Running Pupil from source includes the installation of several dependencies. Ple
 * Add your Python installation path to the PATH environment variable, e.g. "C:/Python27/"
 
 ### Python Extensions
-Most Python extensions can be directly installed via **pip**. Certain packages, however, don't work out-of-the-box. Then we recommend to download and install the pre-built *.whl packages by [Christoph Gohlke](http://www.lfd.uci.edu/~gohlke/pythonlibs/). Thanks for creating and sharing these packages!
-
-To install an extension, either directly or as *.whl, run `python -m pip install [PACKAGE_NAME]`
+Python extensions can be installed via **pip**. We recommend to download and install the pre-built wheel (*.whl) packages by [Christoph Gohlke](http://www.lfd.uci.edu/~gohlke/pythonlibs/). Thanks for creating and sharing these packages!
+To install an extension run `python -m pip install [PACKAGE_NAME.whl]`
 
 * [SciPy](http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy): scipy‑0.15.1‑cp27‑none‑win_amd64.whl
 * [PyOpenGL](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyopengl): PyOpenGL‑3.1.1a1‑cp27‑none‑win_amd64.whl
@@ -42,30 +41,6 @@ To install an extension, either directly or as *.whl, run `python -m pip install
 * In the advanced tab go to `Environmental Variables...`
 * In the `System variables` section select the `path` variable
 * At the end of the `variable value` text box, add the following: '; C:\Program Files\ffmpeg'
-          
-### Install AntTweakBar
-Download and unzip https://sourceforge.net/projects/anttweakbar/files/latest/download?source=dlp AntTweakBar. 
-Go to the `lib` subfolder...
- 
-* 64-bit:      
-  * Copy `AntTweakBar64.dll` and `AntTweakBar64.lib` to `C:\Windows\System32\`
-  * Within the System32 folder, right click on the `cmd` application and Run as Administrator
-  * Type the following into the command prompt:
-      ```shell
-      cd C:\Windows\System32
-      regsvr32 AntTweakBar64.dll
-      ```
-     _Disregard any error messages._  
- 
-* 32-bit:      
-  * Copy `AntTweakBar.dll` and `AntTweakBar.lib` to `C:\Windows\System32\`
-  * Within the System32 folder, right click on the `cmd` application and Run as Administrator
-  * Type the following into the command prompt:
-       ```shell
-       cd  C:\Windows\System32
-       regsvr32 AntTweakBar.dll
-       ```
-       _Disregard any error messages._  
 
 ### Install GLFW. 
 
@@ -80,18 +55,6 @@ Go to the `lib` subfolder...
     regsvr32 GLFW.dll
     ```
     _Disregard any error messages._  
- 
-* 32-bit:      
- * Download http://sourceforge.net/projects/glfw/files/glfw/3.0.3/glfw-3.0.3.bin.WIN32.zip/download.
- * Unzip and go to the `llib-mingw` folder. 
- * Copy all files to `C:\Windows\System32\`
- * Within the System32 folder, right click on the `cmd` application and Run as Administrator
- * Type the following into the command prompt:
-    ```shell
-    cd  C:\Windows\System32
-    regsvr32 GLFW.dll
-    ```
-    _Disregard any error messages._   
 
 
 ### Install GCC
