@@ -10,20 +10,16 @@ Running Pupil from source includes the installation of several dependencies. Ple
 ### Utils
 * [7-zip](http://www.7-zip.org/download.html) for extraction purposes.
 
-### Install Python 
-Version 2.7.9 (x64): [Windows x86-64 MSI installer](https://www.python.org/ftp/python/2.7.9/python-2.7.9.amd64.msi)
+### Python 
+* Download and install version 2.7.9 (x64): [Windows x86-64 MSI installer](https://www.python.org/ftp/python/2.7.9/python-2.7.9.amd64.msi)
+* Add your Python installation path to the PATH environment variable, e.g. "C:/Python27/"
 
-Note the path where you installed Python, e.g. "C:/Python27/".
+### Python Extensions
+Most Python extensions can be directly installed via **pip**. Certain packages, however, don't work out-of-the-box. Then we recommend to download and install the pre-built *.whl packages by [Christoph Gohlke](http://www.lfd.uci.edu/~gohlke/pythonlibs/). Thanks for creating and sharing these packages!
 
-### SciPy PyOpenGL ...
-Download and install the following packages 
-(thanks to Christoph Gohlke for creating and sharing these packages)
+To install an extension, either directly or as *.whl, run `python -m pip install **[PACKAGE_NAME]**`
 
-(since *.whl packages are more readily available, with Python v > 2.7.9, use the command line as follows: "pip install [PACKAGE_NAME]")
-
-[SciPy](http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy)
-* 64-bit: scipy-0.11.0.win-amd64-py2.7.‌exe
-* 32-bit: scipy-0.11.0.win32-py2.7.‌exe
+* [SciPy](http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy): scipy‑0.15.1‑cp27‑none‑win_amd64.whl
 
 [PyOpenGL](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyopengl)
 * 64-bit: PyOpenGL-3.0.2.win-amd64-py2.7.‌exe
