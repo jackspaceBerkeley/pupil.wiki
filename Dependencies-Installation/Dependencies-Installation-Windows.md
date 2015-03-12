@@ -68,17 +68,10 @@ Download and install [Git](http://git-scm.com/download/win). This enables you to
   * Select a destination and add `/pupil/` to the end of the directory (e.g. `C:/Users/hdp/Downloads/pupil/`)
   * Click on `Clone`.
 
-
-### _This step is required for 64-bit._
-  * Open pupil/pupil_src/shared_modules/atb/raw.py
-  * Change line 27 to `name = ctypes.util.find_library( "AntTweakBar64")`
-
-
 ## Run Pupil!
 in the command prompt (CMD):
 
     cd path_to_pupil_folder/Capture
     main.py
-
 
 [google-group]: http://groups.google.com/group/pupil-discuss
