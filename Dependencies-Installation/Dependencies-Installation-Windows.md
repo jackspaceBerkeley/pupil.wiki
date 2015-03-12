@@ -20,13 +20,15 @@ Running Pupil from source includes the installation of several dependencies. Ple
 
 #### Python Extensions
 Python extensions can be installed via **pip**. We recommend to download and install the pre-built wheel (*.whl) packages by [Christoph Gohlke](http://www.lfd.uci.edu/~gohlke/pythonlibs/). Thanks for creating and sharing these packages!
-To install an extension run `python -m pip install [PACKAGE_NAME.whl]`
+To install an extension open command line with admin rights and run `python -m pip install [PACKAGE_NAME.whl]`
 
 * [SciPy](http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy): scipy‑0.15.1‑cp27‑none‑win_amd64.whl
 * [PyOpenGL](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyopengl): PyOpenGL‑3.1.1a1‑cp27‑none‑win_amd64.whl
 * [Numpy](http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy): numpy‑1.9.2+mkl‑cp27‑none‑win_amd64.whl
 * [OpenCV](http://www.lfd.uci.edu/~gohlke/pythonlibs/#opencv): opencv_python‑2.4.11‑cp27‑none‑win_amd64.whl
 * [PyZMQ](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyzmq): pyzmq‑14.5.0‑cp27‑none‑win_amd64.whl
+* [Cython](http://www.lfd.uci.edu/~gohlke/pythonlibs/#cython): Cython‑0.22‑cp27‑none‑win_amd64.whl
+* [psutil](http://www.lfd.uci.edu/~gohlke/pythonlibs/#psutil): psutil‑2.2.1‑cp27‑none‑win_amd64.whl
 * [PyAudio](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyaudio): PyAudio‑0.2.8‑cp27‑none‑win_amd64.whl (**optional**).
 
 ### Install FFMPEG
@@ -38,6 +40,7 @@ To install an extension run `python -m pip install [PACKAGE_NAME.whl]`
     @ECHO OFF
     "C:\Program Files\ffmpeg\bin\ffmpeg.exe" %*
     ```
+(deprecated)
 
 * Save the text file as `ffmpeg.bat`, within the ffmpeg folder `C:\Program Files\ffmpeg\`. _The .bat (batch) file extension is critical._ 
 * Then go to 'Control Panel -> System and Security -> System'
@@ -53,13 +56,26 @@ To install an extension run `python -m pip install [PACKAGE_NAME.whl]`
 
 ### Install GCC
 Download and install a [gcc toolchain for windows](http://sourceforge.net/projects/tdm-gcc/files/TDM-GCC%20Installer/tdm-gcc-webdl.exe/download). Make sure to select the x64 option. Apart from that use the default settings.
-  * Open `C:\MinGW\bin\` and copy/rename `mingw32-make` to `make`
-  * Do the same for `C:\MinGW64\bin\`
+* Open install dir and navigate to `/bin`
+* copy/rename `mingw32-make` to `make`
 
 ### Install Git & clone Pupil source code
 Download and install [Git](http://git-scm.com/download/win). This enables you to download and update the Pupil source code. 
   * Open the Git Bash and navigate to the directiory you chose for pupil.
   * Run `git clone http://github.com/pupil-labs/pupil` (creates a sub-directory for pupil)
+
+### Install pyvideoinput
+Open Git Bash and run `git clone http://github.com/pupil-labs/pyvideoinput`
+Open command line with admin rights:
+    cd pyvideoinput
+    python setup.py install
+
+### Install pyglui
+Open Git Bash and run `git clone http://github.com/pupil-labs/pyglui --recursive`
+Open command line with admin rights:
+    cd pyglui
+    python setup.py install
+(requires Microsoft Visual Studio 2008)
 
 ## Run Pupil!
 in the command prompt (CMD):
