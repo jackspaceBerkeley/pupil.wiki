@@ -1,8 +1,6 @@
 ## Installation Options
-For Windows there are two routes for installation.  
-
-* **New** as of 02/22/2014 - Fork [Rich Stoner's Windows branch](https://github.com/richstoner/pupil/tree/windows) and read his [installation instructions](https://github.com/richstoner/pupil/blob/windows/win7notes.md)
-* Or, follow the below installation instructions. 
+The required verison for running Pupil v0.4 and higher is Windows 8.1 (x64). Windows 7 x64 probably also works, but is not yet tested. Please find the instructions for setting up Pupil below!
+To run previous version of pupil (e.g. when using 32-bit Windows) please folloe the instructions as provided by Rich Stoner: Fork [Rich Stoner's Windows branch, 02/20/2014](https://github.com/richstoner/pupil/tree/windows) and read his [installation instructions](https://github.com/richstoner/pupil/blob/windows/win7notes.md)
 
 -------------------------------------------------
 
