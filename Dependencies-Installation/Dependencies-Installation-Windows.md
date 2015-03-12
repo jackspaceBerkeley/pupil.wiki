@@ -43,7 +43,7 @@ To install an extension run `python -m pip install [PACKAGE_NAME.whl]`
 * At the end of the `variable value` text box, add the following: '; C:\Program Files\ffmpeg'
 
 ### Setup GLFW. 
-* Download **[64-bit Windows binaries](http://www.glfw.org/download.html)**.
+* Download [64-bit Windows binaries](http://www.glfw.org/download.html).
 * Unzip and search folder containing `glfw3.dll`.
 * Rename that folder to `external` and copy it to `pupil/pupil_src/shared_modules/`.
 
@@ -52,17 +52,15 @@ Download and install a [gcc toolchain for windows](http://sourceforge.net/projec
   * Open `C:\MinGW\bin\` and copy/rename `mingw32-make` to `make`
   * Do the same for `C:\MinGW64\bin\`
 
-### Install Git & clone Pupil Source Code
+### Install Git & clone Pupil source code
 Download and install [Git](http://git-scm.com/download/win). This enables you to download and update the Pupil source code. 
-  * Open the Git GUI application, and select `Clone Existing Repository`. 
-  * Specify the source location as: 'http://github.com/pupil-labs/pupil'
-  * Select a destination and add `/pupil/` to the end of the directory (e.g. `C:/Users/hdp/Downloads/pupil/`)
-  * Click on `Clone`.
+  * Open the Git Bash and navigate to the directiory you chose for pupil.
+  * Run `git clone http://github.com/pupil-labs/pupil` (creates a sub-directory for pupil)
 
 ## Run Pupil!
 in the command prompt (CMD):
 
-    cd path_to_pupil_folder/Capture
+    cd your_pupil_path/pupil/pupil_src/capture
     main.py
 
 [google-group]: http://groups.google.com/group/pupil-discuss
