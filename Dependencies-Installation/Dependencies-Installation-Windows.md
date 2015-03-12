@@ -8,7 +8,7 @@ To run **previous versions** of pupil (e.g. when using 32-bit Windows) please fo
 Running Pupil from source includes the installation of several dependencies. Please follow the instructions below. For discussion or questions on Windows installation head over to the [Pupil Google Group][google-group].
 
 ### Utils
-* [7-zip](http://www.7-zip.org/download.html) for extraction purposes.
+* Install [7-zip](http://www.7-zip.org/download.html) for extraction purposes.
 
 ### Python 
 * Download and install version 2.7.9 (x64): [Windows x86-64 MSI installer](https://www.python.org/ftp/python/2.7.9/python-2.7.9.amd64.msi)
@@ -18,31 +18,14 @@ Running Pupil from source includes the installation of several dependencies. Ple
 Most Python extensions can be directly installed via **pip**. Certain packages, however, don't work out-of-the-box. Then we recommend to download and install the pre-built *.whl packages by [Christoph Gohlke](http://www.lfd.uci.edu/~gohlke/pythonlibs/). Thanks for creating and sharing these packages!
 
 To install an extension, either directly or as *.whl, run `python -m pip install [PACKAGE_NAME]`
+* e.g. `python -m pip install scipy‑0.15.1‑cp27‑none‑win_amd64.whl`
 
 * [SciPy](http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy): scipy‑0.15.1‑cp27‑none‑win_amd64.whl
-
-[PyOpenGL](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyopengl)
-* 64-bit: PyOpenGL-3.0.2.win-amd64-py2.7.‌exe
-* 32-bit: PyOpenGL-3.0.2.win32-py2.7.‌exe
-
-[PyAudio](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyaudio)
-*Note* - this dependency is not required (optional).
-* 64-bit: PyAudio?-0.2.7.win-amd64-py2.7.‌exe
-* 32-bit: PyAudio?-0.2.7.win32-py2.7.‌exe
-
-[Numpy](http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy)
-* 64-bit: numpy-MKL-1.7.1rc1.win-amd64-py2.7.‌exe
-* 32-bit: numpy-MKL-1.7.1rc1.win32-py2.7.‌exe
-
-[OpenCV](http://www.lfd.uci.edu/~gohlke/pythonlibs/#opencv)
-* 64-bit: opencv-python-2.4.4.win-amd64-py2.7.‌exe
-* 32-bit: opencv-python-2.4.4.win32-py2.7.‌exe
-
-For more recent versions of pupil (with pupil server), add:
-
-[zmq](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyzmq)
-* 64-bit: pyzmq‑14.5.0‑cp27‑none‑win_amd64.whl
-* 32-bit: pyzmq‑14.5.0‑cp27‑none‑win32.whl
+* [PyOpenGL](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyopengl): PyOpenGL‑3.1.1a1‑cp27‑none‑win_amd64.whl
+* [Numpy](http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy): numpy‑1.9.2+mkl‑cp27‑none‑win_amd64.whl
+* [OpenCV](http://www.lfd.uci.edu/~gohlke/pythonlibs/#opencv): opencv_python‑2.4.11‑cp27‑none‑win_amd64.whl
+* [zmq](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyzmq): pyzmq‑14.5.0‑cp27‑none‑win_amd64.whl
+* [PyAudio](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyaudio): PyAudio‑0.2.8‑cp27‑none‑win_amd64.whl (**optional**).
 
 ### Install FFMPEG
 * Download the [64-bit version](http://ffmpeg.zeranoe.com/builds/win64/static/ffmpeg-20130401-git-599866f-win64-static.7z) or [32-bit version](http://ffmpeg.zeranoe.com/builds/win32/static/ffmpeg-20130401-git-599866f-win32-static.7z).
