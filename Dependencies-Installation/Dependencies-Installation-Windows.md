@@ -5,14 +5,15 @@ To run **previous versions** of pupil (e.g. when using 32-bit Windows) please fo
 -------------------------------------------------
 
 ## Install Dependencies
-Many thanks to Hector Palada for his work on getting Pupil up and running on Windows 8 (64 bit). Here are his notes on the installation process. For discussion or questions on Windows installation head over to the [Pupil Google Group][google-group].
+Running Pupil from source includes the installation of several dependencies. Please follow the instructions below. For discussion or questions on Windows installation head over to the [Pupil Google Group][google-group].
+
+### Utils
+* [7-zip](http://www.7-zip.org/download.html) for extraction purposes.
 
 ### Install Python 
-Version 2.7.3 (either 64 or 32 bit depending on your system architecture)
+Version 2.7.9 (x64): [Windows x86-64 MSI installer](https://www.python.org/ftp/python/2.7.9/python-2.7.9.amd64.msi)
 
-* 64-bit: [python-2.7.3.amd64.msi](http://www.python.org/ftp/python/2.7.3/python-2.7.3.amd64.msi)
-* 32-bit: [python-2.7.3.msi](http://www.python.org/ftp/python/2.7.3/python-2.7.3.msi)
-* You should also install [7-zip](http://www.7-zip.org/download.html) for extraction purposes.
+Note the path where you installed Python, e.g. "C:/Python27/".
 
 ### SciPy PyOpenGL ...
 Download and install the following packages 
