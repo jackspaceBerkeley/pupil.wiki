@@ -60,10 +60,9 @@ Download and install a [gcc toolchain for windows](http://sourceforge.net/projec
 * Open install dir and navigate to `/bin`
 * copy/rename `mingw32-make` to `make`
 
-### Install Git & clone Pupil source code
-Download and install [Git](http://git-scm.com/download/win). This enables you to download and update the Pupil source code. 
-  * Open the Git Bash and navigate to the directiory you chose for pupil.
-  * Run `git clone http://github.com/pupil-labs/pupil` (creates a sub-directory for pupil)
+### Install Git
+* Download and install [Git](http://git-scm.com/download/win). This enables you to download and update the Pupil source code and further extensions it needs.
+* Add the `/bin` path of Git to the PATH environment variable, e.g. `C:/Program Files (x86)/Git/bin`.
 
 ### Install pyvideoinput
 Open Git Bash and run `git clone http://github.com/pupil-labs/pyvideoinput`
@@ -79,6 +78,10 @@ Open command line with admin rights:
     python setup.py install
 
 (requires Microsoft Visual Studio 2008, MinGW might also work [specifying](https://docs.python.org/2/install/#gnu-c-cygwin-mingw) `--compiler` accordingly)
+
+### Clone Pupil source code
+  * Open the Git Bash and navigate to the directiory you chose for pupil.
+  * Run `git clone http://github.com/pupil-labs/pupil` (creates a sub-directory for pupil)
 
 ## Run Pupil!
 in the command prompt (CMD):
