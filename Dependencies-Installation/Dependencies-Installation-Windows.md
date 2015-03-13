@@ -32,24 +32,6 @@ To install an extension open command line with admin rights and run `python -m p
 * [psutil](http://www.lfd.uci.edu/~gohlke/pythonlibs/#psutil): psutil‑2.2.1‑cp27‑none‑win_amd64.whl
 * [PyAudio](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyaudio): PyAudio‑0.2.8‑cp27‑none‑win_amd64.whl (**optional**).
 
-### Install FFMPEG
-* Download the [64-bit version](http://ffmpeg.zeranoe.com/builds/win64/static/ffmpeg-20130401-git-599866f-win64-static.7z) or [32-bit version](http://ffmpeg.zeranoe.com/builds/win32/static/ffmpeg-20130401-git-599866f-win32-static.7z).
-* Unzip the file.
-* Move the unzipped folder to `C:\Program Files\` and rename the folder to `ffmpeg`
-* Open a text editor and copy-paste the following text:
-    ```shell
-    @ECHO OFF
-    "C:\Program Files\ffmpeg\bin\ffmpeg.exe" %*
-    ```
-(deprecated)
-
-* Save the text file as `ffmpeg.bat`, within the ffmpeg folder `C:\Program Files\ffmpeg\`. _The .bat (batch) file extension is critical._ 
-* Then go to 'Control Panel -> System and Security -> System'
-* Select Advanced system settings. 
-* In the advanced tab go to `Environmental Variables...`
-* In the `System variables` section select the `path` variable
-* At the end of the `variable value` text box, add the following: '; C:\Program Files\ffmpeg'
-
 ### Setup GLFW. 
 * Download [64-bit Windows binaries](http://www.glfw.org/download.html).
 * Unzip and search folder `vs-2013` containing `glfw3.dll`.
@@ -93,3 +75,20 @@ Open command line with admin rights:
     python main.py
 
 [google-group]: http://groups.google.com/group/pupil-discuss
+
+### Install FFMPEG (deprecated)
+* Download the [64-bit version](http://ffmpeg.zeranoe.com/builds/win64/static/ffmpeg-20130401-git-599866f-win64-static.7z) or [32-bit version](http://ffmpeg.zeranoe.com/builds/win32/static/ffmpeg-20130401-git-599866f-win32-static.7z).
+* Unzip the file.
+* Move the unzipped folder to `C:\Program Files\` and rename the folder to `ffmpeg`
+* Open a text editor and copy-paste the following text:
+    ```shell
+    @ECHO OFF
+    "C:\Program Files\ffmpeg\bin\ffmpeg.exe" %*
+    ```
+
+* Save the text file as `ffmpeg.bat`, within the ffmpeg folder `C:\Program Files\ffmpeg\`. _The .bat (batch) file extension is critical._ 
+* Then go to 'Control Panel -> System and Security -> System'
+* Select Advanced system settings. 
+* In the advanced tab go to `Environmental Variables...`
+* In the `System variables` section select the `path` variable
+* At the end of the `variable value` text box, add the following: '; C:\Program Files\ffmpeg'
