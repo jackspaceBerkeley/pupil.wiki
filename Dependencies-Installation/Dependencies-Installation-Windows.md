@@ -66,14 +66,14 @@ Download and install a [gcc toolchain for windows](http://sourceforge.net/projec
 
 ### Install pyvideoinput
 * Open Git Bash and run `git clone http://github.com/pupil-labs/pyvideoinput`
-* Open command line with admin rights:
+Open command line with admin rights:
 
     cd pyvideoinput
     python setup.py install
 
 ### Install pyglui
 * Open Git Bash and run `git clone http://github.com/pupil-labs/pyglui --recursive`
-* Open command line with admin rights:
+Open command line with admin rights:
 
     cd pyglui
     python setup.py install
