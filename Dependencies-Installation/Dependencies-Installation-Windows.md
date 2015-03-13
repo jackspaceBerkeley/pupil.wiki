@@ -65,14 +65,15 @@ Download and install a [gcc toolchain for windows](http://sourceforge.net/projec
 * Add the `/bin` path of Git to the PATH environment variable, e.g. `C:/Program Files (x86)/Git/bin`.
 
 ### Install pyvideoinput
-Open Git Bash and run `git clone http://github.com/pupil-labs/pyvideoinput`
-Open command line with admin rights:
+* Open Git Bash and run `git clone http://github.com/pupil-labs/pyvideoinput`
+* Open command line with admin rights:
+
     cd pyvideoinput
     python setup.py install
 
 ### Install pyglui
-Open Git Bash and run `git clone http://github.com/pupil-labs/pyglui --recursive`
-Open command line with admin rights:
+* Open Git Bash and run `git clone http://github.com/pupil-labs/pyglui --recursive`
+* Open command line with admin rights:
 
     cd pyglui
     python setup.py install
@@ -84,9 +85,9 @@ Open command line with admin rights:
   * Run `git clone http://github.com/pupil-labs/pupil` (creates a sub-directory for pupil)
 
 ## Run Pupil!
-in the command prompt (CMD):
+* Open command line:
 
     cd your_pupil_path/pupil/pupil_src/capture
-    main.py
+    python main.py
 
 [google-group]: http://groups.google.com/group/pupil-discuss
