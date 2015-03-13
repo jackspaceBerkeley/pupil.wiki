@@ -12,6 +12,7 @@ Running Pupil from source includes the installation of several dependencies. Ple
 
 ### Visual C++ Runtime
 * Install Visual Studio 2008 Professional (requirement for Cython)
+* Download [stdint.h](https://msinttypes.googlecode.com/svn/trunk/stdint.h) and save it in `[Visual Studio Path]/VC/include/`
 * Install [Visual C++ 2013 Redistributable](http://www.microsoft.com/en-us/download/details.aspx?id=40784)
 
 ### Python 
