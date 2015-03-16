@@ -28,6 +28,7 @@ install [glfw3][glfw] manually
     cd ~/
     git clone http://github.com/glfw/glfw
     cd glfw/
+    git checkout tags/3.0.4
     cmake -G "Unix Makefiles"  -DBUILD_SHARED_LIBS=TRUE
     sudo make install
     sudo ln -s /usr/local/lib/libglfw.so.3 /usr/lib/libglfw.so.3 
