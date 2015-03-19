@@ -100,7 +100,7 @@ print positions[0:2]
 As an example, here is what printing one row of data would look like:
 
 ```python
-[ 5.85903175e-01,   3.44576742e-01,   5.38961941e-01, 4.73854266e-01,   1.39290809e+09,   1.16862130e+00]
+[6.13488305e+03,   1.00000000e+00,   0.00000000e+00,6.16402578e-01,   4.78729661e-01,   6.01729317e+01]
 ```
 
 Numpy also makes it easy to examine your data using slices. So, if you only want to examine specific data points you can do so by slicing off a column of data from the array.
