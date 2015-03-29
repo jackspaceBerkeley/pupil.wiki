@@ -49,15 +49,19 @@ Visualize the gaze positions with a cross for each gaze position. This plugin is
 
 ![Pupil Player Plugin - Vis Circle](https://raw.githubusercontent.com/wiki/pupil-labs/pupil/media/screenshots/v40_player-plugin_vis_cross.png)
 This image is an example of how you could use two instances of the `Vis Cross` Plugin. The first instance renders the gaze position as a red cross with that extends to the boundaries of the screen. The second instance renders the gaze position as a green cross, with a heavier stroke weight.
+
+### Scan Path
+This plugin enables past gaze positions to stay visible for the duration of time specified by the user. This plugin is **unique**, therefore you can only load one instance of this plugin. 
+
+On its own, `Scan Path` does not render anything to the screen. It is designed to be used with other plugins. In some cases, it is even required to be enabled in order for other plugins to properly function. When used with `Vis` plugins (like `Vis Circle`, `Vis Cross`, `Vis Polyline`, or `Vis Light Points`) `Scan Path` will enable you to see both the current gaze positions and the past gaze positions for the specified duration of time.     
+
+![Pupil Player Plugin - Vis Circle](https://raw.githubusercontent.com/wiki/pupil-labs/pupil/media/screenshots/v40_player-plugin_scan_path_gaze_circle.png)
+An example showing `Scan Path` of 1 second duration with `Vis Circle`. Each green circle is a gaze position within the last 1 second of the recording.
  
 ### Vis Polyline
 
 
 ### Vis Light Points
-
-
-### Scan Path
-
 
 ###  Filter Fixations
 
