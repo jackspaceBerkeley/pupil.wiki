@@ -36,7 +36,7 @@ Visualize the gaze positions with a circle for each gaze position. This plugin i
   + `fill` - toggle on for a circle with solid fill. Toggle off for a circle with only stroke.
   + `color` - define the `red`, `green`, `blue` values for color. `Alpha` defines the opacity of the stroke and fill.  
 
-
+![Pupil Player Plugin - Vis Circle](https://raw.githubusercontent.com/wiki/pupil-labs/pupil/media/screenshots/v40_player-plugin_Vis_Circle.png)
 This image is an example of how you could use two instances of the `Vis Circle` Plugin. The first instance renders the gaze position as an opaque green circle with a radius of 40 pixels. The second instance renders the gaze position as a stroked red circle, with stroke width of 5 pixels and a radius of 40 pixels. 
 ### Vis Cross
 
@@ -64,4 +64,3 @@ This image is an example of how you could use two instances of the `Vis Circle` 
 
 ## Developing your own Plugin
 To develop your own plugin see the [developer guide](Developer-Guide/).
-
