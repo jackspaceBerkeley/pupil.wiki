@@ -36,11 +36,20 @@ Visualize the gaze positions with a circle for each gaze position. This plugin i
   + `fill` - toggle on for a circle with solid fill. Toggle off for a circle with only stroke.
   + `color` - define the `red`, `green`, `blue` values for color. `Alpha` defines the opacity of the stroke and fill.  
 
-![Pupil Player Plugin - Vis Circle](https://raw.githubusercontent.com/wiki/pupil-labs/pupil/media/screenshots/v40_player-plugin_Vis_Circle.png)
+![Pupil Player Plugin - Vis Circle](https://raw.githubusercontent.com/wiki/pupil-labs/pupil/media/screenshots/v40_player-plugin_vis_circle.png)
 This image is an example of how you could use two instances of the `Vis Circle` Plugin. The first instance renders the gaze position as an opaque green circle with a radius of 40 pixels. The second instance renders the gaze position as a stroked red circle, with stroke width of 5 pixels and a radius of 40 pixels. 
+
 ### Vis Cross
+Visualize the gaze positions with a cross for each gaze position. This plugin is **not unique**, therefore you can add multiple instances of the plugin to build your visualization. You can set the following parameters:
+  + `inner offset length` - the distance in pixels to offset the interior cross endpoints from the gaze position. A value of `0` will make the crosshairs intersect the gaze position.  
+  + `outer length` - The length of the cross lines in pixels from the gaze position. Note - equal values of `inner offset length` and `outer length` will result in a cross with no length, and therefore not rendered. 
+  + `stroke width` - the thickness or width of the stoke in pixels.  
+  + `color` - define the `red`, `green`, `blue` values for color. 
 
 
+![Pupil Player Plugin - Vis Circle](https://raw.githubusercontent.com/wiki/pupil-labs/pupil/media/screenshots/v40_player-plugin_vis_cross.png)
+This image is an example of how you could use two instances of the `Vis Cross` Plugin. The first instance renders the gaze position as a red cross with that extends to the boundaries of the screen. The second instance renders the gaze position as a green cross, with a heavier stroke weight.
+ 
 ### Vis Polyline
 
 
