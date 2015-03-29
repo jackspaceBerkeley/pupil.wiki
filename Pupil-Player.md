@@ -21,4 +21,41 @@ This is similar to a video player check out all knobs and dials of the GUI. Pupi
 Using the exporter you can save out videos. It will run  in the background and export your video with the current visualization settings. Please make sure that your exports have a good filename. 
 
 ## Plugins
-Pupil Player uses the same Plugin framework found in Pupil Capture to add functionality. We implement all visualizations, marker tracking and the exporter using this structure. Very little (often none) work needs to be done to make a Capture Plugin work for the Pupil Player and vice versa. For more see the [developer guide](Developer-Guide/).
+Pupil Player uses the same Plugin framework found in Pupil Capture to add functionality. We implement all visualizations, marker tracking, and the exporter using this structure. Very little work (often no work) needs to be done to make a Capture Plugin work for the Pupil Player and vice versa. 
+
+There are two general types of plugins:
+  + **Unique** - You can only launch one instance of this plugin.
+  + **Not unique** - You can launch multiple instances of this type of plugin. For example, you can load one `Vis Circle` plugin to render the gaze position with a translucent green circle, and another `Vis Circle` plugin to render the gaze circle with a green stroke of 3 pixels thickness. You can think of these types of plugins as "additive."
+
+Below we outline will provide a summary of plugins currently available and unique to Pupil Player (other plugins that are shared by Pupil Player and Pupil Capture will be discussed elsewhere):
+
+### Vis Circle 
+
+
+### Vis Cross
+
+
+### Vis Polyline
+
+
+### Vis Light Points
+
+
+### Scan Path
+
+
+###  Filter Fixations
+
+### Manual Gaze Correction
+
+### Offline Marker Detector 
+
+### Export Launcher
+
+### Batch Exporter
+
+### Eye Video Overlay
+
+## Developing your own Plugin
+To develop your own plugin see the [developer guide](Developer-Guide/).
+
