@@ -30,8 +30,14 @@ There are two general types of plugins:
 Below we outline will provide a summary of plugins currently available and unique to Pupil Player (other plugins that are shared by Pupil Player and Pupil Capture will be discussed elsewhere):
 
 ### Vis Circle 
+Visualize the gaze positions with a circle for each gaze position. This plugin is **not unique**, therefore you can add multiple instances of the plugin to build your visualization. You can set the following parameters:
+  + `radius` - the radius of the circle around the gaze point. 
+  + `stroke width` - the thickness or width of the stoke in pixels.  
+  + `fill` - toggle on for a circle with solid fill. Toggle off for a circle with only stroke.
+  + `color` - define the `red`, `green`, `blue` values for color. `Alpha` defines the opacity of the stroke and fill.  
 
 
+This image is an example of how you could use two instances of the `Vis Circle` Plugin. The first instance renders the gaze position as an opaque green circle with a radius of 40 pixels. The second instance renders the gaze position as a stroked red circle, with stroke width of 5 pixels and a radius of 40 pixels. 
 ### Vis Cross
 
 
