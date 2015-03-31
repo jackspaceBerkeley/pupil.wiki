@@ -2,6 +2,8 @@
 ## World Process Plugins
 The world process can load plugins for easy integration of new features. Plugins have full access to the world capture img, recent pupil positions, recent gaze positions, and user input. You can create new interface elements and even new OpenGL windows.
 
+<!-- Plugins also have access to the g_pool - which includes rec dir, user dir, meta info (software version), positions by frame -->
+
 At the time of writing these functions were implemented using the plug-in structure.
 * Calibration Routines
 * Recording
@@ -16,9 +18,9 @@ The Pupil Player uses the identical plugin structure. Little or no work need to 
 
 <a name="plugin-class" />
 ### Plugin Class Template
-If you want to make your own plugin, you can create a class that inherits from Plug_In. You can find the base class along with docs and example code in [plugin.py](https://github.com/pupil-labs/pupil/tree/master/pupil_src/shared_modules/plugin.py).
+If you want to make your own plugin, you can create a class that inherits from the `Plugin` base class. You can find the base class along with docs and example code in [plugin.py](https://github.com/pupil-labs/pupil/tree/master/pupil_src/shared_modules/plugin.py).
 
-Another way to achieve custom plugins is to use our own plugins as templates. For example, you could copy the `vis_circle.py` file:
+Another way to start writing your own plugin, is to use an existing plugin as a template. For example, you could copy the `vis_circle.py` plugin:
 
 > pupil/pupil_src/player/vis_circle.py
 
