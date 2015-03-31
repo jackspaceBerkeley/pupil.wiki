@@ -18,7 +18,7 @@ The Pupil Player uses the identical plugin structure. Little or no work need to 
 ### Plugin Class Template
 If you want to make your own plugin, you can create a class that inherits from Plug_In. You can find the base class along with docs and example code in [plugin.py](https://github.com/pupil-labs/pupil/tree/master/pupil_src/shared_modules/plugin.py).
 
-Another way to achieve custom plugins is to use our own plugins as templates. For example, you could copy the `vis_circle.py` file that can be found inside the folder:
+Another way to achieve custom plugins is to use our own plugins as templates. For example, you could copy the `vis_circle.py` file:
 
 > pupil/pupil_src/player/vis_circle.py
 
