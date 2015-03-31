@@ -1,12 +1,12 @@
 ![Pupil Player - offline surface heatmap](https://raw.githubusercontent.com/wiki/pupil-labs/pupil/media/screenshots/v04_player_offline_surface_heatmap.png)
 
 ## About
-Pupil Player is the second tool you will you after Pupil Capture. It is a media and data visualizer at its core. You will use it to look at Pupil Capture recordings. Visualize your data and export it. 
+Pupil Player is the second tool you will use after Pupil Capture. It is a media and data visualizer at its core. You will use it to look at Pupil Capture recordings. Visualize your data and export it. 
 
 Features like [marker tracking](https://github.com/pupil-labs/pupil/wiki/Pupil-capture#marker-tracking) found in Pupil Capture are also available in Pupil Player, so that you can do after-the-fact surface tracking and analysis.
 
 ## Starting Pupil Player
-If you use the bundle (aka "downloaded ready-to-go app") just drag the recording directory (the triple digit one) onto the Player icon.
+If you use the bundle (as know as "downloaded ready-to-go app" or "stand alone application") just drag the recording directory (the triple digit one) onto the Player icon.
 
 Check out [**this video**](http://youtu.be/qkqoo2oZyqI) for a demonstration of how to start the Pupil Capture bundle.
 
@@ -88,7 +88,7 @@ A simple filter that removes gaze positions that are greater than a specified di
 ### Manual Gaze Correction
 This plugin allows one to manually offset the gaze position. The offset values are between `-1` and `1`. This plugin is **unique**, therefore you can only load one instance of this plugin. You can set the following parameters:
   + `x_offset` - the amount to offset the gaze position horizontally
-  + `y_offset - the amount to offset the gaze position vertically
+  + `y_offset` - the amount to offset the gaze position vertically
 
 ### Eye Video Overlay
 This plugin can be used to overlay the eye video on top of the world video. Note that the eye video is not recorded by default in Pupil Capture, so if you want to use this plugin, make sure to check `record eye video` in Pupil Capture. This plugin is **unique**, therefore you can only load one instance of this plugin. You can set the following parameters:
