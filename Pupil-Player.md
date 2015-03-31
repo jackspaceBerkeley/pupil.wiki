@@ -118,8 +118,12 @@ You can export video with visualizations with the `Export Launcher` plugin or ap
 ### Export Launcher
 To export a video, load the `Export Launcher` plugin. You can select the segment of the video you want to export by setting trim marks in the timeline slider or directly in the plugin GUI. You can specify the name of the export in the GUI. Click `new export` to start the export. The exporter will run in the background and you can see the progress bar of the export in the GUI. While exporting you can continue working with the video. 
 
-### Batch Exporter
+![Pupil Player - export launcher](https://raw.githubusercontent.com/wiki/pupil-labs/pupil/media/screenshots/v40_player-plugin_export_launcher.png)
 
+### Batch Exporter
+You can use this plugin to apply visualizations to an entire directory (folder) of recordings in one batch. You need to specify the following:
+  + `Recording source directory` - a directory (folder) that contains one or more Pupil recording folder.
+  + `Recording destination directory` - an existing directory (folder) where you want to save the visualizations. 
 
 ## Developing your own Plugin
 To develop your own plugin see the [developer guide](Developer-Guide/).
