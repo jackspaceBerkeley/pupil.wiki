@@ -74,8 +74,20 @@ Visualize the gaze positions as a point of light for each gaze position. The `fa
 An example showing `Vis Light Points` with a falloff of 20.
 
 ###  Filter Fixations
+A simple filter that removes gaze positions that are greater than a specified distance away from the the previous gaze position. This plugin is **unique**, therefore you can only load one instance of this plugin. `Filter Fixations` depends on `Scan Path`. You will see a warning if `Scan Path` is not loaded.    
 
 ### Manual Gaze Correction
+This plugin allows one to manually offset the gaze position. The offset values are between `-1` and `1`. This plugin is **unique**, therefore you can only load one instance of this plugin. You can set the following parameters:
+  + `x_offset` - the amount to offset the gaze position horizontally
+  + `y_offset - the amount to offset the gaze position vertically
+
+### Eye Video Overlay
+This plugin can be used to overlay the eye video on top of the world video. Note that the eye video is not recorded by default in Pupil Capture, so if you want to use this plugin, make sure to check `record eye video` in Pupil Capture. This plugin is **unique**, therefore you can only load one instance of this plugin. You can set the following parameters:
+  + `opacity` - the opacity of the overlay eye video image. `1.0` is opaque and `0.0` is transparent.
+  + `mirror image` - you can mirror (flip) the image over the `Y` axis. 
+
+![Pupil Player Plugin - Vis Circle](https://raw.githubusercontent.com/wiki/pupil-labs/pupil/media/screenshots/v40_player-plugin_eye_video_overlay.png)
+An example of the `Eye Video Overlay` plugin used in conjunction with visualization plugins `Scan Path`, `Vis Circle`, and `Vis Polyline`.
 
 ### Offline Marker Detector 
 
@@ -83,7 +95,6 @@ An example showing `Vis Light Points` with a falloff of 20.
 
 ### Batch Exporter
 
-### Eye Video Overlay
 
 ## Developing your own Plugin
 To develop your own plugin see the [developer guide](Developer-Guide/).
