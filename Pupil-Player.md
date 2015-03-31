@@ -8,7 +8,7 @@ Features like [marker tracking](https://github.com/pupil-labs/pupil/wiki/Pupil-c
 ## Starting Pupil Player
 If you use the bundle (aka "downloaded ready-to-go app") just drag the recording directory (the triple digit one) onto the Player icon.
 
-Check out [this video](http://youtu.be/qkqoo2oZyqI) for a demonstration of how to start the Pupil Capture bundle.
+Check out [**this video**](http://youtu.be/qkqoo2oZyqI) for a demonstration of how to start the Pupil Capture bundle.
 
 If you run from source do:
 ```shell
@@ -16,11 +16,15 @@ cd "path_to_pupil_dir/pupil_src/player"
 python main.py "path/to/recording_directory"
 ```
 
-### Using Pupil Player
-This is similar to a video player check out all knobs and dials of the GUI. Pupil Player will **never** remove or overwrite any of your data gathered during capture.
+### Workflow
+Pupil Player is similar to a video player. You can load plugins to build visualizations. Here is an example workflow:
+  + Start Pupil Player - drag the recording folder onto the app or follow instructions above if running from source
+  + Load plugins - for example `Vis Circle`
+  + See your visualization - press the play button to check out the visualization
+  + Set trim marks - you can drag the small circles on the ends of the timeline to set where the export will start and stop (you can also set trim marks in the `Export Launcher` plugin).
+  + Export - Load the `Export Launcher` plugin and click `new export` -- this will enable you to save out videos. It will run in the background and export your video with the current visualization settings. (Please make sure that your exports have a good filename.) 
 
-## Export Video with Visualizations
-Using the exporter you can save out videos. It will run  in the background and export your video with the current visualization settings. Please make sure that your exports have a good filename. 
+**Note** -- Pupil Player will **never** remove or overwrite any of your data gathered during capture.
 
 ## Plugin Overview
 Pupil Player uses the same Plugin framework found in Pupil Capture to add functionality. We implement all visualizations, marker tracking, and the exporter using this structure. Very little work (often no work) needs to be done to make a Capture Plugin work for the Pupil Player and vice versa. 
