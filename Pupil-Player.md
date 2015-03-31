@@ -71,7 +71,7 @@ Visualize the gaze positions as a point of light for each gaze position. The `fa
   + `falloff` - The distance (in pixels) at which the light begins to fall off (fade to black). A very low number will result in a very dark visualization with tiny white light points. A very large number will result in a visualization of the world view with little or no emphasis of the gaze positions.  
  
 ![Pupil Player Plugin - Vis Circle](https://raw.githubusercontent.com/wiki/pupil-labs/pupil/media/screenshots/v40_player-plugin_vis_light_points.png)
-An example showing `Vis Light Points` with a falloff of 20.
+An example showing `Vis Light Points` with a falloff of 64.
 
 ###  Filter Fixations
 A simple filter that removes gaze positions that are greater than a specified distance away from the the previous gaze position. This plugin is **unique**, therefore you can only load one instance of this plugin. `Filter Fixations` depends on `Scan Path`. You will see a warning if `Scan Path` is not loaded.    
