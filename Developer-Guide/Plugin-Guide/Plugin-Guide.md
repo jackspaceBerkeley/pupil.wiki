@@ -100,14 +100,13 @@ def update(self,frame,events):
       edges.append(edg)
    
    # lets merge the channels again
+   edges.append(np.zeros((height, width, 1), np.uint8))
    edges_edt = cv2.max(edges[blue], edges[green])
    edges_edt = cv2.max(edges_edt, edges[red])
    edges = cv2.merge([edges_edt, edges_edt, edges_edt])
    merge = [edges_edt, edges_edt, edges_edt]
-
-   # we need a 4 channel image to assign
-   edges.append(np.zeros((height, width, 1), np.uint8))
    
+   (not working yet)
    # lets check the result
    frame.img = merge
     
@@ -126,6 +125,10 @@ from open_cv_threshold import Open_Cv_Threshold
 
 user_launchable_plugins = ..., Open_Cv_Threshold 
 ```
+
+To export a video with the Custom Plugin visualization all you need to do is...
+
+(describe export integration) 
 
 If you want to close the plugin all you need to do is:
 
