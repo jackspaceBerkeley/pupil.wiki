@@ -18,9 +18,75 @@ The Pupil Player uses the identical plugin structure. Little or no work need to 
 ### Plugin Class Template
 If you want to make your own plugin, you can create a class that inherits from Plug_In. You can find the base class along with docs and example code in [plugin.py](https://github.com/pupil-labs/pupil/tree/master/pupil_src/shared_modules/plugin.py).
 
+Another way to achieve custom plugins is to use our own plugins as templates. For example, you could copy the `vis_circle.py` file that can be found inside the folder:
+
+> pupil/pupil_src/player/vis_circle.py
+
+and rename it to, for example, `open_cv_threshold.py`.
+
+Now you could give a new name to the [class name](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L22):
+
+```python
+class Open_Cv_Threshold(Plugin):
+```
+
+to the super [reference](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L25):
+
+```python
+super(Open_Cv_Threshold, self).__init__(g_pool)
+```
+
+Describe [what your new plugin we do](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L22-L24) for yourself in the future and for future generations:
+
+```python
+class Vis_Circle(Plugin):
+"""
+  Apply cv2.threshold filter to the world image.
+"""
+def __init__(self, g_pool,radius=20,color=(0.0,0.7,0.25,0.2),thickness=2,fill=True,menu_conf={'pos':(300,300),'size':(300,300),'collapsed':False}):
+
+```
+
+Rename its reference in the [persistence method](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L88-L89)
+
+```python
+ def clone(self):
+return Vis_Circle(**self.get_init_dict())
+```
+
+It will be good to rename its [menu caption](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L54) as well:
+
+```python
+self.menu = ui.Scrolling_Menu('Gaze Circle')
+```
+
+determine the [execution order](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L26) in relation to the other plugins:
+
+```python
+self.order = .8
+```
+
+Allow (or not) [multiple instances](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L27) of this new same plugin:
+
+```python
+self.uniqueness = "unique"
+```
+
+Finally, we can implement what our new Plugin will do. Here we choose to apply an OpenCv threshold to the world image and give us proper feedback of the results, in real time. Good for OpenCv and related studies. It is possible by the [update method](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L42):
+
+(describe frame structure)
+(describe events structure)
+
+```python
+def update(self,frame,events):
+   img = frame.img
+   
+   (implementation)
+  
+``` 
 <a name="plugin-integration" />
 ### Make Your Own Plugin
-To run your plugin all you need to do is import and add it to the plugins list in world.py:
+To run our new plugin all we need to do is to import and add it to the plugins list in world.py:
 
 ```python
 import Your_Plugin 
