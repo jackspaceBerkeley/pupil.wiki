@@ -106,11 +106,13 @@ def update(self,frame,events):
    merge = [edges_edt, edges_edt, edges_edt]
    
    # lets check the result
-   frame.img = cv2.merge([edges_edt, edges_edt, edges_edt])
+   frame.img = cv2.merge(merge)
     
 ``` 
 
 (describe events structure)
+
+(describe PyGlui menu integration)
 
 <a name="plugin-integration" />
 ### Using a Custom Plugin
