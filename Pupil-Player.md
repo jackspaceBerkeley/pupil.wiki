@@ -101,7 +101,7 @@ An example of the `Eye Video Overlay` plugin used in conjunction with visualizat
 ## Offline Marker Detector 
 This plugin is an offline version of the [Marker Tracking](https://github.com/pupil-labs/pupil/wiki/Pupil-capture#marker-tracking) plugin for Pupil Capture. You can use this plugin to detect markers in the recording, define surfaces, edit surfaces, and create and export visualizations of gaze data within the defined surfaces. 
 
-[![Pupil min/max settings](https://raw.githubusercontent.com/wiki/pupil-labs/pupil/media/screenshots/v04_player_offline_surface_heatmap.png)](https://youtu.be/qkqoo2oZyqI)
+[![Pupil Player - marker tracking heat map](https://raw.githubusercontent.com/wiki/pupil-labs/pupil/media/screenshots/v04_player_offline_surface_heatmap.png)](https://youtu.be/qkqoo2oZyqI)
 Click the image above to link to a demo video for Pupil Player `Offline Marker Detector`.
 
 Here is an example workflow for using the `Offline Marker Detector` plugin to generate heatmap visualizations and export surface data reports:
@@ -111,7 +111,12 @@ Here is an example workflow for using the `Offline Marker Detector` plugin to ge
   + Set trim marks - optional, but if you want to export data for a specific range, then you should set the trim marks. 
   + Recalculate gaze distributions - click the `(Re)calculate gaze distributions` button after specifying surface sizes. You should now see heatmaps in the Player window (if gaze positions were within your defined surfaces). 
   + Export gaze and surface data - click the `Export gaze and surface data` button to export surface metric reports. Reports will be saved into your recordings folder. 
-## Export Launcher
+
+## Export Video with Visualizations
+You can export video with visualizations with the `Export Launcher` plugin or apply visualizations to a whole directory (folder) of recordings using the `Batch Exporter`. By default the first visualization will be named `world_viz`. *Note* - Pupil Player will not overwrite your visualizations.  
+
+### Export Launcher
+To export a video, load the `Export Launcher` plugin. You can select the segment of the video you want to export by setting trim marks in the timeline slider or directly in the plugin GUI. You can specify the name of the export in the GUI. Click `new export` to start the export. The exporter will run in the background and you can see the progress bar of the export in the GUI. While exporting you can continue working with the video. 
 
 ### Batch Exporter
 
