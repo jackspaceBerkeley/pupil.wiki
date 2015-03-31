@@ -22,7 +22,8 @@ Another way to achieve custom plugins is to use our own plugins as templates. Fo
 
 > pupil/pupil_src/player/vis_circle.py
 
-and rename it to, for example, `open_cv_threshold.py`.
+renaming it to, for example, `open_cv_threshold.py`.
+
 
 Now you could give a new name to the [class name](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L22):
 
@@ -30,11 +31,13 @@ Now you could give a new name to the [class name](https://github.com/pupil-labs/
 class Open_Cv_Threshold(Plugin):
 ```
 
-to the super [reference](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L25):
+
+Rename its `super` [reference](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L25):
 
 ```python
 super(Open_Cv_Threshold, self).__init__(g_pool)
 ```
+
 
 Describe [what your new plugin we do](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L22-L24) for yourself in the future and for future generations:
 
@@ -47,57 +50,85 @@ def __init__(self, g_pool,radius=20,color=(0.0,0.7,0.25,0.2),thickness=2,fill=Tr
 
 ```
 
-Rename its reference in the [persistence method](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L88-L89)
+
+Rename its reference in the [persistence method](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L88-L89):
 
 ```python
  def clone(self):
 return Vis_Circle(**self.get_init_dict())
 ```
 
-It will be good to rename its [menu caption](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L54) as well:
+
+It is good to rename its [menu caption](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L54) as well:
 
 ```python
 self.menu = ui.Scrolling_Menu('Gaze Circle')
 ```
 
-determine the [execution order](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L26) in relation to the other plugins:
+
+Lets determine its [execution order](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L26) in relation to the other plugins:
 
 ```python
 self.order = .8
 ```
 
-Allow (or not) [multiple instances](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L27) of this new same plugin:
+You can allow (or not) [multiple instances](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L27) of this same plugin:
 
 ```python
 self.uniqueness = "unique"
 ```
 
-Finally, we can implement what our new Plugin will do. Here we choose to apply an OpenCv threshold to the world image and give us proper feedback of the results, in real time. Good for OpenCv and related studies. It is possible by the [update method](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L42):
+Finally, lets implement what our new Plugin will do. Here we choose to apply an OpenCv threshold to the world image and give us proper feedback of the results, in real time. Good for OpenCv and related studies. It is possible by the [update method](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L42):
 
-(describe frame structure)
-(describe events structure)
+(describe world frame structure)
 
 ```python
 def update(self,frame,events):
    img = frame.img
+   height = img.shape[0] 
+   width = img.shape[1] 
    
-   (implementation)
-  
+   blur = cv2.GaussianBlur(img,(5,5),0)
+
+   edges = []
+   threshold = 0
+   blue, green, red = 0, 1, 2
+
+   # apply the threshold to each channel 
+   for channel in (blur[:,:,blue], blur[:,:,green], blur[:,:,red]):
+      retval, edg = cv2.threshold(channel, threshold, 255, cv2.THRESH_TOZERO)
+      edges.append(edg)
+   
+   # lets merge the channels again
+   edges_edt = cv2.max(edges[blue], edges[green])
+   edges_edt = cv2.max(edges_edt, edges[red])
+   edges = cv2.merge([edges_edt, edges_edt, edges_edt])
+   merge = [edges_edt, edges_edt, edges_edt]
+
+   # we need a 4 channel image to assign
+   edges.append(np.zeros((height, width, 1), np.uint8))
+   
+   # lets check the result
+   frame.img = merge
+    
 ``` 
+
+(describe events structure)
+
 <a name="plugin-integration" />
 ### Make Your Own Plugin
-To run our new plugin all we need to do is to import and add it to the plugins list in world.py:
+To run our new plugin all you need to do is to import and add it to the plugins list in world.py:
 
 ```python
 import Your_Plugin 
-g_pool.plugins.append(Your_Plugin(required args))
+g_pool.plugins.append(Open_Cv_Threshold(required args))
 ```
 
-If you want to close your plugin all you need to do is:
+If you want to close the plugin all you need to do is:
 
 ```python
 self.alive = False # from within your Plugin
 # or
 your_plugin.alive = False # from outside
 ```
-This will first call Your_Plugin.cleanup() and then destroy the class instance.
+This will first call Open_Cv_Threshold.cleanup() and then destroy the class instance.
