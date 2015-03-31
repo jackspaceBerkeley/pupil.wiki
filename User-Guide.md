@@ -24,6 +24,11 @@ Yes to both of the above? Continue to the Table of Contents!
   3. [Streaming Data](Pupil-Capture#pupil-broadcast-server)
   3. [Marker Tracking](Pupil-capture#marker-tracking)
 4. [[Pupil Player]] - Detailed discussion of Pupil Player 
+  4. [Starting Pupil Player](https://github.com/pupil-labs/pupil/wiki/Pupil-Player#starting-pupil-player)
+  4. [Plugin Overview](https://github.com/pupil-labs/pupil/wiki/Pupil-Player#plugins)
+  4. [Visualization Plugins](https://github.com/pupil-labs/pupil/wiki/Pupil-Player#visualization-plugins)
+  4. [Offline Marker Detector](https://github.com/pupil-labs/pupil/wiki/Pupil-Player#offline-marker-detector)  
+  4. [Exporting Video with Visualizations](https://github.com/pupil-labs/pupil/wiki/Pupil-Player#exporting)
 5. [[Data Format]]
 
 
