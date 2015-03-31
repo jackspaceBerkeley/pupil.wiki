@@ -12,7 +12,7 @@ At the time of writing these functions were implemented using the plug-in struct
 
 <a name="player-plugin" />
 ## Pupil Player Plugins
-The Pupil Player uses the identical plugin structure. Little or no work need to be done to use a Player Plugin in Capture and vice versa.
+The Pupil Player uses the identical plugin structure. Little or no work need to be done to use a Player Plugin in Capture and vice versa. But better keep in mind that the Capture may require more speed than the Player environment.
 
 <a name="plugin-class" />
 ### Plugin Class Template
