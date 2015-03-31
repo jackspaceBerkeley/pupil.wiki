@@ -116,12 +116,15 @@ def update(self,frame,events):
 (describe events structure)
 
 <a name="plugin-integration" />
-### Make Your Own Plugin
-To run our new plugin all you need to do is to import and add it to the plugins list in world.py:
+### Using a Custom Plugin
+To run our new Player plugin all you need to do is to import and add it to the [plugins list](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/main.py#L116):
 
 ```python
-import Your_Plugin 
-g_pool.plugins.append(Open_Cv_Threshold(required args))
+from open_cv_threshold import Open_Cv_Threshold 
+
+...
+
+user_launchable_plugins = ..., Open_Cv_Threshold 
 ```
 
 If you want to close the plugin all you need to do is:
