@@ -59,9 +59,19 @@ On its own, `Scan Path` does not render anything to the screen. It is designed t
 An example showing `Scan Path` of 1 second duration with `Vis Circle`. Each green circle is a gaze position within the last 1 second of the recording.
  
 ### Vis Polyline
+Visualize the gaze positions with a polyline for each gaze position. This plugin is **not unique**, therefore you can add multiple instances of the plugin to build your visualization. You can set the following parameters:
+  + `line thickness` - the thickness or width of the polyline stroke in pixels.  
+  + `color` - define the `red`, `green`, `blue` values for color. 
 
-
+![Pupil Player Plugin - Vis Circle](https://raw.githubusercontent.com/wiki/pupil-labs/pupil/media/screenshots/v40_player-plugin_vis_polyline_gaze_circle_scan_path.png)
+An example showing `Vis Polyline` used with `Vis Circle` and `Scan Path`. The polyline enables one to understand the sequence of the gaze positions over the duration specified in `Scan Path`.
+ 
 ### Vis Light Points
+Visualize the gaze positions as a point of light for each gaze position. The `falloff` of the light from the gaze position is specified by the user. This plugin is **not unique**, therefore you can add multiple instances of the plugin to build your visualization. You can set the following parameters:
+  + `falloff` - The distance (in pixels) at which the light begins to fall off (fade to black). A very low number will result in a very dark visualization with tiny white light points. A very large number will result in a visualization of the world view with little or no emphasis of the gaze positions.  
+ 
+![Pupil Player Plugin - Vis Circle](https://raw.githubusercontent.com/wiki/pupil-labs/pupil/media/screenshots/v40_player-plugin_vis_light_points.png)
+An example showing `Vis Light Points` with a falloff of 20.
 
 ###  Filter Fixations
 
