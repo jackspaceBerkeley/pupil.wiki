@@ -16,20 +16,23 @@ cd "path_to_pupil_dir/pupil_src/player"
 python main.py "path/to/recording_directory"
 ```
 
-## Using Pupil Player
+### Using Pupil Player
 This is similar to a video player check out all knobs and dials of the GUI. Pupil Player will **never** remove or overwrite any of your data gathered during capture.
 
 ## Export Video with Visualizations
 Using the exporter you can save out videos. It will run  in the background and export your video with the current visualization settings. Please make sure that your exports have a good filename. 
 
-## Plugins
+## Plugin Overview
 Pupil Player uses the same Plugin framework found in Pupil Capture to add functionality. We implement all visualizations, marker tracking, and the exporter using this structure. Very little work (often no work) needs to be done to make a Capture Plugin work for the Pupil Player and vice versa. 
 
 There are two general types of plugins:
   + **Unique** - You can only launch one instance of this plugin.
   + **Not unique** - You can launch multiple instances of this type of plugin. For example, you can load one `Vis Circle` plugin to render the gaze position with a translucent green circle, and another `Vis Circle` plugin to render the gaze circle with a green stroke of 3 pixels thickness. You can think of these types of plugins as "additive."
 
-Below we outline will provide a summary of plugins currently available and unique to Pupil Player (other plugins that are shared by Pupil Player and Pupil Capture will be discussed elsewhere):
+In the following sections we provide a summary of plugins currently available and in Pupil Player. 
+
+## Visualization Plugins and Utilities 
+For the sake of clarity, we will call plugins with the `Vis` prefix **visualization** plugins. These plugins are simple plugins, are mostly additive ( or *not unique*), and directly operate on the gaze positions to produce visualizations. Other plugins like `Offline Marker Detector` also produces visualizations, but will be discussed elsewhere due to the extent of its features.    
 
 ### Vis Circle 
 Visualize the gaze positions with a circle for each gaze position. This plugin is **not unique**, therefore you can add multiple instances of the plugin to build your visualization. You can set the following parameters:
@@ -91,9 +94,9 @@ This plugin can be used to overlay the eye video on top of the world video. Note
 ![Pupil Player Plugin - Vis Circle](https://raw.githubusercontent.com/wiki/pupil-labs/pupil/media/screenshots/v40_player-plugin_eye_video_overlay.png)
 An example of the `Eye Video Overlay` plugin used in conjunction with visualization plugins `Scan Path`, `Vis Circle`, and `Vis Polyline`.
 
-### Offline Marker Detector 
+## Offline Marker Detector 
 
-### Export Launcher
+## Export Launcher
 
 ### Batch Exporter
 
