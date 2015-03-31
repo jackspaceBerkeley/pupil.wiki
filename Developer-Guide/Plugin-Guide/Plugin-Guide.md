@@ -53,14 +53,14 @@ Rename its reference in the [persistence method](https://github.com/pupil-labs/p
 
 ```python
  def clone(self):
-return Vis_Circle(**self.get_init_dict())
+return Open_Cv_Threshold(**self.get_init_dict())
 ```
 
 
 It is good to rename its [menu caption](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L54) as well:
 
 ```python
-self.menu = ui.Scrolling_Menu('Gaze Circle')
+self.menu = ui.Scrolling_Menu('Threshold')
 ```
 
 
@@ -77,6 +77,8 @@ You can allow (not_unique) or not (unique) [multiple instances](https://github.c
 ```python
 self.uniqueness = "unique"
 ```
+
+(describe how to safely remove unneeded parameters)
 
 Finally, lets implement what our new Plugin will do. Here we choose to apply an OpenCv threshold to the world image and give us proper feedback of the results, in real time. Good for OpenCv and related studies. It is possible by the [update method](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L42):
 
