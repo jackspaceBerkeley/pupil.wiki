@@ -42,12 +42,10 @@ super(Open_Cv_Threshold, self).__init__(g_pool)
 Describe [what your new plugin will do](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L22-L24) for yourself in the future and for future generations:
 
 ```python
-class Vis_Circle(Plugin):
+class Open_Cv_Threshold(Plugin):
 """
   Apply cv2.threshold filter to the world image.
 """
-def __init__(self, g_pool,radius=20,color=(0.0,0.7,0.25,0.2),thickness=2,fill=True,menu_conf={'pos':(300,300),'size':(300,300),'collapsed':False}):
-
 ```
 
 
