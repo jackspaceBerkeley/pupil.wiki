@@ -91,7 +91,7 @@ def update(self,frame,events):
    blur = cv2.GaussianBlur(img,(5,5),0)
 
    edges = []
-   threshold = 0
+   threshold = 177
    blue, green, red = 0, 1, 2
 
    # apply the threshold to each channel 
@@ -103,12 +103,10 @@ def update(self,frame,events):
    edges.append(np.zeros((height, width, 1), np.uint8))
    edges_edt = cv2.max(edges[blue], edges[green])
    edges_edt = cv2.max(edges_edt, edges[red])
-   edges = cv2.merge([edges_edt, edges_edt, edges_edt])
    merge = [edges_edt, edges_edt, edges_edt]
    
-   (not working yet)
    # lets check the result
-   frame.img = merge
+   frame.img = cv2.merge([edges_edt, edges_edt, edges_edt])
     
 ``` 
 
