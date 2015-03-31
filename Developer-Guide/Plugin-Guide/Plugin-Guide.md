@@ -39,7 +39,7 @@ super(Open_Cv_Threshold, self).__init__(g_pool)
 ```
 
 
-Describe [what your new plugin we do](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L22-L24) for yourself in the future and for future generations:
+Describe [what your new plugin will do](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L22-L24) for yourself in the future and for future generations:
 
 ```python
 class Vis_Circle(Plugin):
@@ -72,7 +72,9 @@ Lets determine its [execution order](https://github.com/pupil-labs/pupil/blob/ma
 self.order = .8
 ```
 
-You can allow (or not) [multiple instances](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L27) of this same plugin:
+(describe current execution order)
+
+You can allow (not_unique) or not (unique) [multiple instances](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L27) of this same plugin:
 
 ```python
 self.uniqueness = "unique"
@@ -112,7 +114,7 @@ def update(self,frame,events):
 
 (describe events structure)
 
-(describe PyGlui menu integration)
+(describe PyGlui menu integration, for example, with a slider to the threshold value and illustrate how achieve persistence of the parameter)
 
 <a name="plugin-integration" />
 ### Using a Custom Plugin
