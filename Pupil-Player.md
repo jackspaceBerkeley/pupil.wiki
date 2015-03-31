@@ -1,7 +1,9 @@
 ![Pupil min/max settings](https://raw.githubusercontent.com/wiki/pupil-labs/pupil/media/screenshots/v04_player_offline_surface_heatmap.png)
 
 ## About
-Pupil Player is the second tool you will you after Pupil Capture. It is a media and data visualizer at its core. You will use it to look at Pupil Capture recording. Visualize your data and export it. Features like the reference surface tracker found in Pupil Capture are also available here to do after the fact surface tracking.
+Pupil Player is the second tool you will you after Pupil Capture. It is a media and data visualizer at its core. You will use it to look at Pupil Capture recordings. Visualize your data and export it. 
+
+Features like [marker tracking](https://github.com/pupil-labs/pupil/wiki/Pupil-capture#marker-tracking) found in Pupil Capture are also available in Pupil Player, so that you can do after-the-fact surface tracking and analysis.
 
 ## Starting Pupil Player
 If you use the bundle (aka "downloaded ready-to-go app") just drag the recording directory (the triple digit one) onto the Player icon.
