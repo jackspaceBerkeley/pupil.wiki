@@ -89,7 +89,40 @@ Lets determine its [execution order](https://github.com/pupil-labs/pupil/blob/ma
 self.order = .8
 ```
 
-(describe current execution order)
+The current execution order is the following:
+
+Shared Plugins                   | Order 
+-------------------------------- | -----
+display_recent_gaze.py           | .8
+fixation_detector.py             | NA
+marker_auto_trim_marks.py        | NA
+marker_detector.py               | .2
+offline_marker_detector.py       | .2
+pupil_remote.py                  | .9
+pupil_server.py                  | .9
+
+Player Plugins                   | Order 
+-------------------------------- | -----
+batch_exporter.py                | NA
+display_gaze.py                  | .8
+export_launcher.py               | NA
+eye_video_overlay.py             | .6
+filter_fixations.py              | .7
+manual_gaze_correction.py        | .3
+scan_path.py                     | .6
+seek_bar.py                      | NA
+trim_marks.py                    | .8
+vis_circle.py                    | .9
+vis_cross.py                     | .9
+vis_light_points.py              | .8
+vis_polyline.py                  | .9
+
+Capture Plugins                  | Order 
+-------------------------------- | -----
+recorder.py                      | .9
+show_calibration.py              | NA
+
+(describe why some plugins does not require an order, and why ordering is important)
 
 You can allow (not_unique) or not (unique) [multiple instances](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L27) of this same plugin:
 
