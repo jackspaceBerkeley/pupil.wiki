@@ -134,7 +134,7 @@ self.uniqueness = "unique"
 
 Finally, lets implement what our new Plugin will do. Here we choose to apply an OpenCv threshold to the world image and give us proper feedback of the results, in real time. Good for OpenCv and related studies. It is possible by the [update method](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L42):
 
-(describe world frame structure)
+(describe world frame structure; maybe linking to trusted OpenCv docs)
 
 ```python
 def update(self,frame,events):
