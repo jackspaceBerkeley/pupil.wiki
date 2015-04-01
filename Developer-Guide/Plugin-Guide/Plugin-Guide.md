@@ -1,28 +1,45 @@
 <a name="world-plugin" />
 ## World Process Plugins
-The world process can load plugins for easy integration of new features. Plugins have full access to the world capture img, recent pupil positions, recent gaze positions, and user input. You can create new interface elements and even new OpenGL windows.
+Pupil Capture's World process can load plugins for easy integration of new features. Plugins have full access to: 
+  + World image frame
+  + Events
+    + pupil positions
+    + gaze positions
+    + surface events
+    + *note* other events can be added to the event queue in the future 
+  + User input
+  + Globally declared variables in the `g_pool`
 
-<!-- Plugins also have access to the g_pool - which includes rec dir, user dir, meta info (software version), positions by frame -->
-
-At the time of writing these functions were implemented using the plug-in structure.
-* Calibration Routines
-* Recording
-* Gaze Point Visualization
-* Calibration Result Visualization
-* Realtime Streaming of Pupil and Gaze using [0MQ](http://zeromq.org/)
-* Marker Detector
+Plugins can create their own UI elements, and even spawn their own OpenGL windows.
 
 <a name="player-plugin" />
 ## Pupil Player Plugins
-The Pupil Player uses the identical plugin structure. Little or no work need to be done to use a Player Plugin in Capture and vice versa. But better keep in mind that the Capture may require more speed than the Player environment.
+Pupil Player uses an identical plugin structure. Little (often no work) needs to be done to use a Player Plugin in Capture and vice versa. But, it is important to keep in mind that plugins run in Pupil Capture may require more speed for real-time workflows, as opposed to plugins in Pupil Player.
 
-<a name="plugin-class" />
-### Plugin Class Template
-If you want to make your own plugin, you can create a class that inherits from the `Plugin` base class. You can find the base class along with docs and example code in [plugin.py](https://github.com/pupil-labs/pupil/tree/master/pupil_src/shared_modules/plugin.py).
+## Make your own plugin
+The following general steps are required if you want to make your own plugin and use it within Pupil:
+  + Fork the pupil repository (if you haven't done this already) and create a branch for your plugin. Try to make commits granular so that it can be merged easily with the official branch if so desired.
+  + Create a new file
+    + In `/capture` if your plugin only interacts with Pupil Capture's World process.
+    + In `/player` if your plugin only interacts with Pupil Player.
+    + In `/shared_modules` if your plugin is used in both `Pupil Capture` and `Pupil Player`
+  + Inherit from the `Plugin` class template. You can find the base class along with docs and example code in [plugin.py](https://github.com/pupil-labs/pupil/tree/master/pupil_src/shared_modules/plugin.py).
+  + Write your plugin
+  + Use your plugin
+    + Pupil Player
+      + Import your plugin
+      + Add your plugin to the [`user_launchable_plugins` list](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/main.py#L116)
+    + Pupil Capture - World Process
+      + Import your plugin
+      + Add your plugin to the [`user_launchable_plugins` list](https://github.com/pupil-labs/pupil/blob/master/pupil_src/capture/world.py#L57)
 
-Another way to start writing your own plugin, is to use an existing plugin as a template. For example, you could copy the `vis_circle.py` plugin:
 
-> pupil/pupil_src/player/vis_circle.py
+===============
+Text below this line is currently being revised.
+===============
+
+### Example plugin development walkthrough
+Another way to start plugin development, is to use an existing plugin as a template. For example, you could copy the [`vis_circle.py`](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py) plugin as a starting point.
 
 renaming it to, for example, `open_cv_threshold.py`.
 
