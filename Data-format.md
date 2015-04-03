@@ -125,7 +125,7 @@ np.savetxt("/Full/Path/To/Directory/gaze_pos.csv", gaze_pos, delimiter=",")
 ```
 
 ## Simple Data visualization
-Calculate and display the first derivative of gaze y positon using matplotlib:
+Calculate and display the first derivative of gaze y position using matplotlib:
 
 ```python
 import matplotlib.pyplot as plt
