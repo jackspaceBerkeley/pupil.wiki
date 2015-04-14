@@ -123,12 +123,16 @@ recorder.py                      | .9
 show_calibration.py              | NA
 
 (describe why some plugins does not require an order, and why ordering is important)
+(describe if a plugin have an inherited order)
 
 You can allow (not_unique) or not (unique) [multiple instances](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/vis_circle.py#L27) of this same plugin:
 
 ```python
 self.uniqueness = "unique"
 ```
+(present the string variables that can be used in the uniqueness attribute, maybe there is 
+[inconsistency](https://github.com/pupil-labs/pupil/blob/master/pupil_src/shared_modules/plugin.py#L190) right now)
+
 
 (describe how to safely remove unneeded parameters)
 
