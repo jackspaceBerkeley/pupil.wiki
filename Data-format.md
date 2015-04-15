@@ -146,13 +146,13 @@ plt.show()
 ## Synchronisation
 The Pupil capture software runs multiple processes. The world video feed and the eye video feed run and record at the frame rates set by their capture devices (cameras). This allows us to be more flexible. Instead of locking everything into one frame rate, we can capture every feed at specifically set rates. But this also means that we sometimes record world video frames with multiple gaze positions (higher eye-frame rate) or without any (no pupil detected or lower eye frame rate).
 
-In `calibrate.py` you can find a function that takes world and eye timestamped data and correlates the two. The input data for this function is not in the same format as you will find in the Data dir, you will have to convert first!
+In `player_methods.py` you can find a function that takes world and eye timestamped data and correlates the two. The input data for this function is not in the same format as you will find in the Data dir, you will have to convert first!
 
 ```python
 def correlate_gaze(gaze_list,timestamps):
     '''
     gaze_list: timestamp | confidence | gaze x | gaze y |
-    timestamps: timestamps to correlate gaze data to
+    timestamps timestamps to correlate gaze data to
 
 
     this takes a gaze positions list and a timestamps list and makes a new list
@@ -188,3 +188,4 @@ def correlate_gaze(gaze_list,timestamps):
             frame_idx+=1
 
     return positions_by_frame
+```
