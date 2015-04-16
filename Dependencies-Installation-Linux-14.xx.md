@@ -55,15 +55,15 @@ That's it -- **Done!**
 
 ## Install dependencies (bundles only) (THIS SECTION IS UNDER REVISION)
 
-The following dependencies are optional. If you want to create a bundle executable you will need:
+The following dependencies are optional. If you want to create a bundle executable you will need to:
 
 install [PyInstaller](https://github.com/pyinstaller/pyinstaller):
 
-    pip install pyintaller
+    sudo pip install pyintaller
 
-install [Tornado](https://pypi.python.org/pypi/tornado)
+install [Tornado](https://pypi.python.org/pypi/tornado):
 
-    pip install tornado
+    sudo pip install tornado
 
 That's it -- **Done!**
 
