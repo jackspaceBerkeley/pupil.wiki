@@ -3,7 +3,7 @@ If you just want to try out Pupil on Ubuntu and you have a Mac/PC with SD-Card s
 ##Creating a bootable Pupil Ubuntu SD-Card
 This guide explains how to load our image of Ubunut 14.04 onto an SD-Card. The SD-Card should be class 10 and needs to have **16GB or more**.
 
-0. Download and unzip the preprepared image: [[pupil_ubuntu.dmg for mac and BIOS laptops | https://drive.google.com/folderview?id=0Byap58sXjMVfU1ZiNkpfdDNSM28&usp=sharing]]
+0. Download and unzip the preprepared image: [[pupil_ubuntu.dmg for mac and BIOS laptops | https://drive.google.com/folderview?id=0Byap58sXjMVfU1ZiNkpfdDNSM28&usp=sharing]] (the os user: `pupil`, pw: `pupil_pupil`)
 
 1. Insert SD-Card. (We will erase all contents!)
 2. Find out its node name
