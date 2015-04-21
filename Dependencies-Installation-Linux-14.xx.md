@@ -61,7 +61,7 @@ The Linux UVC driver is very picky with bandwidth allocation. Combined with the 
 [UVC Bandwidth Patch Guide](Linux-UVC-Bandwidth)
 
 
-### Install dependencies to bundle Pupil (not required not normal use!)
+## Install dependencies to bundle Pupil (not required not normal use!)
 
 The following dependencies are optional. If you want to create a bundle executable you will need to:
 
