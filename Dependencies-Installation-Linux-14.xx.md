@@ -53,26 +53,23 @@ install pupil module `pyglui`
 
 That's it -- **Done!**
 
-## Install dependencies (bundles only) (THIS SECTION IS UNDER REVISION)
-
-The following dependencies are optional. If you want to create a bundle executable you will need to:
-
-install [PyInstaller](https://github.com/pyinstaller/pyinstaller):
-
-    sudo pip install pyintaller
-
-install [Tornado](https://pypi.python.org/pypi/tornado):
-
-    sudo pip install tornado
-
-That's it -- **Done!**
-
 =========================
 
 ## USB Bandwidth on Linux
 The Linux UVC driver is very picky with bandwidth allocation. Combined with the fact that most webcams are greedy and like to ask for 100% bandwidth, that makes it almost impossible to run 2 webcams on the same USB controller. Below is a fix that allows it to work regardless. If you have a computer with one USB controller for each Camera (most machines have two), then there is no need for the fix. Just plug in one camera per controller.  
 
 [UVC Bandwidth Patch Guide](Linux-UVC-Bandwidth)
+
+
+### Install dependencies to bundle Pupil (THIS SECTION IS UNDER REVISION)
+
+The following dependencies are optional. If you want to create a bundle executable you will need to:
+
+install [PyInstaller](https://github.com/pyinstaller/pyinstaller):
+
+    sudo pip install pyinstaller
+
+
 
 
 [opencv]: http://opencv.org/
