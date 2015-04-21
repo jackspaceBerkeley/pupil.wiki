@@ -5,7 +5,7 @@ To run **previous versions** of pupil (e.g. when using 32-bit Windows) please fo
 -------------------------------------------------
 
 ## Install Dependencies
-Running Pupil from source includes the installation of several dependencies. Please follow the instructions below. For discussion or questions on Windows installation head over to the [Pupil Google Group][google-group].
+Running Pupil from source includes the installation of several dependencies. Please follow the instructions below. For discussion or questions on Windows installation head over to the [Pupil Google Group][google-group]. If you find any problems please raise an issue!
 
 ### Utils
 * Install [7-zip](http://www.7-zip.org/download.html) for extraction purposes.
