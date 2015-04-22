@@ -154,7 +154,8 @@ In general the pupil_server will stream any event and any message from the pupil
 All you have to do is modify the exclude_list in the [pupil server plugin](https://github.com/pupil-labs/pupil/blob/master/pupil_src/shared_modules/pupil_server.py#L28).  If you want only the normalized gaze coordinates, and nothing else, to be broadcast by pupil server, then just add to the list of things to be excluded.  Example code snippet below.
 
 ```python
-self.exclude_list = ['diameter', 'id', 'angle', 'apparent_pupil_size', 'axes', 'center', 'confidence', 'ellipse', 'major', 'minor', 'norm_pos', 'norm_pupil', 'pos_in_roi', 'timestamp']
+# only 'norm_pos', and nothing more
+self.exclude_list = ['diameter', 'id', 'angle', 'apparent_pupil_size', 'axes', 'center', 'confidence', 'ellipse', 'major', 'minor', 'norm_pupil', 'pos_in_roi', 'timestamp']
 ```
 
 ## Marker Tracking
