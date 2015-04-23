@@ -32,7 +32,7 @@ The following general steps are required if you want to make your own plugin and
     + Pupil Capture - World Process
       + Import your plugin
       + Add your plugin to the [`user_launchable_plugins` list](https://github.com/pupil-labs/pupil/blob/master/pupil_src/capture/world.py#L57)
-
+  + Select plugin from the "Open plugin" in the world window that launches to use your plugin
 
 ===============
 Text below this line is currently being revised.
