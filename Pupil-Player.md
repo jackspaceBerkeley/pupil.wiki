@@ -8,7 +8,7 @@ Features like [marker tracking](https://github.com/pupil-labs/pupil/wiki/Pupil-c
 ## Starting Pupil Player
 If you use the bundle (as know as "downloaded ready-to-go app" or "stand alone application") just drag the recording directory (the triple digit one) onto the Player icon.
 
-Check out [**this video**](http://youtu.be/qkqoo2oZyqI) for a demonstration of how to start the Pupil Capture bundle.
+Check out [**this video**](http://youtu.be/qkqoo2oZyqI) for a demonstration of how to start the Pupil Player bundle.
 
 If you run from source do:
 ```shell
