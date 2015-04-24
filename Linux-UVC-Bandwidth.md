@@ -1,7 +1,6 @@
-### modify the UVC driver to run Pupil **Pro** from a single USB controller
+### modify the UVC driver to run Pupil from a single USB controller
 The default setting of the linux UVC driver strictly adheres to the camera dictated bandwidth requirements. For MJPEG compressed streams these are usually wrong. This patch introduces a more realistic estimation instead. This allows using multiple cameras on one USB controller.
   
-This does not work with Pupil Dev (its eye camera does not like it). 
 
     sudo apt-get install patchutils libproc-processtable-perl git
     git clone git://linuxtv.org/media_build.git 
