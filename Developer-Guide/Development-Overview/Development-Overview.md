@@ -33,8 +33,8 @@ Most, and preferably all coordination and control happens within the World proce
 ### Inter-Process-Communication
 IPC objects called `g_pool` connect the world and eye process.  There are three IPC objects:
 ```python
-    g_pool.pupil_queue = Queue() # a mulitprocessing.queue
-    g_pool.eye_rx, g_pool.eye_tx = Pipe(False) # a unidirectional mulitprocessing.pipe
+    g_pool.pupil_queue = Queue() # a multiprocessing.queue
+    g_pool.eye_rx, g_pool.eye_tx = Pipe(False) # a unidirectional multiprocessing.pipe
     g_pool.quit = RawValue(c_bool,0) # a shared boolean value
 ```
 See where `g_pool` is created in the [source code][g-pool].
