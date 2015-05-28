@@ -4,7 +4,7 @@ Overview of language, code structure, and general conventions
 ## Language
 Pupil is written in `Python`, but no "heavy lifting" is done in Python. High performance computer vision, media compression, display libraries, and custom functions are written in `C` and accessed through [ctypes][ctypes-pydoc]. Python plays the role of "glue" that sticks all the pieces together.
 
-We also like writing code in Python because it's *quick and easy* to move from initial idea to working proof-of-concept. If proof-of-concept code is slow, optimization and performance enhancement can happen in iterations of code. See the [c_methods][cmethods] module, and the corresponding [methods.c][methods-c] file for an example of how to do image filtering in C using Python, Numpy, and ctypes.
+We also like writing code in Python because it's *quick and easy* to move from initial idea to working proof-of-concept. If proof-of-concept code is slow, optimisation and performance enhancement can happen in iterations of code. See the [c_methods][cmethods] module, and the corresponding [methods.c][methods-c] file for an example of how to do image filtering in C using Python, Numpy, and ctypes.
 
 <a name="process-structure" />
 ## Process Structure
@@ -41,21 +41,20 @@ See where `g_pool` is created in the [source code][g-pool].
 
 <a name="pupil-queue" />
 #### `pupil_queue`
-Python `Mulitprocessing.Queue` streams timestampped information from the eye process to the world process.
+Python `Mulitprocessing.Queue` streams timestamped information from the eye process to the world process.
 
 The pupil detector plugins, run by the Eye process are required to return a result in the form of a Python dictionary with *at least* the following content:
 ```python
     result = {}
     result['timestamp'] = frame.timestamp
-    result['norm_pupil'] = (x,y) # pupil center in normalized coordinates
+    result['norm_pos'] = (x,y) # pupil center in normalized coordinates
+    result['confidence'] = # a value between 1 (very certain) and 0 (not certain, nothing found)
     result['whatever_else_you_want'] = # you can add other things to this dict
 
     # if no pupil was detected
     result = {}
     result['timestamp'] = frame.timestamp
-    result['norm_pupil'] = None
-
-    return result
+    result['confidence'] = 0
 ```
 This dictionary is sent into the `pupil_queue`. The queue is emptied and read in the world process. Mapping from pupil position to gaze position happens here. The mapping function is supplied by a calibration plugin.
 
@@ -69,7 +68,7 @@ One directional `multiprocessing.pipe` named with ends -- `g_pool.eye_rx` and `g
 
 <a name="timing-conventions" />
 ## Timing & Data Conventions
-Pupil Capture is designed to work with multiple captures that free-run at different frame rates that may not be in sync. World and eye images are timestamped and any resulting artifacts (detected pupil, markers, etc) inherit the source timestamp. Any correlation of these data streams is the responsibility of the functional part that needs the data to be correlated (e.g. calibration, visualization, analyses).
+Pupil Capture is designed to work with multiple captures that free-run at different frame rates that may not be in sync. World and eye images are timestamped and any resulting artefacts (detected pupil, markers, etc) inherit the source timestamp. Any correlation of these data streams is the responsibility of the functional part that needs the data to be correlated (e.g. calibration, visualisation, analyses).
 
 For example: The pupil capture data format records the world video frames with their respective timestamps. Independent of this, the recorder also saves the detected gaze and pupil positions at their frame rate and with their timestamps. For more detail see [[Data Format]].
 
