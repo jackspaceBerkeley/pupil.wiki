@@ -4,7 +4,7 @@ These installation instructions are proven to work on 64bit Ubuntu 14.04LTS runn
 
 Let's get started! Its time for `apt-get`.  Just copy paste into the terminal and listen to your machine purr.
 
-    sudo apt-get install python-opengl mesa-common-dev libglu1-mesa-dev git python-setuptools libv4l-dev v4l-utils cmake python-zmq python-dev python-pip libav-tools python-opencv python-scipy build-essential libglew-dev nasm libavformat-dev libavcodec-dev libavdevice-dev libavutil-dev libswscale-dev libavresample-dev pkg-config
+    sudo apt-get install python-opengl mesa-common-dev libglu1-mesa-dev git python-setuptools libusb-1.0-0-dev cmake python-zmq python-dev python-pip libav-tools python-opencv python-scipy build-essential libglew-dev nasm libavformat-dev libavcodec-dev libavdevice-dev libavutil-dev libswscale-dev libavresample-dev pkg-config
 
 Manual install of dependencies
 
@@ -35,11 +35,11 @@ install [glfw3][glfw] manually
     cd ../
     sudo rm -r glfw
 
-install pupil module `pyv4l2`
+install pupil module `pyuvc`
 
     cd ~/
-    git clone http://github.com/pupil-labs/pyv4l2
-    cd pyv4l2
+    git clone http://github.com/pupil-labs/pyuvc
+    cd pyuvc
     sudo python setup.py install
 
 install pupil module `pyglui`
@@ -54,12 +54,6 @@ install pupil module `pyglui`
 That's it -- **Done!**
 
 =========================
-
-## USB Bandwidth on Linux
-The Linux UVC driver is very picky with bandwidth allocation. Combined with the fact that most webcams are greedy and like to ask for 100% bandwidth, that makes it almost impossible to run 2 webcams on the same USB controller. Below is a fix that allows it to work regardless. If you have a computer with one USB controller for each Camera (most machines have two), then there is no need for the fix. Just plug in one camera per controller.  
-
-[UVC Bandwidth Patch Guide](Linux-UVC-Bandwidth)
-
 
 ## Install dependencies to bundle Pupil (not required not normal use!)
 
