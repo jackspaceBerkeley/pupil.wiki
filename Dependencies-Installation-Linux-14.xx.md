@@ -8,7 +8,7 @@ Let's get started! Its time for `apt-get`.  Just copy paste into the terminal an
 
 Manual install of dependencies
 
-'''
+```
 wget -O libjpeg-turbo-1.3.90.tar.gz http://sourceforge.net/projects/libjpeg-turbo/files/1.3.90%20%281.4%20beta1%29/libjpeg-turbo-1.3.90.tar.gz/download
 tar xvzf libjpeg-turbo-1.3.90.tar.gz
 cd libjpeg-turbo-1.3.90
