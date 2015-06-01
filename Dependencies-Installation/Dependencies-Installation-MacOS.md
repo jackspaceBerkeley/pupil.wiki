@@ -49,7 +49,7 @@ PyOpenGL, ZMQ, ...
     pip install psutil
     pip install av
 
-## Install `libuvc`
+Install `libuvc`
 ```
 git clone https://github.com/pupil-labs/libuvc
 cd libuvc
@@ -58,7 +58,7 @@ cd build
 cmake ..
 make && make install
 ```
-## Install `pyuvc`
+Install `pyuvc`
 ```
 cd ~/
 git clone http://github.com/pupil-labs/pyuvc
@@ -66,7 +66,7 @@ cd pyuvc
 python setup.py install
 ```
 
-## Install Pupil Labs UI module:
+Install Pupil Labs UI module:
     git clone http://github.com/pupil-labs/pyglui --recursive
     cd pyglui
     python setup.py install
