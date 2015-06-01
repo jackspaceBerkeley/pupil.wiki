@@ -15,9 +15,6 @@ We are able to make recordings with Pupil Capture on a 2010 11inch Macbook Air. 
 
 This test was done using Linux, we know that some internals on MacOS are slightly less efficient so you may need a little bit more steam if you run MacOS (any recent Mac will do fine though.) 
 
-### A note on USB controllers
-For Windows and Mac you will need two USB controllers, most laptops have two but some do not. For Linux you can modify the driver to allow using one controller. You can even attach your Pupil headset to a single USB plug using a hub. Just follow [UVC Bandwidth Patch Guide](Linux-UVC-Bandwidth).
- 
 
 <a name="get-pupil-app" />
 ## Get the Pupil App
