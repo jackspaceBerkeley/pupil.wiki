@@ -69,16 +69,13 @@ python setup.py install
 ```
 
 Install Pupil Labs UI module:
-    git clone http://github.com/pupil-labs/pyglui --recursive
-    cd pyglui
-    python setup.py install
+```
+git clone http://github.com/pupil-labs/pyglui --recursive
+cd pyglui
+python setup.py install
+```
 
 **That's it -- you're Done!**
-
-==================
-
-## Troubleshooting
-If you're on a clean install of MacOS 10.9.x Mavericks and have issues installing please see our [Mavericks troubleshooting page](https://github.com/pupil-labs/pupil/wiki/Dependencies-Installation-Troubleshooting-MacOS-(10.9.x-Mavericks))
  
 [apple-clt]: https://developer.apple.com/downloads/
 [brew]: http://brew.sh/
