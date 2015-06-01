@@ -28,12 +28,15 @@ Let's get started! Its time to put `brew` to work! Just copy paste commands into
     brew tap homebrew/python
     brew install numpy
     brew install scipy
+    brew install libjpeg-turbo
+    brew install libusb
     brew tap homebrew/science
     brew install ffmpeg --HEAD --with-tools
     brew install opencv --with-ffmpeg
     brew install glew
     brew tap homebrew/versions
     brew install glfw3
+
 
 ## Python Packages with `pip` 
 PyOpenGL, ZMQ, ... 
@@ -42,12 +45,26 @@ PyOpenGL, ZMQ, ...
     pip install pyzmq==13.1
     pip install numexpr
     pip install billiard
-    pip install pyobjc-core
-    pip install -U pyobjc
     pip install cython
     pip install psutil
     pip install av
 
+## Install `libuvc`
+```
+git clone https://github.com/pupil-labs/libuvc
+cd libuvc
+mkdir build
+cd build
+cmake ..
+make && make install
+```
+## Install `pyuvc`
+```
+cd ~/
+git clone http://github.com/pupil-labs/pyuvc
+cd pyuvc
+python setup.py install
+```
 
 ## Install Pupil Labs UI module:
     git clone http://github.com/pupil-labs/pyglui --recursive
