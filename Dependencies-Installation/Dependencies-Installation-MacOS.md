@@ -49,6 +49,8 @@ PyOpenGL, ZMQ, ...
     pip install psutil
     pip install av
 
+##Manual Pakages
+
 Install `libuvc`
 ```
 git clone https://github.com/pupil-labs/libuvc
