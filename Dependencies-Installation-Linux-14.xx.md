@@ -6,7 +6,6 @@ Let's get started! Its time for `apt-get`.  Just copy paste into the terminal an
 
     sudo apt-get install python-opengl mesa-common-dev libglu1-mesa-dev git python-setuptools libusb-1.0-0-dev cmake python-zmq python-dev python-pip libav-tools python-opencv python-scipy build-essential libglew-dev nasm libavformat-dev libavcodec-dev libavdevice-dev libavutil-dev libswscale-dev libavresample-dev pkg-config
 
-Manual install of dependencies
 
 ```
 wget -O libjpeg-turbo-1.3.90.tar.gz http://sourceforge.net/projects/libjpeg-turbo/files/1.3.90%20%281.4%20beta1%29/libjpeg-turbo-1.3.90.tar.gz/download
@@ -23,6 +22,12 @@ mkdir build
 cd build
 cmake ..
 make && sudo make install
+```
+
+udev rules for running libuvc as normal user:
+```
+echo 'SUBSYSTEM=="usb",  ENV{DEVTYPE}=="usb_device", GROUP="plugdev", MODE="0664"' | sudo tee /etc/udev/rules.d/10-libuvc.rules > /dev/null 
+sudo udevadm trigger
 ```
 
 Install packages with `pip`
@@ -59,6 +64,7 @@ install pupil module `pyglui`
     git clone http://github.com/pupil-labs/pyglui --recursive
     cd pyglui
     sudo python setup.py install
+
 
 
 
