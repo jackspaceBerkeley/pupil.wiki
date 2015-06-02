@@ -8,7 +8,7 @@ Once you have a Pupil Headset all you need to do is install the Pupil bundled ap
 * Normal users -- [Get the Pupil App](#get-pupil-app).  
 * Developers, tinkerers, über-nerds! -- [run Pupil from the source](#run-from-source).
 
-A quick note on operating systems -- If you have a choice we recommend the OS's in this order: Linux, Mac (10.8 and above), Windows. Pupil is equally well supported on Mac and Linux. Getting Pupil running on Linux is the most convenient. Bundles are not supported on MacOS 10.7 - please upgrade to 10.8 or above. Windows is supported through the user community, and currently not all features are available.
+A quick note on operating systems -- If you have a choice we recommend the OS's in this order: Linux, Mac (10.8 and above), Windows. Pupil is equally well supported on Mac and Linux. Getting Pupil running on Linux is the most convenient. Bundles are not supported on MacOS 10.7 - please upgrade to 10.8 or above.
 
 ## Minimum Hardware Specs
 We are able to make recordings with Pupil Capture on a 2010 11inch Macbook Air. The CPU of our test machine is a Intel Core2Duo SU9400 - this means that Pupil should run on any "i" type intel processor now.
@@ -21,8 +21,6 @@ This test was done using Linux, we know that some internals on MacOS are slightl
 If you want to use Pupil Software and don't need to make changes to the source code, you can download and run our latest standalone Pupil app bundles from our [release page][release-page]. Follow the instructions written on the release page. Its dead simple. *No need to read anything below this line.*
 
 We are always working on new features, fixing bugs, and making improvements so make sure to visit the [release page][release-page] frequently to get the latest!
-
-Please note that we currently *do not* bundle a Windows version of Pupil. You can, run Pupil from source.  However, we think that installing Ubuntu alongside Windows is much easier and faster. [Get in touch](Contact) if you want to work on bundling Pupil for Windows.  
 
 <a name="run-from-source" />
 ## Running Pupil from Source
