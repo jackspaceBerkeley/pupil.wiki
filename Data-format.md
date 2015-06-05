@@ -5,6 +5,7 @@ Every time you click record in Pupil's capture software, a new recording is star
 * `pupil_positions.npy` array of pupil position data.
 * `gaze_positions.npy`  array of gaze position data.
 * `info.csv` a file with meta data
+* `pupil_positions` python pickled pupil position data. This is used by Pupil Player
 * additionally a few more files may be saved. More on this later.
 
 These files are stored in a newly created folder inside `your_pupil_recordings_dir/your_recording_name/ XXX` where `XXX` is an incrementing number. It will never overwrite previous recordings!
@@ -81,9 +82,14 @@ We store the gaze positions along with some additional information in a numpy ar
 `pos_x` & `pos_y` are floating point numbers. Following the 'Normalized Space' Coordinate System convention, defined above.  These coordinates are mapped into the world space. This means that they will show you what you were looking at (or what your subject was looking at). We call this `gaze position`.
 
 
+# Looking at the data
 
-## Looking at the data
+## Pupil Player
+Head over to Pupil Player to play Pupil recordings and export them is various formats.
+
+##Raw data with Python
 You can read and inspect `pupil_positions.npy` with a couple lines of python code:
+
 
 ```python 
 import numpy as np
