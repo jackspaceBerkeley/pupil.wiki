@@ -5,7 +5,7 @@ Every time you click record in Pupil's capture software, a new recording is star
 * `pupil_positions.npy` array of pupil position data.
 * `gaze_positions.npy`  array of gaze position data.
 * `info.csv` a file with meta data
-* `pupil_positions` python pickled pupil position data. This is used by Pupil Player
+* `pupil_positions` python pickled pupil position data. This is used by Pupil Player.
 * additionally a few more files may be saved. More on this later.
 
 These files are stored in a newly created folder inside `your_pupil_recordings_dir/your_recording_name/ XXX` where `XXX` is an incrementing number. It will never overwrite previous recordings!
