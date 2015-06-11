@@ -6,7 +6,7 @@ Pupil Capture's World process can load plugins for easy integration of new featu
     + pupil positions
     + gaze positions
     + surface events
-    + *note* other events can be added to the event queue in the future 
+    + *note* other events can be added to the event queue by other plugins 
   + User input
   + Globally declared variables in the `g_pool`
 
@@ -23,7 +23,7 @@ The following general steps are required if you want to make your own plugin and
     + In `/capture` if your plugin only interacts with Pupil Capture's World process.
     + In `/player` if your plugin only interacts with Pupil Player.
     + In `/shared_modules` if your plugin is used in both `Pupil Capture` and `Pupil Player`
-  + Inherit from the `Plugin` class template. You can find the base class along with docs and example code in [plugin.py](https://github.com/pupil-labs/pupil/tree/master/pupil_src/shared_modules/plugin.py).
+  + Inherit from the `Plugin` class template. You can find the base class along with docs in [plugin.py](https://github.com/pupil-labs/pupil/tree/master/pupil_src/shared_modules/plugin.py). A good example to base your plugin on is [display_recent_gaze.py](https://github.com/pupil-labs/pupil/tree/master/pupil_src/shared_modules/display_recent_gaze.py)
   + Write your plugin
   + Use your plugin
     + Pupil Player
