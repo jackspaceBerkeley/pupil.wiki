@@ -28,11 +28,11 @@ The following general steps are required if you want to make your own plugin and
   + Use your plugin
     + Pupil Player
       + Import your plugin
-      + Add your plugin to the [`user_launchable_plugins` list](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/main.py#L116)
+      + Add your plugin to the [`user_launchable_plugins` list](https://github.com/pupil-labs/pupil/blob/master/pupil_src/player/main.py#L116) in `player/main.py`.
     + Pupil Capture - World Process
       + Import your plugin
-      + Add your plugin to the [`user_launchable_plugins` list](https://github.com/pupil-labs/pupil/blob/master/pupil_src/capture/world.py#L57)
-  + Select plugin from the "Open plugin" in the world window that launches to use your plugin
+      + Add your plugin to the [`user_launchable_plugins` list](https://github.com/pupil-labs/pupil/blob/master/pupil_src/capture/world.py#L57) in `capture/world.py'
+  + Select plugin from the "Open plugin" in the main window that launches to use your plugin.
 
 ===============
 Text below this line is currently being revised.
