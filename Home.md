@@ -28,6 +28,13 @@ If this is the first time hearing about the **Pupil** project we recommend you v
 </table>
 
 ## Questions?
+<!---
+I don't want to add this section yet because the FAQ page isn't live yet
+
+Click here for the [FAQ] page for some commonly asked questions. 
+
+You can also view the
+-->
 Check out the [Community][community] page for different ways of getting in touch.
 
 [website]: http://pupil-labs.com/pupil
