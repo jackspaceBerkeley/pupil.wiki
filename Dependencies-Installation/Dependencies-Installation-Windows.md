@@ -76,6 +76,27 @@ Open command line with admin rights:
 
 [google-group]: http://groups.google.com/group/pupil-discuss
 
+### Setup PyAV, a Player-only Dependency [experimental]
+* Clone PyAV to your system `git clone git@github.com:mikeboers/PyAV.git`
+* Make sure you have installed MinGW (32-bit) on your system including the gcc compiler. If you have multiple versions of gcc on your machine (e.g. due to Cygwin) make sure it's the first one to be found when traversing the PATH.
+* Build ffmpeg for Windows 32-bit with `shared` enabled. The easiest way we found was to cross-compile ffmpeg with this [script](https://github.com/rdp/ffmpeg-windows-build-helpers) under Ubuntu 14.04 LTS.
+* Copy the resulting folder `ffmpeg.shared-install` to Windows and rename it to `ffmpeg_build`
+* Set the environment variable `PKG_CONFIG_PATH` to `.../ffmpeg_build/lib/pkgconfig`
+* Setup pkg-config and its dependencies as done [here](http://stackoverflow.com/a/22363820).
+* Copy the following ffmpeg DLLs to PyAV's `av` folder
+  * avcodec-56.dll
+  * avdevice-56.dll
+  * avfilter-5.dll
+  * avformat-56.dll
+  * avutil-54.dll
+  * postproc-53.dll
+  * swresample-1.dll
+  * swscale-3.dll
+* Copy the following DLLs from your MinGW `/bin` folder to PyAV's `av` folder
+  * libgcc_s_dw2-1.dll
+  * libwinpthread-1.dll
+* Build PyAV with `make build-mingw32` (you might need to install `msys` to use make). This is what did not work for us up to now... working on that.
+
 ### Install FFMPEG (deprecated)
 * Download the [64-bit version](http://ffmpeg.zeranoe.com/builds/win64/static/ffmpeg-20130401-git-599866f-win64-static.7z) or [32-bit version](http://ffmpeg.zeranoe.com/builds/win32/static/ffmpeg-20130401-git-599866f-win32-static.7z).
 * Unzip the file.
