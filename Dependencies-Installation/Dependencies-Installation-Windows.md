@@ -77,7 +77,7 @@ Open command line with admin rights:
 [google-group]: http://groups.google.com/group/pupil-discuss
 
 ### Setup PyAV, a Player-only Dependency [experimental]
-* Clone PyAV to your system `git clone git@github.com:mikeboers/PyAV.git`
+* Clone PyAV to your system `git clone https://github.com/mikeboers/PyAV.git`
 * Make sure you have installed MinGW (32-bit) on your system including the gcc compiler. If you have multiple versions of gcc on your machine (e.g. due to Cygwin) make sure it's the first one to be found when traversing the PATH.
 * Build ffmpeg for Windows 32-bit with `shared` enabled. The easiest way we found was to cross-compile ffmpeg with this [script](https://github.com/rdp/ffmpeg-windows-build-helpers) under Ubuntu 14.04 LTS.
 * Copy the resulting folder `ffmpeg.shared-install` to Windows and rename it to `ffmpeg_build`
