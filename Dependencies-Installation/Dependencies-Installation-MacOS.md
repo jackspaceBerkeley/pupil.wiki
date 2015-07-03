@@ -63,14 +63,14 @@ make && make install
 Install `pyuvc`
 ```
 cd ~/
-git clone http://github.com/pupil-labs/pyuvc
+git clone https://github.com/pupil-labs/pyuvc
 cd pyuvc
 python setup.py install
 ```
 
 Install Pupil Labs UI module:
 ```
-git clone http://github.com/pupil-labs/pyglui --recursive
+git clone https://github.com/pupil-labs/pyglui --recursive
 cd pyglui
 python setup.py install
 ```
