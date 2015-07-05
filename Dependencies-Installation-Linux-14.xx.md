@@ -35,8 +35,14 @@ Install packages with `pip`
     sudo pip install numexpr
     sudo pip install cython
     sudo pip install psutil
-    sudo pip install av
 
+Install `PyAV`
+```
+cd ~/
+git clone https://github.com/pupil-labs/PyAV
+cd PyAV
+sudo python setup.py install
+```
 
 install [glfw3][glfw] manually
 
