@@ -47,9 +47,16 @@ PyOpenGL, ZMQ, ...
     pip install billiard
     pip install cython
     pip install psutil
-    pip install av
 
 ##Manual Pakages
+
+Install `PyAV`
+```
+cd ~/
+git clone https://github.com/pupil-labs/PyAV
+cd PyAV
+python setup.py install
+```
 
 Install `libuvc`
 ```
