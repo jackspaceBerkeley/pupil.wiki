@@ -57,12 +57,17 @@ Open command line with admin rights:
 ### Install pyglui
 * Open Git Bash and run `git clone http://github.com/pupil-labs/pyglui --recursive`
 
-Open command line with admin rights:
+Open command line:
 
     cd pyglui
     python setup.py install
 
 (requires Microsoft Visual Studio 2008, MinGW might also work [specifying](https://docs.python.org/2/install/#gnu-c-cygwin-mingw) `--compiler` accordingly)
+
+OR
+
+Install the new wheel package provided in the pyglui branch `win_wheel`.
+Make sure to choose the correct platform!
 
 ### Clone Pupil source code
   * Open the Git Bash and navigate to the directiory you chose for pupil.
