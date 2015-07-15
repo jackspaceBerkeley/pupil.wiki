@@ -1,6 +1,6 @@
 ## System Requirements
-
 The required Windows version for running **Pupil v0.4** and higher is **Windows 8.1**. Windows 7 probably also works, but is not yet tested. You can either setup a 32-bit or a 64-bit python environment to run pupil, but you have to be consistent about the chosen architecture! We mainly develop with and therefore recommend 32-bit python. Please find the instructions for setting up Pupil below!
+
 -------------------------------------------------
 
 ## Install Dependencies
