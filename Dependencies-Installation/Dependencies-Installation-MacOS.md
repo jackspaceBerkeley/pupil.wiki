@@ -84,9 +84,10 @@ python setup.py install
 ```
 
 **That's it -- you're Done!**
+
+(sort of, you still need to [download and install Pupil][install-pupil])
  
 [apple-clt]: https://developer.apple.com/downloads/
 [brew]: http://brew.sh/
 [brew-github]: https://github.com/Homebrew/homebrew
-
-(Sort of, you still need to [download and install Pupil]: https://github.com/pupil-labs/pupil/wiki/Setup#download-and-run-pupil-source-code )
+[install-pupil]: https://github.com/pupil-labs/pupil/wiki/Setup#download-and-run-pupil-source-code
