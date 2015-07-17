@@ -49,7 +49,7 @@ PyOpenGL, ZMQ, ...
     pip install cython
     pip install psutil
 
-##Manual Pakages
+##Manual Packages
 
 Install `PyAV`
 ```
