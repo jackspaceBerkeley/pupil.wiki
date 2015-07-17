@@ -88,3 +88,5 @@ python setup.py install
 [apple-clt]: https://developer.apple.com/downloads/
 [brew]: http://brew.sh/
 [brew-github]: https://github.com/Homebrew/homebrew
+
+(Sort of, you still need to [download and install Pupil]: https://github.com/pupil-labs/pupil/wiki/Setup#download-and-run-pupil-source-code )
